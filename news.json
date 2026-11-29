@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:16:56Z",
+  "updated": "2026-11-29T08:59:50Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -19,16 +19,27 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 4
+      "count": 6
     }
   },
   "items": [
+    {
+      "title": "Ο Φωτιάς σφυρίζει το μεγάλο ντέρμπι Ολυμπιακός - Παναθηναϊκός στο Κύπελλο",
+      "link": "https://www.athletiko.gr/o-fotias-sfyrizei-to-megalo-ntermpi-olympiakos-panathinaikos-sto-kypello-118886",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Φωτιάς σφυρίζει το μεγάλο ντέρμπι Ολυμπιακός - Παναθηναϊκός στο Κύπελλο Η ΚΕΔ όρισε τον Βασίλη Φωτιά στο ντέρμπι αιωνίων Ολυμπιακός - Παναθηναϊκός για την πέμπτη και τελευταία αγωνιστική της League Phase του Superbet Κυπέλλου Ελλάδας. πριν 12 λεπτά Ιάσωνας Νησανάκης",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/47/fotias.jpg"
+    },
     {
       "title": "Ο Νίστρουπ «φρεσκάρει» με πέντε κινήσεις την ενδεκάδα του Παναθηναϊκού για το Περιστέρι",
       "link": "https://www.athletiko.gr/o-nistroyp-freskarei-me-pente-kiniseis-tin-endekada-toy-panathinaikoy-gia-to-peristeri-118744",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Νίστρουπ «φρεσκάρει» με πέντε κινήσεις την ενδεκάδα του Παναθηναϊκού για το Περιστέρι Μετά την ήττα στη Δανία, ο Παναθηναϊκός αναζητά «αντίδραση» στο Περιστέρι, με τον Νίστρουπ να ετοιμάζει πέντε αλλαγές στην ενδεκάδα. πριν 6 ώρες Κώστας Γουλής",
+      "summary": "Ο Νίστρουπ «φρεσκάρει» με πέντε κινήσεις την ενδεκάδα του Παναθηναϊκού για το Περιστέρι Μετά την ήττα στη Δανία, ο Παναθηναϊκός αναζητά «αντίδραση» στο Περιστέρι, με τον Νίστρουπ να ετοιμάζει πέντε αλλαγές στην ενδεκάδα. πριν 11 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -39,7 +50,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-endiaferetai-gia-ton-gkampriel-martinez-118804",
       "pubDate": null,
       "date": null,
-      "summary": "«Ο Παναθηναϊκός ενδιαφέρεται για τον Γκάμπριελ Μαρτίνεζ» Σύμφωνα με δημοσιογράφο του εξωτερικού, ο Γκάμπριελ Μαρτίνεζ βρίσκεται στην λίστα του Παναθηναϊκού για τον Ιανουάριο. πριν 11 ώρες Νικόλας Φιλίππου",
+      "summary": "«Ο Παναθηναϊκός ενδιαφέρεται για τον Γκάμπριελ Μαρτίνεζ» Σύμφωνα με δημοσιογράφο του εξωτερικού, ο Γκάμπριελ Μαρτίνεζ βρίσκεται στην λίστα του Παναθηναϊκού για τον Ιανουάριο. πριν 15 ώρες Νικόλας Φιλίππου",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -50,7 +61,7 @@
       "link": "https://www.athletiko.gr/choris-pelistri-alla-me-nte-frai-mesa-i-apostoli-toy-panathinaikoy-gia-to-peristeri-118793",
       "pubDate": null,
       "date": null,
-      "summary": "Χωρίς Πελίστρι, αλλά με Ντε Φράι «μέσα» η αποστολή του Παναθηναϊκού για το Περιστέρι Εκτός για προληπτικούς λόγους ο Ουρουγουανός λόγω μυϊκής ενόχλησης, πανέτοιμος ο Ολλανδός αρχηγός του Παναθηναϊκού για τον Ατρόμητο. πριν 12 ώρες Κώστας Γουλής",
+      "summary": "Χωρίς Πελίστρι, αλλά με Ντε Φράι «μέσα» η αποστολή του Παναθηναϊκού για το Περιστέρι Εκτός για προληπτικούς λόγους ο Ουρουγουανός λόγω μυϊκής ενόχλησης, πανέτοιμος ο Ολλανδός αρχηγός του Παναθηναϊκού για τον Ατρόμητο. πριν 17 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -61,7 +72,7 @@
       "link": "https://www.athletiko.gr/i-entyposiaki-parakamera-toy-panathinaikoy-apo-ti-dania-kai-to-eycharisto-toy-nistroyp-video-118762",
       "pubDate": null,
       "date": null,
-      "summary": "Η εντυπωσιακή παρακάμερα του Παναθηναϊκού από τη Δανία και το «ευχαριστώ» του Νίστρουπ (video) Η ΠΑΕ Παναθηναϊκός δημοσίευσε ένα πανέμορφο βίντεο από την «πράσινη» κερκίδα στη Δανία, αλλά και τα όσα είπε ο Τζέικομπ Νίστρουπ στη συνέντευξη Τύπου. πριν 15 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Η εντυπωσιακή παρακάμερα του Παναθηναϊκού από τη Δανία και το «ευχαριστώ» του Νίστρουπ (video) Η ΠΑΕ Παναθηναϊκός δημοσίευσε ένα πανέμορφο βίντεο από την «πράσινη» κερκίδα στη Δανία, αλλά και τα όσα είπε ο Τζέικομπ Νίστρουπ στη συνέντευξη Τύπου. πριν 20 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -72,7 +83,7 @@
       "link": "https://www.athletiko.gr/syndeoyn-ton-panathinaiko-me-ton-fan-mprenteronte-poios-einai-o-23chronos-extrem-me-10-ekat-axia-118747",
       "pubDate": null,
       "date": null,
-      "summary": "Συνδέουν τον Παναθηναϊκό με τον Φαν Μπρεντερόντε - Ποιος είναι ο 23χρονος εξτρέμ με 5 εκατ. αξία Ο Παναθηναϊκός δεδομένα θα αποκτήσει (τουλάχιστον έναν) εξτρέμ τον Ιανουάριο, με δημοσιεύματα από το εξωτερικό να τον συνδέουν με τον Μίρον Φαν Μπρέντερόντε. πριν 17 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Συνδέουν τον Παναθηναϊκό με τον Φαν Μπρεντερόντε - Ποιος είναι ο 23χρονος εξτρέμ με 5 εκατ. αξία Ο Παναθηναϊκός δεδομένα θα αποκτήσει (τουλάχιστον έναν) εξτρέμ τον Ιανουάριο, με δημοσιεύματα από το εξωτερικό να τον συνδέουν με τον Μίρον Φαν Μπρέντερόντε. πριν 22 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -83,7 +94,7 @@
       "link": "https://www.athletiko.gr/i-kinisi-ton-opadon-toy-panathinaikoy-meta-tin-itta-sti-dania-ti-zitisan-apo-toys-paiktes-video-118732",
       "pubDate": null,
       "date": null,
-      "summary": "Η κίνηση των οπαδών του Παναθηναϊκού μετά την ήττα στη Δανία - Τι ζήτησαν από τους παίκτες (video) Συγκλονιστική ήταν η παρουσία του κόσμου του Παναθηναϊκού στη Δανία, ενώ μετά το τέλος της αναμέτρησης υπήρξε και μία... απαίτηση προς τους παίκτες. πριν 19 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Η κίνηση των οπαδών του Παναθηναϊκού μετά την ήττα στη Δανία - Τι ζήτησαν από τους παίκτες (video) Συγκλονιστική ήταν η παρουσία του κόσμου του Παναθηναϊκού στη Δανία, ενώ μετά το τέλος της αναμέτρησης υπήρξε και μία... απαίτηση προς τους παίκτες. 28.11.2026 Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -156,15 +167,15 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/47/neestrup.jpg"
     },
     {
-      "title": "Ο Λιντ που ανέτρεψε μόνος του 2-0 του Παναθηναϊκού κοστίζει το 1/3 του μπάτζετ της Νόρτζελαντ",
-      "link": "https://www.athletiko.gr/o-lint-poy-anetrepse-monos-toy-2-0-toy-panathinaikoy-kostizei-to-1-3-toy-mpatzet-tis-nortzelant-118597",
+      "title": "Ντατόμε: «Ομπράντοβιτς, ο καλύτερος όλων των εποχών - Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό»",
+      "link": "https://www.athletiko.gr/ntatome-omprantovits-o-kalyteros-olon-ton-epochon-megalosa-vlepontas-ton-ston-panathinaiko-118882",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Λιντ που ανέτρεψε μόνος του 2-0 του Παναθηναϊκού κοστίζει το 1/3 του μπάτζετ της Νόρτζελαντ Το οικονομικό status του Αλεξάντερ Λιντ που έβαλε 2 γκολ κόντρα στον Παναθηναϊκό και αποτελεί μεταγραφή ρεκόρ της Νόρτζελαντ. 27.11.2026 Νίκος Ρόλλας",
+      "summary": "Ντατόμε: «Ομπράντοβιτς, ο καλύτερος όλων των εποχών - Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό» Ο Λουίτζι Ντατόμε έσταξε... μέλι για τον Ζέλικο Ομπράντοβιτς, αναφερόμενος στην παρουσία του στα ευρωπαϊκά γήπεδα. πριν 34 λεπτά Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/47/lind.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/39/imago1068342310.jpg"
     },
     {
       "title": "Φρανσίσκο: «Η Ζαλγκίρις ήταν η πρώτη μου επιλογή»",
@@ -299,125 +310,103 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/39/ataman.webp"
     },
     {
-      "title": "«Ρογκα» is back: Το step up του Ρογκαβόπουλου ήρθε την κατάλληλη στιγμή",
-      "link": "https://www.athletiko.gr/rogka-is-back-to-step-up-toy-rogkavopoyloy-irthe-tin-katallili-stigmi-118104",
-      "pubDate": null,
-      "date": null,
-      "summary": "«Ρογκα» is back: Το step up του Ρογκαβόπουλου ήρθε την κατάλληλη στιγμή Ο Παναθηναϊκός χρειαζόταν το κάτι παραπάνω στην επίθεση, κόντρα στη Βαλένθια. Ο Νίκος Ρογκαβόπουλος ήταν εκεί για να το δώσει. 25.11.2026 Χρήστος Τσάλτας",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/47/5463415.jpg"
-    },
-    {
-      "title": "Τι ώρα παίζει ο Παναθηναϊκός με τον Ατρόμητο στο ποδόσφαιρο σήμερα και σε ποιο κανάλι (29/11)",
-      "link": "https://newspao.gr/podosfairo/794856_ti-ora-paizei-o-panathinaikos-me-ton-atromito-sto-podosfairo-simera-kai-se-poio-kanali-29-11.html",
-      "pubDate": "2026-11-28T22:30:29Z",
-      "date": "2026-11-28T22:30:29Z",
-      "summary": "Ο Παναθηναϊκός αντιμετωπίζει σήμερα τον Ατρόμητο στο Περιστέρι. Δείτε τι ώρα αρχίζει το παιχνίδι της Super League και ποιο κανάλι το μεταδίδει. The post Τι ώρα παίζει ο Παναθηναϊκός με τον Ατρόμητο στο ποδόσφαιρο σήμερα και σε ποιο κανάλι (29/11) appeared first on Newspao.gr . Ο Παναθηναϊκός αντιμετωπίζει σήμερα τον Ατρόμητο στο Περιστέρι. Δείτε τι ώρα αρχίζει το παιχνίδι της Super League και ποιο κανάλι το μεταδίδει. The post Τι ώρα παίζει ο Παναθηναϊκός με τον Ατρόμητο στο ποδόσφαιρο σήμερα κα",
+      "title": "Επίσημο: Έλληνας διαιτητής στο Ολυμπιακός-Παναθηναϊκός, ποιος σφυρίζει",
+      "link": "https://newspao.gr/podosfairo/794938_episimo-ellinas-diaititis-sto-olympiakos-panathinaikos-poios-sfyrizei.html",
+      "pubDate": "2026-11-29T08:41:14Z",
+      "date": "2026-11-29T08:41:14Z",
+      "summary": "Η ΚΕΔ επέλεξε τον Βασίλη Φωτιά για το μεγάλο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό στο Φάληρο για το Κύπελλο Ελλάδας. The post Επίσημο: Έλληνας διαιτητής στο Ολυμπιακός-Παναθηναϊκός, ποιος σφυρίζει appeared first on Newspao.gr . Η ΚΕΔ επέλεξε τον Βασίλη Φωτιά για το μεγάλο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό στο Φάληρο για το Κύπελλο Ελλάδας. The post Επίσημο: Έλληνας διαιτητής στο Ολυμπιακός-Παναθηναϊκός, ποιος σφυρίζει appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/1.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/02/09/fotias_.jpg"
     },
     {
-      "title": "Διπλό σε ύπουλη έδρα – Τι ώρα παίζει σήμερα ο Παναθηναϊκός",
-      "link": "https://newspao.gr/podosfairo/794906_diplo-se-ypoyli-edra-ti-ora-paizei-simera-o-panathinaikos.html",
-      "pubDate": "2026-11-28T22:30:16Z",
-      "date": "2026-11-28T22:30:16Z",
-      "summary": "Ο Παναθηναϊκός αντιμετωπίζει σήμερα τον Ατρόμητο στο Περιστέρι, με στόχο την επιστροφή στις νίκες και τη διατήρηση της διαφοράς στην κορυφή. The post Διπλό σε ύπουλη έδρα – Τι ώρα παίζει σήμερα ο Παναθηναϊκός appeared first on Newspao.gr . Ο Παναθηναϊκός αντιμετωπίζει σήμερα τον Ατρόμητο στο Περιστέρι, με στόχο την επιστροφή στις νίκες και τη διατήρηση της διαφοράς στην κορυφή. The post Διπλό σε ύπουλη έδρα – Τι ώρα παίζει σήμερα ο Παναθηναϊκός appeared first on Newspao.gr .",
+      "title": "Ντατόμε: «Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό»",
+      "link": "https://newspao.gr/basket/794935_ntatome-megalosa-vlepontas-ton-ston-panathinaiko.html",
+      "pubDate": "2026-11-29T08:29:57Z",
+      "date": "2026-11-29T08:29:57Z",
+      "summary": "Ο Λουίτζι Ντατόμε αποθέωσε τον Ζέλικο Ομπράντοβιτς, μίλησε για την επιστροφή του στον Παναθηναϊκό και αποκάλυψε μια ξεχωριστή προσωπική ιστορία. The post Ντατόμε: «Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό» appeared first on Newspao.gr . Ο Λουίτζι Ντατόμε αποθέωσε τον Ζέλικο Ομπράντοβιτς, μίλησε για την επιστροφή του στον Παναθηναϊκό και αποκάλυψε μια ξεχωριστή προσωπική ιστορία. The post Ντατόμε: «Μεγάλωσα βλέποντάς τον στον Παναθηναϊκό» appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/05/omadiki-panathinaikos-1-scaled.webp"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/29/imago1068342310.webp"
     },
     {
-      "title": "«Γι’ αυτό επιμένω για την απόκτηση ψηλού στον Παναθηναϊκό –  Ο κόσμος ζητάει Ντιαρά»",
-      "link": "https://newspao.gr/basket/794908_gi-039-ayto-epimeno-gia-tin-apoktisi-psiloy-ston-panathinaiko-o-kosmos-zitaei-ntiara.html",
-      "pubDate": "2026-11-28T21:57:24Z",
-      "date": "2026-11-28T21:57:24Z",
-      "summary": "Οι δύο μεγάλες εκτός έδρας νίκες του Παναθηναϊκού δεν αλλάζουν την άποψη του Τόλη Κοτζιά για την ανάγκη ενίσχυσης στους ψηλούς. The post «Γι’ αυτό επιμένω για την απόκτηση ψηλού στον Παναθηναϊκό –  Ο κόσμος ζητάει Ντιαρά» appeared first on Newspao.gr . Οι δύο μεγάλες εκτός έδρας νίκες του Παναθηναϊκού δεν αλλάζουν την άποψη του Τόλη Κοτζιά για την ανάγκη ενίσχυσης στους ψηλούς. The post «Γι’ αυτό επιμένω για την απόκτηση ψηλού στον Παναθηναϊκό –  Ο κόσμος ζητάει Ντιαρά» appeared first on Newspao",
+      "title": "Γκάφα της FIBA: «Άλλαξε» -για λίγο- ομάδα στον Σιλβέν Φρανσίσκο",
+      "link": "https://newspao.gr/basket/794932_gkafa-tis-fiba-allaxe-gia-ligo-omada-ston-silven-fransisko.html",
+      "pubDate": "2026-11-29T08:25:09Z",
+      "date": "2026-11-29T08:25:09Z",
+      "summary": "Η παγκόσμια ομοσπονδία μπάσκετ μπέρδεψε τον Παναθηναϊκό με τον... AO Panaxaikos (GRE) στο επίσημο προφίλ του Σιλβέν Φρανσίσκο, προκαλώντας γέλιο στα social media. The post Γκάφα της FIBA: «Άλλαξε» -για λίγο- ομάδα στον Σιλβέν Φρανσίσκο appeared first on Newspao.gr . Η παγκόσμια ομοσπονδία μπάσκετ μπέρδεψε τον Παναθηναϊκό με τον... AO Panaxaikos (GRE) στο επίσημο προφίλ του Σιλβέν Φρανσίσκο, προκαλώντας γέλιο στα social media. The post Γκάφα της FIBA: «Άλλαξε» -για λίγο- ομάδα στον Σιλβέν Φρανσίσ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/25/diara.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/27/fransisco-scaled.jpg"
     },
     {
-      "title": "Ο παίκτης που μπορεί να αλλάξει τον άξονα του Παναθηναϊκού και το εμπόδιο!",
-      "link": "https://newspao.gr/podosfairo/794899_o-paiktis-poy-mporei-na-allaxei-ton-axona-toy-panathinaikoy-kai-to-empodio.html",
-      "pubDate": "2026-11-28T21:07:07Z",
-      "date": "2026-11-28T21:07:07Z",
-      "summary": "Ο Πάτρικ Μπεργκ είναι μια ιδιαίτερα ενδιαφέρουσα επιλογή για τη μεσαία γραμμή του Παναθηναϊκού, όμως η περίπτωσή του έχει αρκετές δυσκολίες. The post Ο παίκτης που μπορεί να αλλάξει τον άξονα του Παναθηναϊκού και το εμπόδιο! appeared first on Newspao.gr . Ο Πάτρικ Μπεργκ είναι μια ιδιαίτερα ενδιαφέρουσα επιλογή για τη μεσαία γραμμή του Παναθηναϊκού, όμως η περίπτωσή του έχει αρκετές δυσκολίες. The post Ο παίκτης που μπορεί να αλλάξει τον άξονα του Παναθηναϊκού και το εμπόδιο! appeared first on N",
+      "title": "Ασταμάτητη βροχή στην Αττική: Τι θα γίνει με το Ατρόμητος-Παναθηναϊκός;",
+      "link": "https://newspao.gr/podosfairo/794929_astamatiti-vrochi-stin-attiki-ti-tha-ginei-me-to-atromitos-panathinaikos.html",
+      "pubDate": "2026-11-29T08:14:24Z",
+      "date": "2026-11-29T08:14:24Z",
+      "summary": "Η έντονη βροχόπτωση στην Αττική προκαλεί ανησυχία για τη διεξαγωγή της σημερινής αναμέτρησης του Παναθηναϊκού με τον Ατρόμητο στο Περιστέρι. The post Ασταμάτητη βροχή στην Αττική: Τι θα γίνει με το Ατρόμητος-Παναθηναϊκός; appeared first on Newspao.gr . Η έντονη βροχόπτωση στην Αττική προκαλεί ανησυχία για τη διεξαγωγή της σημερινής αναμέτρησης του Παναθηναϊκού με τον Ατρόμητο στο Περιστέρι. The post Ασταμάτητη βροχή στην Αττική: Τι θα γίνει με το Ατρόμητος-Παναθηναϊκός; appeared first on Newspao",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/patrick-berg.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/23/atromitos-panathinaikos.jpg"
     },
     {
-      "title": "Παναθηναϊκός σε παράσταση για έναν ρόλο, 18-2 τον Εθνικό!",
-      "link": "https://newspao.gr/erasitexnis/panathinaikos-polo-andron/794895_panathinaikos-se-parastasi-gia-enan-rolo-18-2-ton-ethniko.html",
-      "pubDate": "2026-11-28T20:24:45Z",
-      "date": "2026-11-28T20:24:45Z",
-      "summary": "Με επιβλητική εμφάνιση ο Παναθηναϊκός επικράτησε με 18-2 του Εθνικού για τη Water Polo League, δείχνοντας σε εξαιρετική κατάσταση ενόψει της δύσκολης εκτός έδρας αναμέτρησης με τη Φερεντσβάρος στην Ουγγαρία. The post Παναθηναϊκός σε παράσταση για έναν ρόλο, 18-2 τον Εθνικό! appeared first on Newspao.gr . Με επιβλητική εμφάνιση ο Παναθηναϊκός επικράτησε με 18-2 του Εθνικού για τη Water Polo League, δείχνοντας σε εξαιρετική κατάσταση ενόψει της δύσκολης εκτός έδρας αναμέτρησης με τη Φερεντσβάρος σ",
+      "title": "Παναθηναϊκός: Οι τρεις μεταγραφές που μπορούν να αλλάξουν επίπεδο το Τριφύλλι",
+      "link": "https://newspao.gr/podosfairo/794912_panathinaikos-oi-treis-metagrafes-poy-mporoyn-na-allaxoyn-epipedo-to-trifylli.html",
+      "pubDate": "2026-11-29T07:00:28Z",
+      "date": "2026-11-29T07:00:28Z",
+      "summary": "Τρεις στοχευμένες προσθήκες μπορούν να προσφέρουν στον Παναθηναϊκό ακόμη μεγαλύτερη ποιότητα και βάθος, καλύπτοντας σημαντικές ανάγκες στο υπάρχον ρόστερ του. The post Παναθηναϊκός: Οι τρεις μεταγραφές που μπορούν να αλλάξουν επίπεδο το Τριφύλλι appeared first on Newspao.gr . Τρεις στοχευμένες προσθήκες μπορούν να προσφέρουν στον Παναθηναϊκό ακόμη μεγαλύτερη ποιότητα και βάθος, καλύπτοντας σημαντικές ανάγκες στο υπάρχον ρόστερ του. The post Παναθηναϊκός: Οι τρεις μεταγραφές που μπορούν να αλλάξο",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/polo-12-1.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/10/28/nistroupp-scaled.webp"
     },
     {
-      "title": "Ο Ερυθρός Αστέρας κινείται για στόπερ που είχε συνδεθεί με τον Παναθηναϊκό",
-      "link": "https://newspao.gr/podosfairo/794892_o-erythros-asteras-kineitai-gia-stoper-poy-eiche-syndethei-me-ton-panathinaiko.html",
-      "pubDate": "2026-11-28T19:38:25Z",
-      "date": "2026-11-28T19:38:25Z",
-      "summary": "Στο μεταγραφικό στόχαστρο του Ερυθρού Αστέρα βρίσκεται ο Μπόγκνταν Ρακοβιτσάν, ο οποίος στο παρελθόν είχε συνδεθεί με τον Παναθηναϊκό. The post Ο Ερυθρός Αστέρας κινείται για στόπερ που είχε συνδεθεί με τον Παναθηναϊκό appeared first on Newspao.gr . Στο μεταγραφικό στόχαστρο του Ερυθρού Αστέρα βρίσκεται ο Μπόγκνταν Ρακοβιτσάν, ο οποίος στο παρελθόν είχε συνδεθεί με τον Παναθηναϊκό. The post Ο Ερυθρός Αστέρας κινείται για στόπερ που είχε συνδεθεί με τον Παναθηναϊκό appeared first on Newspao.gr .",
+      "title": "Παναθηναϊκός: Οι τρεις μεγάλοι στόχοι μέχρι τα Χριστούγεννα",
+      "link": "https://newspao.gr/podosfairo/794775_panathinaikos-oi-treis-megaloi-stochoi-mechri-ta-christoygenna.html",
+      "pubDate": "2026-11-29T06:40:32Z",
+      "date": "2026-11-29T06:40:32Z",
+      "summary": "Καθοριστικό διάστημα ακολουθεί για τον Παναθηναϊκό, ο οποίος έχει μπροστά του τρεις σημαντικούς στόχους μέχρι την ολοκλήρωση των υποχρεώσεών του πριν από τις γιορτές. The post Παναθηναϊκός: Οι τρεις μεγάλοι στόχοι μέχρι τα Χριστούγεννα appeared first on Newspao.gr . Καθοριστικό διάστημα ακολουθεί για τον Παναθηναϊκό, ο οποίος έχει μπροστά του τρεις σημαντικούς στόχους μέχρι την ολοκλήρωση των υποχρεώσεών του πριν από τις γιορτές. The post Παναθηναϊκός: Οι τρεις μεγάλοι στόχοι μέχρι τα Χριστούγεν",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/bogdan.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/26/neestroup.png"
     },
     {
-      "title": "ΜακΚόλουμ: «Ο Παναθηναϊκός έμοιαζε με τρένο που δεν σταματούσε κανείς» (vid)",
-      "link": "https://newspao.gr/basket/794889_makkoloym-o-panathinaikos-emoiaze-me-treno-poy-den-stamatoyse-kaneis-vid.html",
-      "pubDate": "2026-11-28T19:29:04Z",
-      "date": "2026-11-28T19:29:04Z",
-      "summary": "Ο Έρικ ΜακΚόλουμ μίλησε για την αγωνιστική εικόνα του Παναθηναϊκού, αποθεώνοντας την ποιότητα και τις επιθετικές επιλογές του ρόστερ του, ενώ εξήγησε γιατί θεωρούσε αναμενόμενη την κάμψη της ομάδας λόγω του δύσκολου προγράμματος. The post ΜακΚόλουμ: «Ο Παναθηναϊκός έμοιαζε με τρένο που δεν σταματούσε κανείς» (vid) appeared first on Newspao.gr . Ο Έρικ ΜακΚόλουμ μίλησε για την αγωνιστική εικόνα του Παναθηναϊκού, αποθεώνοντας την ποιότητα και τις επιθετικές επιλογές του ρόστερ του, ενώ εξήγησε για",
+      "title": "Κοτζιάς: Ο ψηλός που θα ταίριαζε στο Τριφύλλι και η σημαντική προϋπόθεση",
+      "link": "https://newspao.gr/basket/794056_kotzias-o-psilos-poy-tha-tairiaze-sto-trifylli-kai-i-simantiki-proypothesi.html",
+      "pubDate": "2026-11-29T06:20:39Z",
+      "date": "2026-11-29T06:20:39Z",
+      "summary": "Ο Τόλης Κοτζιάς παρουσίασε στο «Fast Break» τις λύσεις που εξετάζονται για την Μπαρτσελόνα και αναφέρθηκε στις ανάγκες του Παναθηναϊκού στη θέση «5». The post Κοτζιάς: Ο ψηλός που θα ταίριαζε στο Τριφύλλι και η σημαντική προϋπόθεση appeared first on Newspao.gr . Ο Τόλης Κοτζιάς παρουσίασε στο «Fast Break» τις λύσεις που εξετάζονται για την Μπαρτσελόνα και αναφέρθηκε στις ανάγκες του Παναθηναϊκού στη θέση «5». The post Κοτζιάς: Ο ψηλός που θα ταίριαζε στο Τριφύλλι και η σημαντική προϋπόθεση appea",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/maccolum.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/25/images.jpg"
     },
     {
-      "title": "Πρωταθλητής Ελλάδας στο Αεροβόλο Πιστόλι Ανδρών ο Παναθηναϊκός",
-      "link": "https://newspao.gr/erasitexnis/794886_protathlitis-elladas-sto-aerovolo-pistoli-andron-o-panathinaikos.html",
-      "pubDate": "2026-11-28T19:15:47Z",
-      "date": "2026-11-28T19:15:47Z",
-      "summary": "Με δύο μετάλλια ολοκλήρωσε ο Παναθηναϊκός την παρουσία του στο Πανελλήνιο Πρωτάθλημα Σκοποβολής, κατακτώντας το χρυσό στο ομαδικό Αεροβόλου Πιστολιού Ανδρών και το ασημένιο στο αντίστοιχο αγώνισμα των Γυναικών. The post Πρωταθλητής Ελλάδας στο Αεροβόλο Πιστόλι Ανδρών ο Παναθηναϊκός appeared first on Newspao.gr . Με δύο μετάλλια ολοκλήρωσε ο Παναθηναϊκός την παρουσία του στο Πανελλήνιο Πρωτάθλημα Σκοποβολής, κατακτώντας το χρυσό στο ομαδικό Αεροβόλου Πιστολιού Ανδρών και το ασημένιο στο αντίστοιχ",
+      "title": "Παναθηναϊκός βαθμολογία: Τρίποντο και μεγάλη ευκαιρία για το +7!",
+      "link": "https://newspao.gr/podosfairo/794902_panathinaikos-vathmologia-triponto-kai-megali-eykairia-gia-to-7.html",
+      "pubDate": "2026-11-29T06:00:30Z",
+      "date": "2026-11-29T06:00:30Z",
+      "summary": "Η 12η αγωνιστική της Super League προσφέρει στον Παναθηναϊκό τη δυνατότητα να αυξήσει ακόμη περισσότερο τη διαφορά του από τους ανταγωνιστές του. The post Παναθηναϊκός βαθμολογία: Τρίποντο και μεγάλη ευκαιρία για το +7! appeared first on Newspao.gr . Η 12η αγωνιστική της Super League προσφέρει στον Παναθηναϊκό τη δυνατότητα να αυξήσει ακόμη περισσότερο τη διαφορά του από τους ανταγωνιστές του. The post Παναθηναϊκός βαθμολογία: Τρίποντο και μεγάλη ευκαιρία για το +7! appeared first on Newspao.gr ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/936532239_29966309306286504_5953204535887454367_n.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/27/panathinaikos-scaled.jpg"
     },
     {
-      "title": "Τούρκος δημοσιογράφος για Παναθηναϊκό και Αμούζου!",
-      "link": "https://newspao.gr/podosfairo/794883_toyrkos-dimosiografos-gia-panathinaiko-kai-amoyzoy.html",
-      "pubDate": "2026-11-28T19:12:22Z",
-      "date": "2026-11-28T19:12:22Z",
-      "summary": "Ο Φράνσις Αμούζου παραμένει στο μεταγραφικό στόχαστρο του Παναθηναϊκού, με την Άντερλεχτ και την Παλμέιρας να παρακολουθούν επίσης την περίπτωσή του, την ώρα που ο 26χρονος Βέλγος εξτρέμ εξετάζει σοβαρά το ενδεχόμενο επιστροφής του στην Ευρώπη. The post Τούρκος δημοσιογράφος για Παναθηναϊκό και Αμούζου! appeared first on Newspao.gr . Ο Φράνσις Αμούζου παραμένει στο μεταγραφικό στόχαστρο του Παναθηναϊκού, με την Άντερλεχτ και την Παλμέιρας να παρακολουθούν επίσης την περίπτωσή του, την ώρα που ο ",
+      "title": "Ενδεκάδα με αλλαγές: Έτσι θα παίξει ο Παναθηναϊκός με τον Ατρόμητο",
+      "link": "https://newspao.gr/podosfairo/794904_endekada-me-allages-etsi-tha-paixei-o-panathinaikos-me-ton-atromito.html",
+      "pubDate": "2026-11-29T05:40:29Z",
+      "date": "2026-11-29T05:40:29Z",
+      "summary": "Η επιστροφή του Στέφαν Ντε Φράι και η απουσία του Φακούντο Πελίστρι δημιουργούν νέα δεδομένα στην ενδεκάδα του Παναθηναϊκού στο Περιστέρι. The post Ενδεκάδα με αλλαγές: Έτσι θα παίξει ο Παναθηναϊκός με τον Ατρόμητο appeared first on Newspao.gr . Η επιστροφή του Στέφαν Ντε Φράι και η απουσία του Φακούντο Πελίστρι δημιουργούν νέα δεδομένα στην ενδεκάδα του Παναθηναϊκού στο Περιστέρι. The post Ενδεκάδα με αλλαγές: Έτσι θα παίξει ο Παναθηναϊκός με τον Ατρόμητο appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/amuzu.png"
-    },
-    {
-      "title": "Aτρόμητος-Παναθηναϊκός με κακοκαιρία: Η πρόγνωση εν ώρα αγώνα",
-      "link": "https://newspao.gr/podosfairo/794878_atromitos-panathinaikos-me-kakokairia-i-prognosi-en-ora-agona.html",
-      "pubDate": "2026-11-28T18:50:20Z",
-      "date": "2026-11-28T18:50:20Z",
-      "summary": "Ο Παναθηναϊκός αναμένεται να αντιμετωπίσει ιδιαίτερα απαιτητικές συνθήκες στο Περιστέρι, καθώς οι μετεωρολογικές προβλέψεις κάνουν λόγο για ισχυρούς ανέμους και βροχές. The post Aτρόμητος-Παναθηναϊκός με κακοκαιρία: Η πρόγνωση εν ώρα αγώνα appeared first on Newspao.gr . Ο Παναθηναϊκός αναμένεται να αντιμετωπίσει ιδιαίτερα απαιτητικές συνθήκες στο Περιστέρι, καθώς οι μετεωρολογικές προβλέψεις κάνουν λόγο για ισχυρούς ανέμους και βροχές. The post Aτρόμητος-Παναθηναϊκός με κακοκαιρία: Η πρόγνωση εν",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/28/tetteh-30.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/22/omadiki-panathinaikos-scaled.webp"
     },
     {
       "title": "Ατρόμητος – Παναθηναϊκός: Ώρα – Μετάδοση – Κανάλι – Στο Περιστέρι για αντίδραση και παραμονή στην κορυφή!",
@@ -528,6 +517,39 @@
       "color": "#2d8a2d",
       "sport": "football",
       "image": ""
+    },
+    {
+      "title": "Ολυμπιακός - Παναθηναϊκός: Φωτιάς στο ντέρμπι Κυπέλλου, Ολλανδοί στο VAR",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2590709/olympiakos-panathinaikos-fotias-sto-ntermpi-kypelloy-ollandoi-sto",
+      "pubDate": "2026-11-29T08:44:59Z",
+      "date": "2026-11-29T08:44:59Z",
+      "summary": "Η αρμόδια επιτροπή της ΚΕΔ όρισε τον Βασίλη Φωτιά για να σφυρίξει το ντέρμπι Ολυμπιακός - Παναθηναϊκός (2/12, 19:00) για το Κύπελλο Ελλάδας. Η αρμόδια επιτροπή της ΚΕΔ όρισε τον Βασίλη Φωτιά για να σφυρίξει το ντέρμπι Ολυμπιακός - Παναθηναϊκός (2/12, 19:00) για το Κύπελλο Ελλάδας.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/fotias.jpg?itok=euDCc1Ep"
+    },
+    {
+      "title": "Superleague: Κίνδυνος αναβολής στο ΑΕΚ - ΠΑΟΚ και Ατρόμητος - Παναθηναϊκός λόγω έντονης βροχής",
+      "link": "https://www.gazzetta.gr/football/superleague/2590704/superleague-kindynos-anabolis-sto-aek-paok-kai-atromitos-panathinaikos",
+      "pubDate": "2026-11-29T08:26:15Z",
+      "date": "2026-11-29T08:26:15Z",
+      "summary": "Η έντονη βροχόπτωση που εκτιμάται τις επόμενες ώρες στην Αττική θέτει σε κίνδυνο την διεξαγωγή των Ατρόμητος - Παναθηναϊκός και ΑΕΚ - ΠΑΟΚ. Η έντονη βροχόπτωση που εκτιμάται τις επόμενες ώρες στην Αττική θέτει σε κίνδυνο την διεξαγωγή των Ατρόμητος - Παναθηναϊκός και ΑΕΚ - ΠΑΟΚ.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/vroxi_gipedo.jpg?itok=hQ1tbJxJ"
+    },
+    {
+      "title": "Παναθηναϊκός: Η «συνταγή» του Νίστρουπ για το διπλό στο Περιστέρι κόντρα στον Ατρόμητο",
+      "link": "https://www.gazzetta.gr/football/superleague/2590670/panathinaikos-i-syntagi-toy-nistroyp-gia-diplo-sto-peristeri-kontra",
+      "pubDate": "2026-11-29T06:30:00Z",
+      "date": "2026-11-29T06:30:00Z",
+      "summary": "Οι επιλογές του Τζέικομπ Νίστρουπ για τη δύσκολη αναμέτρηση του Παναθηναϊκού με τον Ατρόμητο στο Περιστέρι. Οι επιλογές του Τζέικομπ Νίστρουπ για τη δύσκολη αναμέτρηση του Παναθηναϊκού με τον Ατρόμητο στο Περιστέρι.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/neestrup_intime_9.jpg?itok=NWtgoNrw"
     },
     {
       "title": "Ο Παναθηναϊκός στο ρελαντί τον Εθνικό, πριν από τη Φερεντσβάρος",
@@ -739,37 +761,26 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/louza_intime.jpg?itok=tj5G--jG"
     },
     {
-      "title": "Νόρντζελαντ – Παναθηναϊκός 3-2: Τα highlights του ματς (vid)",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2590165/norntzelant-panathinaikos-3-2-ta-highlights-toy-mats-vid",
-      "pubDate": "2026-11-26T23:05:33Z",
-      "date": "2026-11-26T23:05:33Z",
-      "summary": "Ο Παναθηναϊκός παρότι βρέθηκε μπροστά με 2-0 δεν κατάφερε να φύγει από την Δανία με θετικό αποτέλεσμα, χάνοντας με 3-2 από την Νόρντζελαντ. Δείτε τα γκολ και τις καλύτερες στιγμές του ματς. Ο Παναθηναϊκός παρότι βρέθηκε μπροστά με 2-0 δεν κατάφερε να φύγει από την Δανία με θετικό αποτέλεσμα, χάνοντας με 3-2 από την Νόρντζελαντ. Δείτε τα γκολ και τις καλύτερες στιγμές του ματς.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/5467442_1.jpg?itok=FNTV2Uzj"
+      "title": "ΑΤΡΟΜΗΤΟΣ - ΠΑΝΑΘΗΝΑΙΚΟΣ Προγνωστικά (29/11/26) - matchmoney.com.gr",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkM1ZGs4SjZhd3AtMFlicDNqSjhlTXd2NHFvSVZtTkxlQVdRdGpNRjZBM3BCRXVaVmxjRm9YQjc3UnBwemRkLVNER05mM3ZVYndSb0M5SGdPN0FzRnJ3SzJwY01TQzJPMXBqNjhfenlLNjNZR2J6NVJvN05rMmVwbnhwNDcxOGx2THpHbzhSbng2MkpVelBZSnBB?oc=5",
+      "pubDate": "2026-11-28T18:25:29Z",
+      "date": "2026-11-28T18:25:29Z",
+      "summary": "ΑΤΡΟΜΗΤΟΣ - ΠΑΝΑΘΗΝΑΙΚΟΣ Προγνωστικά (29/11/26) matchmoney.com.gr Παναθηναϊκός: Χωρίς Πελίστρι η αποστολή των πράσινων για το ματς με τον Ατρόμητο στο Περιστέρι – Η 23άδα του Νίστρουπ Sport24 Παναθηναϊκός: Η «συνταγή» του Νίστρουπ για το διπλό στο Περιστέρι κόντρα στον Ατρόμητο Gazzetta.gr Με Ντε Φράι, αλλά χωρίς Πελίστρι ο Παναθηναϊκός κόντρα στον Ατρόμητο Skai.gr Δεσύλλας: «Να βγάλει αντίδραση ο Παναθηναϊκός στο Περιστέρι - Οι σκέψεις Νίστρουπ για Ατρόμητο» bwinΣΠΟΡ FM 94.6 ΑΤΡΟΜΗΤΟΣ - ΠΑΝΑΘΗΝ",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
     },
     {
-      "title": "Νίστρουπ: «Είμαστε ενωμένοι, χάνουμε όλοι μαζί»",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2590164/nistroyp-eimaste-enomenoi-hanoyme-oloi-mazi",
-      "pubDate": "2026-11-26T22:51:21Z",
-      "date": "2026-11-26T22:51:21Z",
-      "summary": "Οι δηλώσεις του τεχνικού του Παναθηναϊκού Τζέικομπ Νίστρουπ για την αναμέτρηση με τη Νόρτζελαντ. Οι δηλώσεις του τεχνικού του Παναθηναϊκού Τζέικομπ Νίστρουπ για την αναμέτρηση με τη Νόρτζελαντ.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/5467412_1.jpg?itok=HMZzCVID"
-    },
-    {
-      "title": "Παναθηναϊκός: Τα έσοδα του τριφυλλιού και τα χρήματα που διεκδικεί",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2590050/panathinaikos-ta-esoda-toy-trifyllioy-kai-ta-hrimata-poy",
-      "pubDate": "2026-11-26T22:32:49Z",
-      "date": "2026-11-26T22:32:49Z",
-      "summary": "Τα χρήματα που έχει βάλει στο ταμείο του ο Παναθηναϊκός μέχρι στιγμής. Τα χρήματα που έχει βάλει στο ταμείο του ο Παναθηναϊκός μέχρι στιγμής.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/nortzelant_-_panathinaikos_18.jpg?itok=QSKCqHJ5"
+      "title": "Παναθηναϊκός: Ποιος είναι ο Σωτήρης Τερζής που βρίσκεται στην αποστολή του τριφυλλιού με τον Ατρόμητο και γιατί μετρά για το ντέρμπι Κυπέλλου - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSDBMRGhkc0VvbktqalpKT3czSDRTWEVaLTlpb3NzU1BqU2FFN0x3ODBSbi1NY3VHS3M5RWtHZmxGRUNNZFFlOTJjRWJBZTBnQzlZR09OYXN4QzBZZ2cyN1I4N2ozSUF2RmYxaEx2aWh2emZPcElKdGZ4T3ZjUHJTLWJIM3N3cHBSRGFFbExOSng0ODVOZTQ1SkVteGVoWEQ0dmFmTlRFaGMyd2lLSkc0UWNfd003bnlDbTZGRTQzUTloTGU3Q1ZqSGplVzVYRjdORU1oQ2JKdVB5T3FaVWdDUFVmT01rbzFJaWk3ZnZTTmlOcThGY3VhV2I1SjJxSEV1QUdURdIBigJBVV95cUxQZHNkQ041N1B1end6MGpPQnZFQmtHR3pieFJiaEdNWVpGT2VBZHRkNU5FMWZBOXFDX1VmaUVhT1ROdE9XQWstaGI2SFAyMGpSaXV3OHgxeWZfa3l0LTlvS2NxeXVPbTBPelFCTUhEcXdfMzh4VmJYYTBZSjlVZXNraHZ2UWVPbFJBeU5teU5SSFNHZUtfbmtBcEtudnZKOXRoYW5Od1lISFdKejVHS3F0RzU0bGZQT0FXeWM3R2VKcjJRUXhsYWFLcVctVGRKdnkyQ1RoUndhVEY2M2VVMm5iTVNuRWM3QThLdmY1cEQ2RlVOeDBuZV84cVlKbmFxaFZtbnFENmVCRHdwUQ?oc=5",
+      "pubDate": "2026-11-29T06:00:00Z",
+      "date": "2026-11-29T06:00:00Z",
+      "summary": "Παναθηναϊκός: Ποιος είναι ο Σωτήρης Τερζής που βρίσκεται στην αποστολή του τριφυλλιού με τον Ατρόμητο και γιατί μετρά για το ντέρμπι Κυπέλλου Sport24 Παναθηναϊκός: Αυτός είναι ο Τερζής που πήρε ο Νίστρουπ Sportal.gr Παναθηναϊκός: Ποιος είναι ο Σωτήρης Τερζής που βρίσκεται στην αποστολή του τριφυλλιού με τον Ατρόμητο και γιατί μετρά για το ντέρμπι Κυπέλλου Sport24 Παναθηναϊκός: Αυτός είναι ο Τερζής που πήρε ο Νίστρουπ Sportal.gr",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
     },
     {
       "title": "Παναθηναϊκός: Διπλή καταγγελία κατά Ολυμπιακού και Μπαρτζώκα στον ΕΣΑΚΕ - Η Εφημερίδα των Συντακτών",
@@ -783,33 +794,33 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Προληπτικά εκτός αποστολής για το παιχνίδι με τον Ατρόμητο ο Πελίστρι - ProtoThema",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNek5vdHpwd2FIcVFIV3MzclJyMVh5MEw1M00yT3kzLWduS0VUYk1xWTRLcGl3QzRJbDA1UmZLMkZydTNnRVVOVXRhdDNXMXg5dDZRRXE1Y0N5NkZXSFJqWFVHQkI1dFBiUnZGN2JmZjEtcWhUakE1RnpWbnROdEUySnFPczVRUVpiWnJMSFdSMHdnZWhMRlJUdkhXVEx4SWludmhXb3R1bWFBQnptaXRGTkctVnl2OEIzU0dyMFJtRDVXNWxjM2l1QmxRdF9oQQ?oc=5",
-      "pubDate": "2026-11-28T15:50:38Z",
-      "date": "2026-11-28T15:50:38Z",
-      "summary": "Παναθηναϊκός: Προληπτικά εκτός αποστολής για το παιχνίδι με τον Ατρόμητο ο Πελίστρι ProtoThema Παναθηναϊκός: Χωρίς Πελίστρι η αποστολή των πράσινων για το ματς με τον Ατρόμητο στο Περιστέρι – Η 23άδα του Νίστρουπ SPORT24 Χωρίς και τον Πελίστρι η αποστολή του Παναθηναϊκού για το Περιστέρι Gazzetta.gr Με Ντε Φράι, αλλά χωρίς Πελίστρι ο Παναθηναϊκός κόντρα στον Ατρόμητο Skai.gr Παγκάκης: «Τα κέρδη του… μαθήματος για τον Παναθηναϊκό - Τα διλήμματα στην 11άδα για το πονηρό παιχνίδι με τον Ατρόμητο» b",
-      "source": "Google News PAO",
-      "color": "#4285f4",
-      "sport": "other",
-      "image": ""
-    },
-    {
       "title": "«Στόχος του Παναθηναϊκού ο Μίρον φαν Μπρεντερόντε» γράφουν στο Βέλγιο - NewsIT",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTlDbV9DZG5fcVNfUEpBTlZFMDItM28xYzV0aDJHbUpxeTFVS3NkaEtvTmxQR0hoWXdBQ3ZlTlJOUTF5OE1pUGN5UkNldnVXaGxFOTIxX0ttZTNLMHppV2FRMGtaYTc5LUp4Q1QybDlRZnhoTFdjdE54cWowd2o3cFYzMXJuVjBEOXM3Z2xIRkNrcGRKcDhRT1dCa2V1NTVTVkp2YVdoeS1sYmZwMnfSAbMBQVVfeXFMT2lYd2t4cEl1dkkyRnBjcWRZX2ktUjlIMHYyZnZYWGFZdzg2RThpaThDT2I2NTdNSWZEUFRzMGxUUktJWXN1VjEzRVJQcU9fTFJFRlQ0YUJ0ejZGNE1fZWphNmJLcmxJRUt3cmJGTUV2RG5oVUFnYjJHTE96Sk1TVXRkamJLY3VrQWt1Q2FHZ05oUl8xQTVZWVRhZDNjc3c4R0c5SHVtRlFkbTl0QlNuWTlScTQ?oc=5",
       "pubDate": "2026-11-28T11:23:52Z",
       "date": "2026-11-28T11:23:52Z",
-      "summary": "«Στόχος του Παναθηναϊκού ο Μίρον φαν Μπρεντερόντε» γράφουν στο Βέλγιο NewsIT Παναθηναϊκός: Σενάριο για Γκαμπριέλ Μαρτίνες από τη Μπράγκα Newsbeast Παναθηναϊκός: Στη λίστα του παίκτης από το Βέλγιο (pic) Novasports Παναθηναϊκός: Έτσι θα αντικαταστήσει το Τριφύλλι τον Αντίνο Sport24 Who is Who: Ποιος είναι ο Ολλανδός εξτρέμ που συνδέουν με τον Παναθηναϊκό, πόσο κοστίζει https://sport.news-24.gr/ «Στόχος του Παναθηναϊκού ο Μίρον φαν Μπρεντερόντε» γράφουν στο Βέλγιο NewsIT Παναθηναϊκός: Σενάριο για ",
+      "summary": "«Στόχος του Παναθηναϊκού ο Μίρον φαν Μπρεντερόντε» γράφουν στο Βέλγιο NewsIT Παναθηναϊκός: Σενάριο για Γκαμπριέλ Μαρτίνες από τη Μπράγκα Newsbeast «Στο στόχαστρο του Παναθηναϊκού ο Γκαμπριέλ Μαρτίνεθ» Novasports Παναθηναϊκός: Έτσι θα αντικαταστήσει το Τριφύλλι τον Αντίνο Sport24 Who is Who: Ποιος είναι ο Ολλανδός εξτρέμ που συνδέουν με τον Παναθηναϊκό, πόσο κοστίζει https://sport.news-24.gr/ «Στόχος του Παναθηναϊκού ο Μίρον φαν Μπρεντερόντε» γράφουν στο Βέλγιο NewsIT Παναθηναϊκός: Σενάριο για Γκ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθηναϊκό - SPORT24",
+      "title": "Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθηναϊκό - Sport24",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2pmQldJWk9NbXFEUEJ3amZFQjc0RWtHNkRmX3pfcExKSm42WkxNYWhTdWl5R1E4a1BUY2RTSHVDSkNnV3pwb2l2cVVUaU9ydHdKZUp2Wjd3bHg3S0c3bk03UjZFLVdHelBEa2hQYlMtU01aSG1XQ2NEbzRJUmhtXzdFRUd6c2FZTHZzbUFseTRHWnctSUVpTWIzamJzSUdfSjJoS1RlWkpQS0VIV184VUEzRzVsY2FVcEHSAb8BQVVfeXFMT2FqQ01vd1EyZXpmMDdxV2Z2N0owZGJRRHJtUktuVXhSbTc5N3kwR0M4RHY5UDZFSDY1UXE1clJxdk5mQTZfTWhnYl90eFdieGp3TTdZY3J0VmlmWjY4c29PNHBtazFrc21Bc2paVFVSMTVlWEFCeEVBUHk4RWxXSVI5ckNpMktGWno1bzFJdWxzZ3QxZmx0SXJhUVZELVBLbWRySHBrNFE0YnNwdnNMc2FEMlNhY0JYTTVJcllJZjg?oc=5",
       "pubDate": "2026-11-28T20:07:00Z",
       "date": "2026-11-28T20:07:00Z",
-      "summary": "Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθηναϊκό SPORT24 Ο Ζαρουρί... απέκλεισε τον Μέσι Μακεδονικό Πρακτορείο Ειδήσεων Σοκ για τον Μέσι και την Ίντερ Μαϊάμι: Αποκλεισμός με γκολ στο φινάλε από την Κολόμπους Skai.gr Εφιαλτικό το 2026 για την Ίντερ Μαϊάμι, έκλεισε τη σεζόν χωρίς τίτλο ProtoThema Ασίστ του Ζαρουρί στον αποκλεισμό της Ίντερ Μαϊάμι και του Μέσι από το MLS Gazzetta.gr Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθηνα",
+      "summary": "Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθηναϊκό Sport24 Ο Ζαρουρί... απέκλεισε τον Μέσι Μακεδονικό Πρακτορείο Ειδήσεων Σοκ για τον Μέσι και την Ίντερ Μαϊάμι: Αποκλεισμός με γκολ στο φινάλε από την Κολόμπους Skai.gr MLS: Εκτός playoffs η Ίντερ Μαϊάμι του Μέσι από την Κολόμπους Κρου του Ζαρουρί Newsbeast Εφιαλτικό το 2026 για την Ίντερ Μαϊάμι, έκλεισε τη σεζόν χωρίς τίτλο ProtoThema Παναθηναϊκός: Ο Ζαρουρί τα σπάει στις ΗΠΑ και δημιουργεί σενάρια για τον Παναθη",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "ΜακΚόλουμ: «Ο Παναθηναϊκός θα μπορούσε να είναι στο 13-1 ρεκόρ, είναι ακόμα στο 65% των δυνατότητων του - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSDZzVGQ4V0N3VFN0WWZsX1poVjdORWpCZHpGVWlFVVlOZFhYcnNyMVNTRWkwQmxHV0QzYUoxNHFtTmJERVFTVlVsaHlOd1NmS0l0eVJNM1JPM3lsMUhkeUJVQk1DSVkxYjBYTTJQM19vQzRaT1ZDV2FGQ3lQc28xQzQxdF91Qy00blJpRExvVkpWMGRjNERNQnBlR2IzTWx6d2staUJfaTBlX0hCM3l4N2taMzl0ZnlkMWFRT1d4SDVUZHhCazJoME1LS0ZubHljdTk4YnRVTXRqR1VienNZZnZKeElqU3V5M2Rub3BqUUxkMnZzVWtYRmVGNDlvWEoza3B2TU1Ddw?oc=5",
+      "pubDate": "2026-11-28T19:25:57Z",
+      "date": "2026-11-28T19:25:57Z",
+      "summary": "ΜακΚόλουμ: «Ο Παναθηναϊκός θα μπορούσε να είναι στο 13-1 ρεκόρ, είναι ακόμα στο 65% των δυνατότητων του Novasports ΜακΚόλουμ: «Τρένο που δεν μπορείς να το σταματήσεις ο Παναθηναϊκός, ταβάνι του Ολυμπιακού είναι ο ουρανός Gazzetta.gr Ο ΜακΚόλουμ αποθέωσε τον Ολυμπιακό: “Με αυτή τη χημεία ταβάνι του είναι ο ουρανός” Sport24 ΜακΚόλουμ για Ολυμπιακό: «Με τέτοια χημεία και συντροφικότητα ταβάνι του είναι ο ουρανός»! bwinΣΠΟΡ FM 94.6 ΜακΚόλουμ: «Ο Παναθηναϊκός έμοιαζε με τρένο που δεν σταματούσε κανεί",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
