@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:11:44Z",
+  "updated": "2026-12-06T01:19:23Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 5
+      "count": 7
     }
   },
   "items": [
@@ -838,6 +838,17 @@
       "image": ""
     },
     {
+      "title": "Μπούτσκος στο Gazz Floor: «Ο Ομπράντοβιτς βρήκε τη χημεία που χρειάζεται για να εξελίσσεται ο Παναθηναϊκός» - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVlmZUdpMzVZNkJHN1V6LS1ORDJiUDMtdlRxaEhVeF9ZUV9wLWYyczFpVFNxenBrRThSeDRhbk1ZcXBZWlJJcG5XeExTcXdhWnhQM3VuaW1QeGM1WTJGemJubW50S2FHZDZocENHM1pwbWtQNFR1SVRXMnZoU1gwLTZhZS1SWGJOVFUzZjdqdnVqRGdFTXNoRnZjYzEtTWNPSXE2MEZjTFBPOWZrcW91eS1pQdIBuAFBVV95cUxQWEpBN3ZjeENyZWpEa1NBMXpsbnZqbmJhNVNHT1dObTNqV08xUGRQc01pUGlLMmZ2SEtma1VsYjJBbmRnZ2pHMEI1UzNuUFpYeWduZ2lMOXNrT0g1NG5rckRWTGlULWpKQTY0aXlGeFFMQkUycUNvU2MydGhPcEpLelpJZTRtaTVlQXU5S3F6dTBDNko1Q3lRZG5hMDZmRkp3dW9yZEpXT2pwUTF5ZGcxNFVvaVVlYjBP?oc=5",
+      "pubDate": "2026-12-05T10:00:00Z",
+      "date": "2026-12-05T10:00:00Z",
+      "summary": "Μπούτσκος στο Gazz Floor: «Ο Ομπράντοβιτς βρήκε τη χημεία που χρειάζεται για να εξελίσσεται ο Παναθηναϊκός» Gazzetta.gr Επεισόδια στην Κωνσταντινούπολη μεταξύ Ελλήνων και Τούρκων οπαδών μετά το Μπεσίκτας-Παναθηναϊκός, δείτε βίντεο ProtoThema Ελεύθεροι οι δύο φίλοι του Παναθηναϊκού που κρατήθηκαν στην Κωνσταντινούπολη μετά από τα επεισόδια Skai.gr Ασταμάτητος και στην Πόλη Alpha Tv Παναθηναϊκός AKTOR: Οι τανάλιες και το στοιχείο του αιφνιδιασμού Sport24 Μπούτσκος στο Gazz Floor: «Ο Ομπράντοβιτς β",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
       "title": "Ολυμπιακός: Πώς οι ερυθρόλευκοι απέκτησαν τον Ζότα Σίλβα, που ήταν ο μεγάλος μεταγραφικός στόχος του Παναθηναϊκού - Sport24",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnFIaWFWVHRpOVFtTVZnaXVzUS1DUWRBT2Nxa0pRbmhNTG54SHpKcHJqYXhxemV5ZERCZXBMSTQ0a0ZFWUhiSno4RnpvdWhncmZhUzIyb2Rhbkkwc2h1QmN2NkhpQWc4Wk5nZFNPb0RyWWdQMUVGdGFDd2ZGMXJtajZPTG00RHhyM0ZNSnlZTjFWaWNVbDFYeldwanU5TmxhdUVjclJzS3N1S1pvc3VNRHlkQzd4bVNfdGcwZjdoOFBfa05y0gHKAUFVX3lxTFBjQ2tLczBmMDFYUlpxQ09TOFpROWUycThtN3RxT2NGMU9VRERkZlA5X3Q4N0NRN205Z3paX2JmMzQ3OF9JMkg0MkZmbk92MXNsNnFoa3NyNjJVWGxzX3NnTDV6azhrZHJLYWtlR2Vld05jcWU1dl9pTDhtdUdSWTk4dVlOZERwODZuaGdZVFp3OU9xMWFWV0hTUGJ1Rjc3eDJ5ZkM4aHVGUXZzbHhlN3EtT3gzd2EwUkNWZHlFb0JnYnVqR2pnMHBuTnc?oc=5",
       "pubDate": "2026-12-05T21:46:00Z",
@@ -849,11 +860,22 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Η επιστροφή του Αταμάν και η αγκαλιά με τον Ομπράντοβιτς (vids) - In.gr",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQREhLRUh3ZDc1RFhlTHZhcGROV29GdXBDa1Y0LVBKQXdHWUc1dTRHTTZQVVgyVV8ydU9uckZ3TEgyMm5OSkZJM0k2SXBFN1RScWR1bGZwcmdIT2FDazVrT0RSUHIxN2FjZlhzUTZpS0dmbzNqV1VObldiXzBBUmtRd0hUZGNWMERYT0ItX3BiWlJIVVZBWndYVW5wUU9WVlF6b3hfaU9DcUtfYk9CdGh2UEdhT193N0JHZkRzU1RoRkVnLVFFRGJLMER5Q1lxZ2_SAdQBQVVfeXFMUDl0dFBpcmpLN0UtM001YXJvLVZTUEZZVGsxYmcxcUVjTXVDOUluaFllRDAtSTYzb1dtZVJuZjhJQ3FwRHQxaTdXVmZha1pKM0ZqQy1KbHk0X3NZeXktZzY2aW1zTTRpbFJyUURRR2h2Z0RKYlhQUjlDbEJvWnJzNTY2UF9lbDBOQU4zX256TEs0Yk5RajZFRDNQQzBVMUMwVjRrYUwzN1NkRVJoanBMWUZpNDVVS2FDbEw0RkNIdFpZN3FDSEtEUjBYRnNGN2p0aUxiZlY?oc=5",
-      "pubDate": "2026-12-05T07:55:39Z",
-      "date": "2026-12-05T07:55:39Z",
-      "summary": "Παναθηναϊκός: Η επιστροφή του Αταμάν και η αγκαλιά με τον Ομπράντοβιτς (vids) In.gr Επεισόδια στην Κωνσταντινούπολη μεταξύ Ελλήνων και Τούρκων οπαδών μετά το Μπεσίκτας-Παναθηναϊκός, δείτε βίντεο ProtoThema Ελεύθεροι οι δύο φίλοι του Παναθηναϊκού που κρατήθηκαν στην Κωνσταντινούπολη μετά από τα επεισόδια Skai.gr Ασταμάτητος και στην Πόλη Alpha Tv Παναθηναϊκός AKTOR: Οι τανάλιες και το στοιχείο του αιφνιδιασμού Sport24 Παναθηναϊκός: Η επιστροφή του Αταμάν και η αγκαλιά με τον Ομπράντοβιτς (vids) I",
+      "title": "Ολυμπιακός: Ο τραυματισμός του Τζόουνς και τα δεδομένα ενόψει Παναθηναϊκού - in.gr",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONkZUZlFpWTJnSUFFZWhFbS1ITE5wMHpqeHdLTUoxZms5STJhVjBGdkpIY2hfR01ydjMyM002VEg1SzNWZFhpejFod0I3d3hrNkd4bXh5ZGJjUThCbnZNWHlhNTlsX1dnb3MzV2d1T2JlakFHUWlVeDZIV3pBRGpuaFdTOE9aYUdocjkwMS00amVGQkhpb3pyX0RhLVcweXpXcC0yR2o4OGdLdlk4WG1JUUhORVRwUE9iS1lkbV9Wd1AwQmVuWUdGMXdoUFk0dlXSAdQBQVVfeXFMUFYwdG9Vc1NkSGpVaXA4VnlxOWNUWXFwcUU1NXJhVjBPUkNCQkhIcjZYZzlsZ2xnbS15dmhWOUZwV05TT1VqaGtvazY4dFF3YTdyc0lnTDZua0NVNnZRQmJKdHVncGtjUThmWlJnY3V3Y3EzcVJfY05VQTB0WDFkNU5QY1p6bzdUd1FWY3BHNXFuVngwcE1xR3lqcl9EenExaHZSLU51UDhIQlFxQ0t0ODNsX0o4NWFLSXhBb0NCWFNpMVJfV0hpeFRLWlA5TEZxMFVxdUk?oc=5",
+      "pubDate": "2026-12-05T11:20:33Z",
+      "date": "2026-12-05T11:20:33Z",
+      "summary": "Ολυμπιακός: Ο τραυματισμός του Τζόουνς και τα δεδομένα ενόψει Παναθηναϊκού in.gr Ολυμπιακός: Με 13 παίκτες στη Λευκάδα, ποιοι έμειναν εκτός Sport24 Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός, εκτός ξανά ο Ντόρσεϊ Μακεδονικό Πρακτορείο Ειδήσεων Χωρίς Φουρνιέ και Τζόουνς ο Ολυμπιακός κόντρα στη Λευκάδα ProtoThema Τζόουνς: Ενοχλήσεις στο γόνατο κι ανησυχία στον Ολυμπιακό Eurohoops Ολυμπιακός: Ο τραυματισμός του Τζόουνς και τα δεδομένα ενόψει Παναθηναϊκού in.gr Ολυμπιακός: Με 13 παίκτες στη ",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: Πάγωσαν οι παίκτες του Ζέλικο Ομπράντοβιτς, μετά την άσχημη πτώση του Μπίρσεν στο Μπεσίκτας – Παναθηναϊκός - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOTc1el9vaXBCeFVZajNrSkdZLV94S3ZWaXlwbU40TDlRcEZiLWpDYUN5TlB6X0w3Ml8tSkJMU2Y1YnJfNFg5cEk4eEs4ODhzTXlrQktBbExsX0tLX1FPXzJYNmpiOGNkTThtcFdMRzRtYWNTMjhTNDRsZlZYdjNZWnI4VXlxZndzeV9EdUhKUHhON20zRWZhZHVPb2VlYVl3anMwOTdmLUQ4ZWJrb01sRmpmSlQyS2ptRk43eUJvcktYVktLX0VwSG1RbjQzcy1FN1pyUVRDUEl0Z3oyX1ZIdEo2N1g1bm1hRUtmdUJqWjBaLWJCUkRCSVVhY19hd9IBgwJBVV95cUxOUmhuMU94eUlVLWxlTmNlTnY3TDluTmhUVnEtVDJnbzF6aTM2RlhWTjFTTW1DXzRoNTlnZG9oLU5XOFpZcHhOTnZoeU8zU1Z6cHNoS0dyQUlNY3Rpd3IxdzV6QklSTmxEdXB6eVRMSnU3VV9TcHVab1BUQ1FqdWNfOG13SUh6NlhyejZsUDh4MUxyUXZWejA0X3I0U1N6Qk90T21hTUlRN1hiOFdsOWFtZHFtTUpLeGhzaWI2b1VkanAzRi00TWNTTFdrVEJncGhuY3BuOHlZS2szZjdteHhEVW5LWmtjY3JmQWxtakZxYUlqeEZrR0ltWFdZZFBIMF9fcnBr?oc=5",
+      "pubDate": "2026-12-04T18:59:00Z",
+      "date": "2026-12-04T18:59:00Z",
+      "summary": "Παναθηναϊκός: Πάγωσαν οι παίκτες του Ζέλικο Ομπράντοβιτς, μετά την άσχημη πτώση του Μπίρσεν στο Μπεσίκτας – Παναθηναϊκός Sport24 Ο γιατρός του Παναθηναϊκού «έσωσε» τον Μπιρσέν μετά τον σοκαριστικό τραυματισμό του, βίντεο ProtoThema Μπεσίκτας – Παναθηναϊκός AKTOR: Πώς ο γιατρός των πρασίνων έσωσε τη ζωή του Μπίρσεν Sport24 Εξιτήριο πήρε ο Μετεκάν Μπιρσέν μετά τον τραυματισμό του στον αγώνα με τον Παναθηναϊκό Μακεδονικό Πρακτορείο Ειδήσεων Σοβαρός τραυματισμός για τον Μπιρσέν στο Μπεσίκτας – Παναθ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
