@@ -720,10 +720,6 @@
 
                       <div className="pt-2 border-t border-black/5 dark:border-white/5 flex items-center justify-between text-xs font-bold">
                         <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-pao-green dark:text-emerald-400 hover:underline">Διάβασε →</a>
-                        <button onClick={() => shareOnTwitter(item.title, item.link)}
-                          className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/10 hover:bg-sky-500 hover:text-white transition flex items-center gap-1 text-[11px] font-black">
-                          <span>🐦</span> Tweet
-                        </button>
                         <button onClick={() => shareGeneral(item.title, item.link)} className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/10 hover:bg-pao-green hover:text-white transition text-[11px] font-black">↗ Share</button>
                       </div>
                     </article>
