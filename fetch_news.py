@@ -37,6 +37,10 @@ SOURCES = [
     {"name": "Trifilara", "type": "rss", "url": "https://www.trifilara.gr/feed/", "color": "#2d8a2d", "sport": "football"},
     {"name": "Gazzetta PAO", "type": "rss", "url": "https://www.gazzetta.gr/teams/panathinaikos/rss", "color": "#ff6b00", "sport": "basket"},
     {"name": "Google News PAO", "type": "rss", "url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael", "color": "#4285f4", "sport": "other", "title_only_filter": True},
+    {"name": "Novasports", "type": "rss", "url": "https://www.novasports.gr/feed", "color": "#7b2d8b", "sport": "other", "title_only_filter": True},
+    {"name": "Google News Ποδόσφαιρο", "type": "rss", "url": "https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el", "color": "#4285f4", "sport": "football", "title_only_filter": True},
+    {"name": "Google News Μπάσκετ", "type": "rss", "url": "https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el", "color": "#4285f4", "sport": "basket", "title_only_filter": True},
+    {"name": "Google News Βόλεϊ", "type": "rss", "url": "https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el", "color": "#4285f4", "sport": "other", "title_only_filter": True},
 ]
 
 
