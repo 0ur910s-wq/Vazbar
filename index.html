@@ -413,7 +413,7 @@
     function NewsImage({ src, alt }) {
       const [bad, setBad] = useState(false);
       if (!src || bad) {
-        return <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-pao-darkgreen to-pao-green"><svg viewBox="0 0 100 100" className="w-20 h-20 opacity-90"><path d="M50 48 C38 30 42 12 50 6 C58 12 62 30 50 48Z" fill="#b7f0c2"/><path d="M46 52 C28 52 14 42 12 32 C22 26 40 34 46 52Z" fill="#b7f0c2"/><path d="M54 52 C72 52 86 42 88 32 C78 26 60 34 54 52Z" fill="#b7f0c2"/><path d="M50 54 Q48 76 40 92" stroke="#b7f0c2" strokeWidth="6" fill="none" strokeLinecap="round"/></svg></div>;
+        return <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-pao-darkgreen to-pao-green"><svg viewBox="0 0 100 100" className="w-24 h-24 opacity-95"><path d="M50 44 C36 44 28 32 30 20 C32 9 44 6 50 16 C56 6 68 9 70 20 C72 32 64 44 50 44Z" fill="#fff"/><path d="M46 50 C34 58 20 56 14 46 C9 37 16 27 27 31 C34 26 45 36 46 50Z" fill="#fff"/><path d="M54 50 C66 58 80 56 86 46 C91 37 84 27 73 31 C66 26 55 36 54 50Z" fill="#fff"/><path d="M50 52 Q52 74 42 90 Q50 92 56 84 Q58 68 54 54Z" fill="#fff"/></svg></div>;
       }
       return (
         <img src={src} alt={alt} loading="lazy" referrerPolicy="no-referrer"
@@ -625,7 +625,7 @@
           {/* HEADER BAR */}
           <header className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-2xl bg-white dark:bg-[#111c11] border border-black/10 dark:border-white/10 shadow-sm">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-2xl bg-pao-green flex items-center justify-center shadow-lg shadow-pao-green/30"><svg viewBox="0 0 100 100" className="w-10 h-10"><path d="M50 48 C38 30 42 12 50 6 C58 12 62 30 50 48Z" fill="#fff"/><path d="M46 52 C28 52 14 42 12 32 C22 26 40 34 46 52Z" fill="#fff"/><path d="M54 52 C72 52 86 42 88 32 C78 26 60 34 54 52Z" fill="#fff"/><path d="M50 54 Q48 76 40 92" stroke="#fff" strokeWidth="6" fill="none" strokeLinecap="round"/></svg></div>
+              <div className="w-12 h-12 rounded-2xl bg-pao-green flex items-center justify-center shadow-lg shadow-pao-green/30"><svg viewBox="0 0 100 100" className="w-10 h-10"><path d="M50 44 C36 44 28 32 30 20 C32 9 44 6 50 16 C56 6 68 9 70 20 C72 32 64 44 50 44Z" fill="#fff"/><path d="M46 50 C34 58 20 56 14 46 C9 37 16 27 27 31 C34 26 45 36 46 50Z" fill="#fff"/><path d="M54 50 C66 58 80 56 86 46 C91 37 84 27 73 31 C66 26 55 36 54 50Z" fill="#fff"/><path d="M50 52 Q52 74 42 90 Q50 92 56 84 Q58 68 54 54Z" fill="#fff"/></svg></div>
               <div>
                 <h1 className="text-xl md:text-2xl font-black tracking-tight">Πράσινα Νέα</h1>
                 <p className="text-xs font-bold text-pao-green dark:text-emerald-400">ΜΟΝΟ ΠΑΝΑΘΗΝΑΪΚΟΣ • LIVE ΑΠΟ {sourceNames.length} ΠΗΓΕΣ</p>
