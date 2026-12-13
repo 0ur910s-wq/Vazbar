@@ -447,24 +447,10 @@
       const [searchQuery, setSearchQuery] = useState("");
       const [limit, setLimit] = useState(36);
       const [weather, setWeather] = useState({ city: "Αθήνα", temp: "--°C", text: "🌤️ Φόρτωση..." });
-      const [deferredPrompt, setDeferredPrompt] = useState(null);
       const busy = useRef(false);
       const lastRun = useRef(0);
 
-      useEffect(() => {
-        const h = (e) => { e.preventDefault(); setDeferredPrompt(e); };
-        window.addEventListener('beforeinstallprompt', h);
-        return () => window.removeEventListener('beforeinstallprompt', h);
-      }, []);
 
-      const handleInstallApp = () => {
-        if (deferredPrompt) {
-          deferredPrompt.prompt();
-          deferredPrompt.userChoice.then(() => setDeferredPrompt(null));
-        } else {
-          alert("Για να το κάνεις App στο κινητό:\n\n• Στο Chrome: Πάτα τις 3 τελείες (⋮) -> 'Προσθήκη στην αρχική οθόνη' / 'Εγκατάσταση εφαρμογής'\n• Στο Safari (iPhone): Πάτα 'Κοινοποίηση' (Share) -> 'Προσθήκη στην οθόνη αφετηρίας'");
-        }
-      };
 
       const shareOnTwitter = (title, link) => {
         const text = encodeURIComponent(` ${title}\n\n`);
@@ -634,10 +620,6 @@
 
             <div className="flex items-center gap-2 flex-wrap">
               <button onClick={() => shareGeneral("Πράσινα Νέα - Μόνο Παναθηναϊκός", location.href)} className="px-3 py-1.5 rounded-xl bg-black text-white text-xs font-black hover:opacity-90 transition">↗ Share</button>
-              <button onClick={handleInstallApp}
-                className="px-3 py-1.5 rounded-xl bg-pao-green/10 text-pao-green dark:text-emerald-400 border border-pao-green/20 text-xs font-black hover:bg-pao-green/20 transition flex items-center gap-1.5">
-                <span>📱</span> Εγκατάσταση App
-              </button>
 
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-black/5 dark:bg-white/5 text-xs font-bold border border-black/5 dark:border-white/5">
                 <span>📍 {weather.city}</span>
