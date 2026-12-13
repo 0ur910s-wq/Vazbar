@@ -55,7 +55,12 @@
       { key: "newspao",name: "NewsPao",       type: "rss", url: "https://newspao.gr/feed/",   color: "#0a7d2e", sport: "football" },
       { key: "trif",   name: "Trifilara",     type: "rss", url: "https://trifilara.gr/feed/", color: "#2d8a2d", sport: "football" },
       { key: "gazz",   name: "Gazzetta PAO",  type: "rss", url: "https://www.gazzetta.gr/teams/panathinaikos/rss", color: "#ff6b00", sport: "basket" },
-      { key: "google", name: "Google News PAO", type: "rss", url: "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael", color: "#4285f4", sport: "other" }
+      { key: "google", name: "Google News PAO", type: "rss", url: "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael", color: "#4285f4", sport: "other" },
+      { key: "nova", name: "Novasports", type: "rss", url: "https://www.novasports.gr/feed", color: "#7b2d8b", sport: "other" },
+      { key: "sport24", name: "Sport24", type: "rss", url: "https://news.google.com/rss/search?q=site:sport24.gr+%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82&hl=el&gl=GR&ceid=GR:el", color: "#e30613", sport: "football" },
+      { key: "sdna", name: "SDNA", type: "rss", url: "https://news.google.com/rss/search?q=site:sdna.gr+%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82&hl=el&gl=GR&ceid=GR:el", color: "#1d4ed8", sport: "football" },
+      { key: "gfoot", name: "Google News Ποδόσφαιρο", type: "rss", url: "https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el", color: "#4285f4", sport: "football" },
+      { key: "gbask", name: "Google News Μπάσκετ", type: "rss", url: "https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el", color: "#4285f4", sport: "basket" }
     ];
 
     const PROXIES = [
@@ -408,7 +413,7 @@
     function NewsImage({ src, alt }) {
       const [bad, setBad] = useState(false);
       if (!src || bad) {
-        return <div className="w-full h-full flex items-center justify-center text-5xl bg-gradient-to-br from-pao-darkgreen to-pao-green"></div>;
+        return <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-pao-darkgreen to-pao-green"><svg viewBox="0 0 100 100" className="w-20 h-20 opacity-90"><path d="M50 48 C38 30 42 12 50 6 C58 12 62 30 50 48Z" fill="#b7f0c2"/><path d="M46 52 C28 52 14 42 12 32 C22 26 40 34 46 52Z" fill="#b7f0c2"/><path d="M54 52 C72 52 86 42 88 32 C78 26 60 34 54 52Z" fill="#b7f0c2"/><path d="M50 54 Q48 76 40 92" stroke="#b7f0c2" strokeWidth="6" fill="none" strokeLinecap="round"/></svg></div>;
       }
       return (
         <img src={src} alt={alt} loading="lazy" referrerPolicy="no-referrer"
