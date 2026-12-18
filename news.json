@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T19:54:52Z",
+  "updated": "2026-12-18T20:12:20Z",
   "sources": {
     "Athletiko": {
       "ok": true,
-      "count": 26
+      "count": 25
     },
     "NewsPao": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "Novasports": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "Google News Ποδόσφαιρο": {
       "ok": true,
@@ -44,7 +44,7 @@
     "SDNA": {
       "ok": false,
       "count": 0,
-      "msg": "All endpoints failed: https://www.sdna.gr/podosfairo/panathinaikos: HTTP 404 from https://www.sdna.gr/podosfairo/panathinaikos"
+      "msg": "All endpoints failed: https://www.sdna.gr/podosfairo/panathinaikos: HTTP 503 from https://www.sdna.gr/podosfairo/panathinaikos"
     }
   },
   "items": [
@@ -86,7 +86,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-eiche-ti-deyteri-megalyteri-proseleysi-tis-6is-agonistikis-sto-conference-league-123357",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός είχε τη δεύτερη μεγαλύτερη προσέλευση της 6ης αγωνιστικής στο Conference League Περισσότεροι από 42.000 φίλαθλοι παρακολούθησαν την αναμέτρηση του Παναθηναϊκού με την Μπράιτον, με τους «πράσινους» να καταλαμβάνουν τη δεύτερη θέση στη σχετική λίστα του Conference League. πριν 7 ώρες Ανδρέας Πατίτσας",
+      "summary": "Ο Παναθηναϊκός είχε τη δεύτερη μεγαλύτερη προσέλευση της 6ης αγωνιστικής στο Conference League Περισσότεροι από 42.000 φίλαθλοι παρακολούθησαν την αναμέτρηση του Παναθηναϊκού με την Μπράιτον, με τους «πράσινους» να καταλαμβάνουν τη δεύτερη θέση στη σχετική λίστα του Conference League. πριν 8 ώρες Ανδρέας Πατίτσας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -119,7 +119,7 @@
       "link": "https://www.athletiko.gr/mechri-poy-mporei-na-ftasei-o-panathinaikos-sto-conference-league-oi-pithanotites-akomi-kai-gia-to-tropaio-123325",
       "pubDate": null,
       "date": null,
-      "summary": "Μέχρι πού μπορεί να φτάσει ο Παναθηναϊκός στο Conference League - Οι πιθανότητες ακόμη και για το τρόπαιο Το Football Meets Data ανέλυσε τις πιθανότητες του Παναθηναϊκού σε κάθε γύρο του Conference League, κατατάσσοντας τους «πράσινους» μέσα στην δεκάδα των φαβορί για την κατάκτηση του τροπαίου. πριν 9 ώρες Κώστας Τόπας",
+      "summary": "Μέχρι πού μπορεί να φτάσει ο Παναθηναϊκός στο Conference League - Οι πιθανότητες ακόμη και για το τρόπαιο Το Football Meets Data ανέλυσε τις πιθανότητες του Παναθηναϊκού σε κάθε γύρο του Conference League, κατατάσσοντας τους «πράσινους» μέσα στην δεκάδα των φαβορί για την κατάκτηση του τροπαίου. πριν 10 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -141,7 +141,7 @@
       "link": "https://www.athletiko.gr/nea-dynatotita-gia-toys-katochoys-diarkeias-toy-panathinaikoy-pos-tha-mporoyn-na-metavivazoyn-ti-thesi-toys-123318",
       "pubDate": null,
       "date": null,
-      "summary": "Νέα δυνατότητα για τους κατόχους διαρκείας του Παναθηναϊκού - Πώς θα μπορούν να μεταβιβάζουν τη θέση τους Η ΠΑΕ Παναθηναϊκός ενεργοποιεί τη δυνατότητα μεταβίβασης εισιτηρίων διαρκείας μέσω του Gov.gr Wallet, διευκολύνοντας σημαντικά τους φιλάθλους της ομάδας. πριν 10 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Νέα δυνατότητα για τους κατόχους διαρκείας του Παναθηναϊκού - Πώς θα μπορούν να μεταβιβάζουν τη θέση τους Η ΠΑΕ Παναθηναϊκός ενεργοποιεί τη δυνατότητα μεταβίβασης εισιτηρίων διαρκείας μέσω του Gov.gr Wallet, διευκολύνοντας σημαντικά τους φιλάθλους της ομάδας. πριν 11 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -181,22 +181,33 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/7211387.JPG"
     },
     {
-      "title": "Το μήνυμα του Πελίστρι στον κόσμο του Παναθηναϊκού μετά το πρώτο γκολ του έπειτα από 22 μήνες",
-      "link": "https://www.athletiko.gr/to-minima-toy-pelistri-ston-kosmo-toy-panathinaikou-meta-to-proto-ghkol-toy-epeita-apo-22-mines-123294",
+      "title": "Σλούκας και Λεσόρ από το 2024: «Βυθίστηκε» και κάρφωσε ο Γάλλος σέντερ μετά από ασίστ του Ελληνα γκαρντ (video)",
+      "link": "https://www.athletiko.gr/sloykas-kai-lesor-apo-to-2024-vythistike-kai-karfose-o-gallos-senter-meta-apo-asist-toy-ellina-gkarnt-video-123463",
       "pubDate": null,
       "date": null,
-      "summary": "Το μήνυμα του Πελίστρι στον κόσμο του Παναθηναϊκού μετά το πρώτο γκολ του έπειτα από 22 μήνες Ποιο ήταν το πρώτο πράγμα που ήθελε να πει στους φίλους του Παναθηναϊκού ο Φακούντο Πελίστρι και η ξεκάθαρη ατάκα για το μέλλον του. πριν 12 ώρες Κώστας Γουλής",
+      "summary": "Σλούκας και Λεσόρ από το 2024: «Βυθίστηκε» και κάρφωσε ο Γάλλος σέντερ μετά από ασίστ του Ελληνα γκαρντ (video) To δίδυμο που οδήγησε τον Παναθηναϊκό στο ευρωπαϊκό του 2024... χτύπησε και στο Μόναχο. Η απίθανη συνεργασία του Λεσόρ με τον Σλούκα απέναντι στην Μπάγερν. πριν 5 λεπτά Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/7212126.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7212590.jpg"
+    },
+    {
+      "title": "Πρόβλημα με Γιαμπουσέλε στον Παναθηναϊκό, εξετάσεις στο αριστερό γόνατο",
+      "link": "https://www.athletiko.gr/provlima-me-giampoysele-ston-panathinaiko-exetaseis-sto-aristero-gonato-123465",
+      "pubDate": null,
+      "date": null,
+      "summary": "Πρόβλημα με Γιαμπουσέλε στον Παναθηναϊκό, εξετάσεις στο αριστερό γόνατο Ο Γκέρσον Γιαμπουσέλε δεν συνέχισε στο ματς του Παναθηναϊκού κόντρα στην Μπάγερν και αναμένεται να κάνει εξετάσεις. πριν 6 λεπτά Χρήστος Τσάλτας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/5504839.jpg"
     },
     {
       "title": "Απρόοπτο στον Παναθηναϊκό, στα αποδυτήρια ο Γιαμπουσέλε",
       "link": "https://www.athletiko.gr/aproopto-ston-panathinaiko-sta-apodytiria-o-giampoysele-123459",
       "pubDate": null,
       "date": null,
-      "summary": "Απρόοπτο στον Παναθηναϊκό, στα αποδυτήρια ο Γιαμπουσέλε Ο Γκέρσον Γιαμπουσέλε ένιωσε ενοχλήσεις στο πόδι και πήγε αμέσως στα αποδυτήρια μαζί με το ιατρικό επιτελείο των πράσινων. πριν 10 λεπτά Χρήστος Τσάλτας",
+      "summary": "Απρόοπτο στον Παναθηναϊκό, στα αποδυτήρια ο Γιαμπουσέλε Ο Γκέρσον Γιαμπουσέλε ένιωσε ενοχλήσεις στο πόδι και πήγε αμέσως στα αποδυτήρια μαζί με το ιατρικό επιτελείο των πράσινων. πριν 25 λεπτά Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +218,7 @@
       "link": "https://www.athletiko.gr/kataigismos-triponton-apiastos-o-panathinaikos-ektelestika-stin-proti-periodo-123457",
       "pubDate": null,
       "date": null,
-      "summary": "Καταιγισμός τριπόντων: «Απιαστος» ο Παναθηναϊκός εκτελεστικά στην πρώτη περίοδο Ο Γκέρσον Γιαμπουσέλε και οι συμπαίκτες του «πυροβολούσαν» από τα 6,75 στην πρώτη περίοδο απέναντι στην Μπάγερν Μονάχου. πριν 23 λεπτά Μιχάλης Ντόκος",
+      "summary": "Καταιγισμός τριπόντων: «Απιαστος» ο Παναθηναϊκός εκτελεστικά στην πρώτη περίοδο Ο Γκέρσον Γιαμπουσέλε και οι συμπαίκτες του «πυροβολούσαν» από τα 6,75 στην πρώτη περίοδο απέναντι στην Μπάγερν Μονάχου. πριν 38 λεπτά Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +229,7 @@
       "link": "https://www.athletiko.gr/paizoyme-entos-edras-katholiki-apotheosi-gia-ti-12ada-toy-panathinaikoy-sto-sap-garden-video-123452",
       "pubDate": null,
       "date": null,
-      "summary": "«Παίζουμε εντός έδρας»: Καθολική αποθέωση για τη 12άδα του Παναθηναϊκού στο SAP Garden (video) Οι «πράσινοι» είναι σα να παίζουν... εντός έδρας στη Βαυαρία. Δείτε το βίντεο του Παναθηναϊκού με την είσοδο της 12άδας στο παρκέ του γηπέδου της Μπάγερν. πριν 52 λεπτά Μιχάλης Ντόκος",
+      "summary": "«Παίζουμε εντός έδρας»: Καθολική αποθέωση για τη 12άδα του Παναθηναϊκού στο SAP Garden (video) Οι «πράσινοι» είναι σα να παίζουν... εντός έδρας στη Βαυαρία. Δείτε το βίντεο του Παναθηναϊκού με την είσοδο της 12άδας στο παρκέ του γηπέδου της Μπάγερν. πριν 1 ώρα Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -251,7 +262,7 @@
       "link": "https://www.athletiko.gr/i-12ada-toy-panathinaikoy-kontra-sti-mpagern-monachoy-123411",
       "pubDate": null,
       "date": null,
-      "summary": "Η 12άδα του Παναθηναϊκού κόντρα στη Μπάγερν Μονάχου Ο Σιλβέν Φρανσίσκο φωνάζει παρών και ενισχύει τον Παναθηναϊκό στο παιχνίδι της 18ης αγωνιστικής της Euroleague. πριν 1 ώρα Χρήστος Τσάλτας",
+      "summary": "Η 12άδα του Παναθηναϊκού κόντρα στη Μπάγερν Μονάχου Ο Σιλβέν Φρανσίσκο φωνάζει παρών και ενισχύει τον Παναθηναϊκό στο παιχνίδι της 18ης αγωνιστικής της Euroleague. πριν 2 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -262,7 +273,7 @@
       "link": "https://www.athletiko.gr/i-proistoria-toy-panathinaikoy-sto-sap-garden-kai-i-kakisti-fetini-paradosi-tis-mpagern-poy-kaleitai-na-epivevaiosei-123410",
       "pubDate": null,
       "date": null,
-      "summary": "Η προϊστορία του Παναθηναϊκού στο SAP Garden και η κάκιστη φετινή παράδοση της Μπάγερν που καλείται να επιβεβαιώσει Ο Παναθηναϊκός θα παραταχθεί απόψε (18/12, 21.00) στο SAP Garden της Βαυαρίας με σκοπό να επιβεβαιώσει έναν... κανόνα κι όχι να αποτελέσει την εξαίρεση. πριν 3 ώρες Μιχάλης Ντόκος",
+      "summary": "Η προϊστορία του Παναθηναϊκού στο SAP Garden και η κάκιστη φετινή παράδοση της Μπάγερν που καλείται να επιβεβαιώσει Ο Παναθηναϊκός θα παραταχθεί απόψε (18/12, 21.00) στο SAP Garden της Βαυαρίας με σκοπό να επιβεβαιώσει έναν... κανόνα κι όχι να αποτελέσει την εξαίρεση. πριν 4 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -284,7 +295,7 @@
       "link": "https://www.athletiko.gr/prasini-apovasi-sto-monacho-me-mprostarides-nan-kai-giampoysele-me-super-boost-sto-4-40-123356",
       "pubDate": null,
       "date": null,
-      "summary": "Πράσινη απόβαση στο Μόναχο με μπροστάρηδες Ναν και Γιαμπουσέλε, με SUPER BOOST στο 4.40*! Ο Παναθηναϊκός αντιμετωπίζει την Μπάγερν Μονάχου απόψε στις 21:00, για τη EuroLeague. πριν 7 ώρες Newsroom",
+      "summary": "Πράσινη απόβαση στο Μόναχο με μπροστάρηδες Ναν και Γιαμπουσέλε, με SUPER BOOST στο 4.40*! Ο Παναθηναϊκός αντιμετωπίζει την Μπάγερν Μονάχου απόψε στις 21:00, για τη EuroLeague. πριν 8 ώρες Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -311,28 +322,6 @@
       "color": "#00a651",
       "sport": "basket",
       "image": "https://cdn.athletiko.gr/portal-img/default/46/5373140.jpg"
-    },
-    {
-      "title": "«Μέσα» ο Βεζένκοφ και δύο απρόοπτα στον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague",
-      "link": "https://www.athletiko.gr/mesa-o-vezenkof-kai-dyo-aproopta-ston-panathinaiko-to-iatriko-deltio-tis-euroleague-123301",
-      "pubDate": null,
-      "date": null,
-      "summary": "«Μέσα» ο Βεζένκοφ και δύο απρόοπτα στον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague Αναλυτικά το ιατρικό δελτίο και όλες τις απουσίες των ομάδων για τα παιχνίδια της Παρασκευής (18/12) της 18ης αγωνιστικής στη EuroLeague. πριν 12 ώρες Tάσος Μπαλγκάς",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/48/7192043-OUV3y.jpg"
-    },
-    {
-      "title": "Κωδικός... αντίδραση για τον Παναθηναϊκό στο Μόναχο",
-      "link": "https://www.athletiko.gr/kodikos-antidrasi-gia-ton-panathinaiko-sto-monacho-123276",
-      "pubDate": null,
-      "date": null,
-      "summary": "Κωδικός... αντίδραση για τον Παναθηναϊκό στο Μόναχο Ο Παναθηναϊκός βρίσκεται στο Μόναχο για την αναμέτρηση με τη Μπάγερν, με τη νίκη να είναι μονόδρομος. πριν 13 ώρες Χρήστος Τσάλτας",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/7210792-Q2XLm.jpg"
     },
     {
       "title": "Η τριάδα που ξεχώρισε: Οι πόντοι των παικτών στο ημίχρονο Μπάγερν-Παναθηναϊκός",
@@ -489,22 +478,11 @@
       "image": ""
     },
     {
-      "title": "Νίστρουπ: «Εκεί χάθηκε η οκτάδα – Οι οπαδοί μας ήταν τοπ»!",
-      "link": "https://trifilara.gr/nistroup-ekei-chathike-i-oktada-oi-opadoi-mas-itan-top/?utm_source=rss&utm_medium=rss&utm_campaign=nistroup-ekei-chathike-i-oktada-oi-opadoi-mas-itan-top",
-      "pubDate": "2026-12-17T23:21:05Z",
-      "date": "2026-12-17T23:21:05Z",
-      "summary": "Ο Τζέικομπ Νίστρουπ μίλησε για την ευρωπαϊκή πορεία του Παναθηναϊκού, αποθέωσε τον κόσμο του «Τριφυλλιού» και αναφέρθηκε στον τραυματισμό του Λιβάι Γκαρσία και στα μεταγραφικά. The post Νίστρουπ: «Εκεί χάθηκε η οκτάδα – Οι οπαδοί μας ήταν τοπ»! appeared first on Trifilara.gr . Ο Τζέικομπ Νίστρουπ μίλησε για την ευρωπαϊκή πορεία του Παναθηναϊκού, αποθέωσε τον κόσμο του «Τριφυλλιού» και αναφέρθηκε στον τραυματισμό του Λιβάι Γκαρσία και στα μεταγραφικά. The post Νίστρουπ: «Εκεί χάθηκε η οκτάδα – Οι",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
-    },
-    {
       "title": "Μπάγερν Μονάχου - Παναθηναϊκός: Ο Γιαμπουσέλε πήγε στα αποδυτήρια λίγο πριν τη λήξη του ημιχρόνου",
       "link": "https://www.gazzetta.gr/basketball/euroleague/2596396/mpagern-monahoy-panathinaikos-o-giampoysele-pige-sta-apodytiria-ligo",
       "pubDate": "2026-12-18T19:47:57Z",
       "date": "2026-12-18T19:47:57Z",
-      "summary": "Ο Γκέρσον Γιαμπουσέλε αποχώρησε από την αναμέτρηση της Μπάγερν Μονάχου κόντρα στον Παναθηναϊκό, λίγο πριν το φνινάλε του πρώτου ημιχρόνου. Ο Γκέρσον Γιαμπουσέλε αποχώρησε από την αναμέτρηση της Μπάγερν Μονάχου κόντρα στον Παναθηναϊκό, λίγο πριν το φνινάλε του πρώτου ημιχρόνου.",
+      "summary": "Ο Γκέρσον Γιαμπουσέλε αποχώρησε από την αναμέτρηση της Μπάγερν Μονάχου κόντρα στον Παναθηναϊκό, λίγο πριν το φνινάλε του πρώτου ημιχρόνου, με ενοχλήσεις στο γόνατο. Ο Γκέρσον Γιαμπουσέλε αποχώρησε από την αναμέτρηση της Μπάγερν Μονάχου κόντρα στον Παναθηναϊκό, λίγο πριν το φνινάλε του πρώτου ημιχρόνου, με ενοχλήσεις στο γόνατο.",
       "source": "Gazzetta PAO",
       "color": "#ff6b00",
       "sport": "basket",
@@ -786,22 +764,22 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/7212025.jpg?itok=qH4mKsfg"
     },
     {
-      "title": "Παναθηναϊκός: Το Conference League αποθέωσε με post το γκολ του Πελίστρι κόντρα στην Μπράιτον - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUpua1VRNXhyRk5MS1YzdlZ2MElJai1mNC1kdmhleUthZnliM3ZWX2xfZVJmNlBRT2s5ZnpUTDZ0azdKd3ppQWNRRGZGNDl0WlRZU181TTUxSll3U1JITURua1BQVkNwRTZ3V0Z1cWJ6Q3dYY2JwR0xJM2Y0YXZNcU84U1pwN1RZS2xEbmt5RzkyZUN0UGFRWjBsZ0IwVFh0QTlDd1h2eExIUVZERG1ZN2s4b0tBWXE5Q0VCN3lZLVlmVG9T?oc=5",
-      "pubDate": "2026-12-18T15:15:00Z",
-      "date": "2026-12-18T15:15:00Z",
-      "summary": "Παναθηναϊκός: Το Conference League αποθέωσε με post το γκολ του Πελίστρι κόντρα στην Μπράιτον Sport24 Κωστούλας: Η ανάρτηση του φορ της Μπράιτον μετά το γκολ κόντρα στον Παναθηναϊκό και την απευθείας πρόκριση στους 16 του Conference League Sport24 Αυτός ο Παναθηναϊκός δεν ψάχνει για δικαιολογίες kathimerini Ο Παναθηναϊκός και ο Τεττέη ωριμάζουν όμορφα… ProtoThema CL: H στατιστική διαδρομή του Παναθηναϊκού: τα 711,64 χλμ., ο 55% κατοχής και το 85,67 σε σωστές πάσες Μακεδονικό Πρακτορείο Ειδήσεων ",
+      "title": "LIVE: Μπάγερν Μονάχου – Παναθηναϊκός - In.gr",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXFkU1Q4U1FLcHE1RjVENGN0RWNVcS1TZG9mTHBQUG1kN0J6LVBPaDl5TzJVM09ZWmJlWTg0OWwxb0RUMlY0aWp6RWRIUXpnYW1CdlRKaU5qUm8zY1ZmZjctWUxOWlphbVhBal83XzR3dy1tYXpDMFp0Vlh6ZWNJY0MxZUhwN1UycGdLUtIBkgFBVV95cUxOSndTS2VjaTI4UFcwUUdnaV8wV2ZKMWRXRWxWcG9zam1xQUtuWThOVDlLeGlqMXlVQi1PT1NqSHhjN2h4VC04T3dpUlE3S1M4cGg3aDlmVnpWc04xLUJUcTJXNjNjeTFYREEyQ1ZCMDFzaGpTOTlBaWxGUHNyN1FDTXN1WlJzZU5lS044QmFHZm1CZw?oc=5",
+      "pubDate": "2026-12-18T19:01:24Z",
+      "date": "2026-12-18T19:01:24Z",
+      "summary": "LIVE: Μπάγερν Μονάχου – Παναθηναϊκός In.gr Starter ο Ναν με την Μπάγερν: Πόσες φορές έχει ξεκινήσει φέτος βασικός στη EuroLeague Sport24 Μπάγερν Μονάχου - Παναθηναϊκός Live 18-12-2026 | EuroLeague Gazzetta.gr LIVE: Μπάγερν Μονάχου-Παναθηναϊκός Μακεδονικό Πρακτορείο Ειδήσεων Απόψε το Μπάγερν - Παναθηναϊκός: Η ώρα και το κανάλι μετάδοσης του αγώνα LiFO LIVE: Μπάγερν Μονάχου – Παναθηναϊκός In.gr Starter ο Ναν με την Μπάγερν: Πόσες φορές έχει ξεκινήσει φέτος βασικός στη EuroLeague Sport24 Μπάγερν Μο",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "«Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWpGdGJQM2JjWmpldzFNbjNSdGg3Wm9wQUtHMURrSGpTbWx0NGFHVVhwcUFNUEdYMlZvMGg5OEIyeC1MZmhrT0hGZnVvZWlDXzJHY2liQU9pQUdES1E2SzJnOHBYZWg0Ri1jcUxUYUJPckVka2p5YXlONEFvMmRhTHowbWxwNmFEUUtXUTFJaUp2ZHE5Y2hIVTNjdk4?oc=5",
-      "pubDate": "2026-12-18T18:48:39Z",
-      "date": "2026-12-18T18:48:39Z",
-      "summary": "«Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο Gazzetta.gr Η δωδεκάδα του Παναθηναϊκού AKTOR για το ματς με την Μπάγερν στο Μόναχο Sport24 LIVE: Μπάγερν Μονάχου-Παναθηναϊκός 35-46 στο ημίχρονο Μακεδονικό Πρακτορείο Ειδήσεων Μπάγερν Μονάχου - Παναθηναϊκός Live 18-12-2026 | EuroLeague Gazzetta.gr Μπάγερν Μονάχου – Παναθηναϊκός live για την 18η αγωνιστική της Euroleague NewsIT «Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο Gazzetta.gr Η δωδε",
+      "title": "Παναθηναϊκός: Το Conference League αποθέωσε με post το γκολ του Πελίστρι κόντρα στην Μπράιτον - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUpua1VRNXhyRk5MS1YzdlZ2MElJai1mNC1kdmhleUthZnliM3ZWX2xfZVJmNlBRT2s5ZnpUTDZ0azdKd3ppQWNRRGZGNDl0WlRZU181TTUxSll3U1JITURua1BQVkNwRTZ3V0Z1cWJ6Q3dYY2JwR0xJM2Y0YXZNcU84U1pwN1RZS2xEbmt5RzkyZUN0UGFRWjBsZ0IwVFh0QTlDd1h2eExIUVZERG1ZN2s4b0tBWXE5Q0VCN3lZLVlmVG9T?oc=5",
+      "pubDate": "2026-12-18T15:15:00Z",
+      "date": "2026-12-18T15:15:00Z",
+      "summary": "Παναθηναϊκός: Το Conference League αποθέωσε με post το γκολ του Πελίστρι κόντρα στην Μπράιτον Sport24 Κωστούλας: Η ανάρτηση του φορ της Μπράιτον μετά το γκολ κόντρα στον Παναθηναϊκό και την απευθείας πρόκριση στους 16 του Conference League Sport24 Αυτός ο Παναθηναϊκός δεν ψάχνει για δικαιολογίες kathimerini Ο Παναθηναϊκός και ο Τεττέη ωριμάζουν όμορφα… ProtoThema CL: H στατιστική διαδρομή του Παναθηναϊκού: τα 711,64 χλμ., ο 55% κατοχής και το 85,67 σε σωστές πάσες Μακεδονικό Πρακτορείο Ειδήσεων ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -819,22 +797,22 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός AKTOR: “Not great, not terrible” και νοοτροπία - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemM4Z0xOX1NiRjk1TU9rdmR4c0hCTHpaTlI2c1lnRDlWbGNDZFk3dUtialZhOVBfNklMazV1MWVBR0U1c2dwcGE1OHo5b3hLNV9GWGlKZGowRkhqSF9LblFuYWx3Z2kxNEZaQlRxSzNGQmMzMjVUd1J3SEN6c3lwOTdZWlpRTXBPbXVNRk5PeV9jX3NZcHhPZ0ZONlV3dDk2d3hKOXB2aE50UzNUSnBnVV8tT0RiaFJnWXfSAb8BQVVfeXFMTnBtUnJDSmRneENPNkN5NnVRWGZNc0pqc280dy12amJLUVlhdmFRX2szZmxDX096T0FTY2MyYVhrSkhMcFJFRUYzWEhXOFhKVWQ0U3YxU2x0QnFxS0RJRk5Xb0tPN2h5V2h6dzZncm9Pb1M1cUJ6blJFWTdWUDZheEp4SVJLUlVBb2luWGt6UXdfRTZOQ2I1YkMyTmdaU3pfRFc4bUZUR2x1WTNSREczbjh1eXV4Z3JPTF9zcHo0OVE?oc=5",
-      "pubDate": "2026-12-17T08:39:00Z",
-      "date": "2026-12-17T08:39:00Z",
-      "summary": "Παναθηναϊκός AKTOR: “Not great, not terrible” και νοοτροπία Sport24 Το πολύ το «ανακάτεμα» το… βαριέται και ο Ομπράντοβιτς kathimerini Παναθηναϊκός – «Το παρελθόν είναι παρελθόν» λέει ο Ομπράντοβιτς Alpha TV Παναθηναϊκός AKTOR – Ερυθρός Αστέρας 91-103: Στοίχισαν τα λάθη και η αστοχία ΤΟ ΒΗΜΑ Παναθηναϊκός: Από την Πόλη του Φωτός στο… μπλακ αουτ της Αθήνας Gazzetta.gr Παναθηναϊκός AKTOR: “Not great, not terrible” και νοοτροπία Sport24 Το πολύ το «ανακάτεμα» το… βαριέται και ο Ομπράντοβιτς kathimer",
+      "title": "KAE Παναθηναϊκός: Ο Ολυμπιακός έχει κάνει 96 καταγγελίες εναντίον μας, στέρεψαν τα λόγια - ProtoThema",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlc3QVc1ZzNkY1N6cy0zMC0yZjZTaTFzZ1ZLSGxqVGU1T2RHaHhlZ0h6VkRiS0o0TlVuanA0RmlaTGwwdGpIZDNsd0NLX29OSUtha2tubG05bmZBMHkwSlRjYkNpNW02bmJ5N0MtcXRtOVJnOW9SbzR2SUZ2bDItSll0a1pneFlZQ29yZUxUQTE5ZHN3SEp0UGphdU9CMEhIcXJyUnRrWm1jVXF0REVVUVkySkNzVGxIVW1WV191dzFlVWZlNlNGR3JsYlNWRU9SMmc?oc=5",
+      "pubDate": "2026-12-17T19:22:00Z",
+      "date": "2026-12-17T19:22:00Z",
+      "summary": "KAE Παναθηναϊκός: Ο Ολυμπιακός έχει κάνει 96 καταγγελίες εναντίον μας, στέρεψαν τα λόγια ProtoThema ΚΑΕ Παναθηναϊκός: “Μόλις ολοκληρώσαμε την καταμέτρηση των καταγγελιών της κόκκινης ΚΑΕ κατά ημών και του Δημήτρη Γιαννακόπουλου” Sport24 ΚΑΕ Παναθηναϊκός: «96 οι καταγγελίες της ΚΑΕ Ολυμπιακός – Το μόνο μέτρημα που μετρά είναι τα 7, 41, 22 Μακεδονικό Πρακτορείο Ειδήσεων Παναθηναϊκός κατά Ολυμπιακού: “7, 41, 22. Αυτά δε συμφέρει να τα θυμάται όποιος πονά” Eurohoops Παναθηναϊκός – Νέο «καρφί» στον Ο",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Ηρακλής: Χωρίς τρεις κόντρα στον Παναθηναϊκό - SDNA",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSC1kYU9BVllobEhKcE5GRTRQc1lrQnJoVUFvQWZFTjhjV2UzNm1SUFFiQ2h0QlFMM3lCUmRDZUVsSV9Wa1piZWZuMUZGdnNuZ2ZOX052QUNCNmh3dW92MXVfUEtYNDZ1Y0pMeEQySFktdjFlLTJCU2E1Vm04aHdCb2Q2ZDlHeVZ4WmFV?oc=5",
-      "pubDate": "2026-12-18T12:52:35Z",
-      "date": "2026-12-18T12:52:35Z",
-      "summary": "Ηρακλής: Χωρίς τρεις κόντρα στον Παναθηναϊκό SDNA Χωρίς τρεις στο ΟΑΚΑ ο Ηρακλής Μακεδονικό Πρακτορείο Ειδήσεων Ηρακλής: Ο Αθανασιάδης θα εκτίσει την ποινή του με τον Παναθηναϊκό Sport24 Με τον κόσμο του ο Ηρακλής στο ΟΑΚΑ για το ματς με τον Παναθηναϊκό ProtoThema Ηρακλής: Με τρεις απουσίες στο ΟΑΚΑ Novasports Ηρακλής: Χωρίς τρεις κόντρα στον Παναθηναϊκό SDNA Χωρίς τρεις στο ΟΑΚΑ ο Ηρακλής Μακεδονικό Πρακτορείο Ειδήσεων Ηρακλής: Ο Αθανασιάδης θα εκτίσει την ποινή του με τον Παναθηναϊκό Sport24 Μ",
+      "title": "Ξεκίνησε προετοιμασία για Ηρακλή ο Παναθηναϊκός - SDNA",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLXhpNG5sck9EdEtGdDA4S2YzYWdTQ3hVOUJIM29aVVVnWkMyclhLbVJrNjF1NGphQVl6QVFqSlVWTE5DeDJNVnl6R3h3Sm1XM1pmQXZTUl9LUDkxZGlzRDJEZWx0TVZuQnZrQmZQaWM0clg0ZXc1TnhDb3M5VDNFcndTcURNUGFFOVBtdmZGc3U?oc=5",
+      "pubDate": "2026-12-18T14:05:00Z",
+      "date": "2026-12-18T14:05:00Z",
+      "summary": "Ξεκίνησε προετοιμασία για Ηρακλή ο Παναθηναϊκός SDNA Παναθηναϊκός: Μαγνητική το Σάββατο για τον Λιβάι Γκαρσία Sport24 Αγωνία για Λιβάι Γκαρσία στον Παναθηναϊκό NewsIT Παναθηναϊκός: Μαγνητική για τον Λιβάι Γκαρσία, που εντοπίζεται το πρόβλημά του Gazzetta.gr Ανησυχία στον Παναθηναϊκό για Λιβάι Γκαρσία - Το Σάββατο θα κάνει μαγνητική bwinΣΠΟΡ FM 94.6 Ξεκίνησε προετοιμασία για Ηρακλή ο Παναθηναϊκός SDNA Παναθηναϊκός: Μαγνητική το Σάββατο για τον Λιβάι Γκαρσία Sport24 Αγωνία για Λιβάι Γκαρσία στον Π",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -856,18 +834,7 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1ejU2dHk0NFM5WlBObnVXclM2cy1rZGNOcjBPUE4taU95VVNwTm90ZnBNcHdxSXF2eHBYZ25RQ3Q2WmQtUTN3dGZEYmtuakgwR3h4NzM3Z0lkTEoyRFA1Sm1iVFVWWDZtZDQtQWhxQVp6d2dqUzhwNkJmSnprZw?oc=5",
       "pubDate": "2026-12-17T11:04:41Z",
       "date": "2026-12-17T11:04:41Z",
-      "summary": "Τα δεδομένα για τον Παναθηναϊκό στο EuroCup – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Η αντίπαλος του Παναθηναϊκού στους «16» του EuroCup – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Πρόκριση και πρωτιά για τον Απόλλωνα Σμύρνης με θρίαμβο επί της Μπαρτσελόνα Μακεδονικό Πρακτορείο Ειδήσεων Euro Cup: Οι πιθανοί αντίπαλοι του Παναθηναϊκού και του Απόλλωνα Σμύρνης στους “16” της διοργάνωσης Sport24 Τεράστιος Απόλλων, βύθισε την Μπαρτσελόνα και πέταξε στους «16» του Euro Cup! bwinΣΠΟΡ FM 94.6 Τα δ",
-      "source": "Google News PAO",
-      "color": "#4285f4",
-      "sport": "other",
-      "image": ""
-    },
-    {
-      "title": "Αγωνία για Λιβάι Γκαρσία στον Παναθηναϊκό - NewsIT",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFFsNUxkak9rVFBhM2E1bHBscnFVekw4X2ZqM00zMWZqQWNDck5PMG9xcjRhVFRBSTluSHQwYUMtWi1BSWNnZ3M4bDJfR3owSWRBMGhXeFdHSTlodFNUdkd4dkpwNXRZcHdpUFZsZ1l6eUZxZnhKa19oQjFVb0Jrd1BkdjhtbGpsdjEw0gGQAUFVX3lxTE9mZ0NOdmhERGRuaHN4RklPcnZYS0RGSjdsSHlDQnR2cUlxMWxWekFPSUtrYjNkN2tvNURjcWhHWTBMRWdTOFFUWkhSTzNpZTVXNEV5cG1qLXhZcW10OHAwd3U3MDJTM25HUEo5NFE5WGxHSVA2elh2OXQwcEJQNGc4Rm9kLS1nczNWVVZNQVhfYQ?oc=5",
-      "pubDate": "2026-12-17T22:42:37Z",
-      "date": "2026-12-17T22:42:37Z",
-      "summary": "Αγωνία για Λιβάι Γκαρσία στον Παναθηναϊκό NewsIT Παναθηναϊκός: Μαγνητική το Σάββατο για τον Λιβάι Γκαρσία Sport24 Παναθηναϊκός: Μαγνητική για τον Λιβάι Γκαρσία, που εντοπίζεται το πρόβλημά του Gazzetta.gr Ανησυχία στον Παναθηναϊκό για Λιβάι Γκαρσία - Το Σάββατο θα κάνει μαγνητική bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Προπόνηση σε δύο γκρουπ εν όψει Ηρακλή Novasports Αγωνία για Λιβάι Γκαρσία στον Παναθηναϊκό NewsIT Παναθηναϊκός: Μαγνητική το Σάββατο για τον Λιβάι Γκαρσία Sport24 Παναθηναϊκός: Μαγνητική ",
+      "summary": "Τα δεδομένα για τον Παναθηναϊκό στο EuroCup – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Με Χόνβεντ ο Παναθηναϊκός, με Ανόβερο ο Απόλλωνας στους «16» του Euro Cup Μακεδονικό Πρακτορείο Ειδήσεων Η αντίπαλος του Παναθηναϊκού στους «16» του EuroCup – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Euro Cup: Οι πιθανοί αντίπαλοι του Παναθηναϊκού και του Απόλλωνα Σμύρνης στους “16” της διοργάνωσης Sport24 Πόλο: Πρόκριση και πρωτιά για τον Απόλλωνα Σμύρνης με θρίαμβο επί της Μπαρτσελόνα iefimerida.gr Τα δε",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -885,22 +852,22 @@
       "image": ""
     },
     {
-      "title": "Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Παναθηναϊκού - In.gr",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkhNQzZ5NHJDdkVURWdVQXVTdmZxQ0NreDZsNHAteTVZQkk2c1A1M0UwVlplNnFQN3EzS0ZhOGxCNEhCY2Rla19IQ2QtQ3QxZEc0MUxXQ0ZodDY3MGVmU28tVDhWQkxvdnJkVnlxdmxrT0NwRlQ5ZkFiVEx1UFlBcThsd2N4bFZkODN1c3ZJZFdocmdfekNXLVVuV0lBQnJsLWxwczRycVdoNXNkek5KWkFET0dRbzcxcVdCa0VQY0NhbndIRG1OMFhoQ1ZKZ9IB0wFBVV95cUxORHYyQnR5REd6WnRYekk5a2pRNTVTQ3VOaG5iRHE0dGFsU05NMUlBRkNpTmF2NC1vVmg2NkExT2hldzI1SncwR0I1MFBvNk5UWUNHSnV5NXNJYmRaVU1YMjRFa3FFZG43bXdIbURwbkdoQThnYVFTNll4OV81dWxxZllRWDBfemtEcHo5WnRZSDBMbzV5N3Z6Ny1CUG1IbF9mejZvQVVncFpZSEgxMV9VOUIzQk1hUGpsdkxOTF9BWm9Hbi1OTDY5Z0ZZZnhfUjZkS3pB?oc=5",
-      "pubDate": "2026-12-17T22:25:34Z",
-      "date": "2026-12-17T22:25:34Z",
-      "summary": "Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Παναθηναϊκού In.gr Η Ρεάλ άντεξε στην αντεπίθεση της Βαλένθια Μακεδονικό Πρακτορείο Ειδήσεων EuroLeague: Στη Ρεάλ το ισπανικό ντέρμπι με τη Βαλένθια, η Φενέρμπαχτσε έπιασε τον Ολυμπιακό στις 13 νίκες ProtoThema Euroleague: Νίκες για Φενέρμπαχτσε και Ρεάλ Μαδρίτης NewsIT Βαθμολογία EuroLeague: Πως διαμορφώθηκε μετά τα ματς της Πέμπτης (17/12) Gazzetta.gr Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Πα",
+      "title": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNODI0elltczJ4aURPMW9TRFJvdXliWHFDajkwNWt4bll0cjY1QXRyUG83RTRrczNIVGUzdUE2bFpBM2psVGtFejNVTnVOZW1YLVJJMkY1VHNjWmhfcy1zU01maVJuOEtXVDRYNnY0WFo1NGZLR1JhLUZEanBDbTNVMEE0dVdSU0Q2Qmo5R19LQzY3WTBSSVd1QzdJMkNCYzRiZnlXd3hPVWRWamdsQVh2RTRUWWRWb01FcEJGaGZBOG5BLXhmUHlUS01OMk9tRlFyYV8zUDBaSUFYVlMwOHRtS25Hdm52SXVJckQyVEV2aV9VZWRTTkw0dWRHWXR6eE120gGGAkFVX3lxTE5MRktlaFA0RGNITlE2dEZ5bGJDS0p5VXhfQjkwMTg1QXQ0cFRKU3Z0Y3ZtV25hU1VDUERkN2ZYRkdyZlo5UnMwMkI0N2VDaFgtRml4alhEeThNeDZIMGkxLWZDZ3BHanNIcTMwbnhMbzd5SldIZUg2MmpTQ2Q0V3R4MFIxWDJ3R3RqMWtheTZkSmQ5cVBnZ1NkYURBZmVqNTE1bkZpMEZ6Wl9XUFMwMWhYMTNaYkhoM3ZjNzktc3NBT1dtRURlLTRQZGZzSFdXckhWUEZONlpOY09EVndqdTJPQ1VDNjA0V2pXdUxwa016d2pvSVc1OVlwNEJPb0NsQ3dLU09KMEE?oc=5",
+      "pubDate": "2026-12-17T22:03:00Z",
+      "date": "2026-12-17T22:03:00Z",
+      "summary": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24 UEFA: Οι θέσεις 10 και 12 της Ελλάδας, ο 31ος Ολυμπιακός και η κατάταξη των συλλόγων μας στην Ευρώπη η ναυτεμπορικη Στην 10η θέση η Ελλάδα, μια «ανάσα» πίσω η Τσεχία Μακεδονικό Πρακτορείο Ειδήσεων Ο Παναθηναϊκός κέρδισε 165 θέσεις στην κατάταξη της UEFA από το 2024 ProtoThema Παρέμεινε στην 10η θέση της Uefa η Ελλάδα Alpha TV Βαθμολογία UEFA: Χρυσάφι ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNODI0elltczJ4aURPMW9TRFJvdXliWHFDajkwNWt4bll0cjY1QXRyUG83RTRrczNIVGUzdUE2bFpBM2psVGtFejNVTnVOZW1YLVJJMkY1VHNjWmhfcy1zU01maVJuOEtXVDRYNnY0WFo1NGZLR1JhLUZEanBDbTNVMEE0dVdSU0Q2Qmo5R19LQzY3WTBSSVd1QzdJMkNCYzRiZnlXd3hPVWRWamdsQVh2RTRUWWRWb01FcEJGaGZBOG5BLXhmUHlUS01OMk9tRlFyYV8zUDBaSUFYVlMwOHRtS25Hdm52SXVJckQyVEV2aV9VZWRTTkw0dWRHWXR6eE120gGGAkFVX3lxTE5MRktlaFA0RGNITlE2dEZ5bGJDS0p5VXhfQjkwMTg1QXQ0cFRKU3Z0Y3ZtV25hU1VDUERkN2ZYRkdyZlo5UnMwMkI0N2VDaFgtRml4alhEeThNeDZIMGkxLWZDZ3BHanNIcTMwbnhMbzd5SldIZUg2MmpTQ2Q0V3R4MFIxWDJ3R3RqMWtheTZkSmQ5cVBnZ1NkYURBZmVqNTE1bkZpMEZ6Wl9XUFMwMWhYMTNaYkhoM3ZjNzktc3NBT1dtRURlLTRQZGZzSFdXckhWUEZONlpOY09EVndqdTJPQ1VDNjA0V2pXdUxwa016d2pvSVc1OVlwNEJPb0NsQ3dLU09KMEE?oc=5",
-      "pubDate": "2026-12-17T22:03:00Z",
-      "date": "2026-12-17T22:03:00Z",
-      "summary": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24 UEFA: Οι θέσεις 10 και 12 της Ελλάδας, ο 31ος Ολυμπιακός και η κατάταξη των συλλόγων μας στην Ευρώπη η ναυτεμπορικη Στην 10η θέση η Ελλάδα, μια «ανάσα» πίσω η Τσεχία Μακεδονικό Πρακτορείο Ειδήσεων Ο Παναθηναϊκός κέρδισε 165 θέσεις στην κατάταξη της UEFA από το 2024 ProtoThema Παρέμεινε στην 10η θέση της Uefa η Ελλάδα Alpha TV Βαθμολογία UEFA: Χρυσάφι ",
+      "title": "Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Παναθηναϊκού - In.gr",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkhNQzZ5NHJDdkVURWdVQXVTdmZxQ0NreDZsNHAteTVZQkk2c1A1M0UwVlplNnFQN3EzS0ZhOGxCNEhCY2Rla19IQ2QtQ3QxZEc0MUxXQ0ZodDY3MGVmU28tVDhWQkxvdnJkVnlxdmxrT0NwRlQ5ZkFiVEx1UFlBcThsd2N4bFZkODN1c3ZJZFdocmdfekNXLVVuV0lBQnJsLWxwczRycVdoNXNkek5KWkFET0dRbzcxcVdCa0VQY0NhbndIRG1OMFhoQ1ZKZ9IB0wFBVV95cUxORHYyQnR5REd6WnRYekk5a2pRNTVTQ3VOaG5iRHE0dGFsU05NMUlBRkNpTmF2NC1vVmg2NkExT2hldzI1SncwR0I1MFBvNk5UWUNHSnV5NXNJYmRaVU1YMjRFa3FFZG43bXdIbURwbkdoQThnYVFTNll4OV81dWxxZllRWDBfemtEcHo5WnRZSDBMbzV5N3Z6Ny1CUG1IbF9mejZvQVVncFpZSEgxMV9VOUIzQk1hUGpsdkxOTF9BWm9Hbi1OTDY5Z0ZZZnhfUjZkS3pB?oc=5",
+      "pubDate": "2026-12-17T22:25:34Z",
+      "date": "2026-12-17T22:25:34Z",
+      "summary": "Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Παναθηναϊκού In.gr Η Ρεάλ άντεξε στην αντεπίθεση της Βαλένθια Μακεδονικό Πρακτορείο Ειδήσεων EuroLeague: Στη Ρεάλ το ισπανικό ντέρμπι με τη Βαλένθια, η Φενέρμπαχτσε έπιασε τον Ολυμπιακό στις 13 νίκες ProtoThema Euroleague: Νίκες για Φενέρμπαχτσε και Ρεάλ Μαδρίτης NewsIT Βαθμολογία EuroLeague: Πως διαμορφώθηκε μετά τα ματς της Πέμπτης (17/12) Gazzetta.gr Δείτε τη βαθμολογία της Euroleague πριν τα ματς του Ολυμπιακού και του Πα",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -951,6 +918,17 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός: Πρόβλημα με Γιαμπουσέλε – Αποχώρησε για τα αποδυτήρια με ενοχλήσεις!",
+      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296943/panathinaikos-provlima-me-giampousele-apoxorise-gia-ta-apodytiria-me-enoxliseis/",
+      "pubDate": "2026-12-18T20:00:12Z",
+      "date": "2026-12-18T20:00:12Z",
+      "summary": "Πρόβλημα με τον Γκέρσον Γιαμπουσέλε προέκυψε στην αναμέτρηση με την Μπάγερν για τον Παναθηναϊκό, καθώς ο Γάλλος φόργουορντ αποχώρησε για τα αποδυτήρια με ενοχλήσεις στο πόδι. Το περιστατικό σημειώθηκε προς το τέλος της δεύτερης περιόδου, όταν η μπάλα κατευθύνθηκε προς το πόδι του και εκείνος δεν πάτησε σωστά στο παρκέ, με αποτέλεσμα να αισθανθεί πόνο και να πιάσει το συγκεκριμένο σημείο. Ο Γιαμπουσέλε κατευθύνθηκε αμέσως στον πάγκο, όπου δέχθηκε τις πρώτες βοήθειες από το ιατρικό επιτελείο. Στη ",
+      "source": "Novasports",
+      "color": "#7b2d8b",
+      "sport": "other",
+      "image": "https://www.novasports.gr/wp-content/uploads/2026/10/yabusele-3.jpg"
+    },
+    {
       "title": "Παναθηναϊκός: Στη 12άδα με Μπάγερν ο Φρανσίσκο",
       "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296561/panathinaikos-sti-12ada-me-mpagern-o-fransisko/",
       "pubDate": "2026-12-18T18:14:58Z",
@@ -995,22 +973,22 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Η ενδεκάδα των πρασίνων για την κρίσιμη αναμέτρηση με την Μπράιτον - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDBjWVdKcDZzRWlLMGlWX1pHcW04REN2Y2twRnBmNXR5Z19HbTMtUHVKS0ZBQl93czJDQlBxcDBjZklaM2tIWUJ1d2R6RnY0QkpocUtRRjUtRHppX1RoYU9pYjI0RmlkR19aM3oxSDJfclVCbHF2NDgxc1V4bkRZV2RIeWJRR09YRUR0UEJrOUNlY2ctblpTOW9jZG5rRkNuc19FVTA0RUszcnlkUzdtVm5R0gG3AUFVX3lxTE1sQ2djQ0ZGZFAzMUlyU0ZjNmNUTy1xeUM5U3cwM1NwRkNfcmVUT1hMVnliUWhkUFE4ZWRnalBvSWh6WUxfT0p4NmdvNWpPQXQ1YkpzTlA2aDdRdkJpcWZFbVF0cWlJZmdpQTBpM3R6a1pEU1U3azhoV3hOd3RIejZrSndGUWVvYUtTOUtCTkVYQmNFVTJzR0F1bFNCLXBCMEgtQkc5ZzlOaGZHTzM5RXkxbEhsRXQ0QQ?oc=5",
-      "pubDate": "2026-12-17T18:46:00Z",
-      "date": "2026-12-17T18:46:00Z",
-      "summary": "Παναθηναϊκός: Η ενδεκάδα των πρασίνων για την κρίσιμη αναμέτρηση με την Μπράιτον Sport24 Conference League: Δεύτερο στη λίστα με τη μεγαλύτερη προσέλευση θεατών στην 6η αγωνιστική το Παναθηναϊκός-Μπράιτον bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Το Conference League αποθέωσε με post το γκολ του Πελίστρι κόντρα στην Μπράιτον Sport24 Παναθηναϊκός: Η ενδεκάδα των πρασίνων για την κρίσιμη αναμέτρηση με την Μπράιτον Sport24 Conference League: Δεύτερο στη λίστα με τη μεγαλύτερη προσέλευση θεατών στην 6η αγωνιστ",
+      "title": "Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnNBUjZNV0JkakczSnNKNFRwRTlmSGlReUlmNVpiSDVMV0VLd2Z5TllEWHBzcE5HZWt3cFpHQWdyOTZ0S3ZjRkFIMjZMWXpGLUtwYnZBLU5hZS1vc09ZSk1xU0o1a21MWV9DTi1XZGZqYm9UV1JKajF3YUFHN005SzBHUE41dXhrWnpYZHhNNEhLU3dVaUE2MWtJdTlWU0UtVFR3aG5vbVJKSFIxc3ZNVk5seU5Xd3RzRnJwUmJCUDYwUFVnbXdiSUxB0gGuAUFVX3lxTFB3QW4xWXhOZThjdENUTEstUGpwQS1sYlhtcmJjUU5vOGJEeGM1NThXU0ZvOHZIU1hNeGpmN2Zpa0g1RW4tNHp2VG9oWWRzUzdleGRVNUFwRVV3TkFIc19WTHIteFM3cERrN2N3YkVtZWZvT3BmeDUxQlhnSWNucklFQ2hiSno2QlRvX2NCMjFFTDBCSndFRnpVdy1reXhvSVk2YjZ3SVVZMUxxdHJaZw?oc=5",
+      "pubDate": "2026-12-18T07:26:00Z",
+      "date": "2026-12-18T07:26:00Z",
+      "summary": "Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» bwinΣΠΟΡ FM 94.6 Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFIzWHdNQkl0N245MWMyc2REUjBTX0JFa2VLVVdFMW4zNFpiVWp5QzkxY3Y2blJKZlVTcjNHTVZmYzc5UWlkc2F4ZUxVRzlaaDZOSW8tSHhZUDFURzZ0SjEzcFhyQUtrYjlZOC1wUGxQM0VzdEVrTWM1anRjd3RKdC1KQ0VHMnpTMXNKejhqbU9jRnJRUHp2MEgzdG5kdHkwQXl2MkdrLUE4aUtOMTFOcDVUTzNwQi1lTkxOa2VQaWdWa3pkeFNTMXVvUTZWZ3B2WkhEN9IBuAFBVV95cUxNUVdSZXlNN2IyOXk1QmEzamFlUWtreENLYWdIb1piazF1OG9oandMd2lCWlpiZUVsdVItYlR5enBqdnZWY18xd1g2RWxtejlGcWlybXNuekF2V0RPamU2cVFXRVBqa1ZQemgxdVBKZkFkWVBVRUZ1M3llSy1yYnc0NUFRVFdNek94TVdzVFRuZnJOdVBYM1pORWJzeHVJWjdKdHJubUxGdmdkUVZTTHc1M3k4cHNwLV9Y?oc=5",
-      "pubDate": "2026-12-18T08:42:00Z",
-      "date": "2026-12-18T08:42:00Z",
-      "summary": "Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League bwinΣΠΟΡ FM 94.6 Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League bwinΣΠΟΡ FM 94.6",
+      "title": "Παναθηναϊκός: Η τελική βαθμολογία στη League Phase του Conference League, η θέση των πρασίνων - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzBQOU1iNFNJT21KUVA4aGtOdFI3bXQzblYtNjZlbFk1VGQ0NnF2b1JIZWMzWXVoWmNaVjhlRlEtM1ZaUUNEUDZCVnVkNUxFQ0pubUZyeHBOb3FzVVREUVNaTmh0N0MwRVNfdWxIdzRYbkhmUEZNalNVclZfVFBTRExSR1JWTi10Z2JvWlJZMms1ZzM4RWtCdTVkOXZub3lBbnVFWHFJMDZSZTJVaEVDaUZGXzlEbndJZXJVa3dWcXdpV3BlZlHSAcsBQVVfeXFMTVdsVEVWaUR3Y2hHWTlSSi11VWoxaEhvd0Z0UkRCbWh2X2F0Qk53Yk9aT05BTE9feXF3OTNPX3E2eFZ4bGQyZkpKR2NVTFFCTHZIX0RjSDN4T1IzbDRCbTJnbFhfV1BIZVNPYS1IRnRVcjRrOGlzVmwyVVYwRHNNSUl4TTBSSkhLVXNNaFp3WGw2WDJJTUZtZVZsc0tNMmsxeEdpeHkwSFd1TUlVUnc0bXE2Zk42Rl9QbGFLLVZ0djM2ZmpGaTZ2UFZXYlk?oc=5",
+      "pubDate": "2026-12-17T21:54:00Z",
+      "date": "2026-12-17T21:54:00Z",
+      "summary": "Παναθηναϊκός: Η τελική βαθμολογία στη League Phase του Conference League, η θέση των πρασίνων Sport24 Conference League: Δεύτερο στη λίστα με τη μεγαλύτερη προσέλευση θεατών στην 6η αγωνιστική το Παναθηναϊκός-Μπράιτον bwinΣΠΟΡ FM 94.6 Παναθηναϊκός – Μπράιτον: 1-1 (highlights) Novasports Παναθηναϊκός: Η τελική βαθμολογία στη League Phase του Conference League, η θέση των πρασίνων Sport24 Conference League: Δεύτερο στη λίστα με τη μεγαλύτερη προσέλευση θεατών στην 6η αγωνιστική το Παναθηναϊκός-Μπρ",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1022,6 +1000,17 @@
       "pubDate": "2026-12-10T08:00:00Z",
       "date": "2026-12-10T08:00:00Z",
       "summary": "Φράιμπουργκ - Παναθηναϊκός Live 10-12-2026 | UEFA ECL Gazzetta.gr Φράιμπουργκ - Παναθηναϊκός Live 10-12-2026 | UEFA ECL Gazzetta.gr",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Ο προπονητής της Μίντιλαντ θέλει Παναθηναϊκό: «Ελπίζω να παίξουμε κόντρα στον Νίστρουπ» - In.gr",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU1Q5UDg4eUJDNEJmRlBiWEw1bnREeVJJUVlWbG9vMHVjcVcyV2k5QTFHREtrR1BzRUljU3pJVFFxR3UtZnpNbElQc0dicnRrUnB1U2ZqTk0zdDJvQjRmSjgtVDVXanJDM0dfREhpZm9HRHN5blliWmJDaVNOdWoxXzlLR2l4U3lxTERDVDRaX0wxUV9GdENwVHNqbDc2V25mdEpPQldzemJ6TWd6S0pGV2tVeFJENlAxM1J0UWozbUxtdVNxMnBTYlRweE10aEJnX2JfY3JVdDJSbXpwODJ2QjZB0gHnAUFVX3lxTE55S241WGhfblluMWcxcENhbTRFVzUyb3dCVjNWelgxbTVEa3NCZUlKaVp5cXVSX0dJaGRtX1NaWVczOEdpNGlrMFNJejBPUVVpUVNDdTNuUWlFNVYzZmhxLVlmejRLX0dIR0djWWJWYXlBRFlTTnZyZFl2MVN1R3BkNE16WWY0c3lLYnBRYWJoZmNNaE9rVEFNVG5WZFJteDJadTI2c1JuUzE1X1BMMExjYTRYcl9SSVZ2QmdxeGI5SGYxbzFlWXJYZFMxYWlrWTRIZGZQUmdaR0JtTVRzRkpwZE5JZGZPMA?oc=5",
+      "pubDate": "2026-12-18T10:43:20Z",
+      "date": "2026-12-18T10:43:20Z",
+      "summary": "Ο προπονητής της Μίντιλαντ θέλει Παναθηναϊκό: «Ελπίζω να παίξουμε κόντρα στον Νίστρουπ» In.gr Ο προπονητής της Μίντιλαντ θέλει Παναθηναϊκό: «Ελπίζω να παίξουμε κόντρα στον Νίστρουπ» In.gr",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1050,22 +1039,11 @@
       "image": ""
     },
     {
-      "title": "Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnNBUjZNV0JkakczSnNKNFRwRTlmSGlReUlmNVpiSDVMV0VLd2Z5TllEWHBzcE5HZWt3cFpHQWdyOTZ0S3ZjRkFIMjZMWXpGLUtwYnZBLU5hZS1vc09ZSk1xU0o1a21MWV9DTi1XZGZqYm9UV1JKajF3YUFHN005SzBHUE41dXhrWnpYZHhNNEhLU3dVaUE2MWtJdTlWU0UtVFR3aG5vbVJKSFIxc3ZNVk5seU5Xd3RzRnJwUmJCUDYwUFVnbXdiSUxB0gGuAUFVX3lxTFB3QW4xWXhOZThjdENUTEstUGpwQS1sYlhtcmJjUU5vOGJEeGM1NThXU0ZvOHZIU1hNeGpmN2Zpa0g1RW4tNHp2VG9oWWRzUzdleGRVNUFwRVV3TkFIc19WTHIteFM3cERrN2N3YkVtZWZvT3BmeDUxQlhnSWNucklFQ2hiSno2QlRvX2NCMjFFTDBCSndFRnpVdy1reXhvSVk2YjZ3SVVZMUxxdHJaZw?oc=5",
-      "pubDate": "2026-12-18T07:26:00Z",
-      "date": "2026-12-18T07:26:00Z",
-      "summary": "Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» bwinΣΠΟΡ FM 94.6 Δεσύλλας: «Αυτός ο Παναθηναϊκός δείχνει να έχει υψηλά ταβάνια - Τα λέει όλα το χειροκρότημα του κόσμου» bwinΣΠΟΡ FM 94.6",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός, Conference League: Το πανόραμα της διοργάνωσης, οι δύο πιθανοί αντίπαλοι των πράσινων εάν προκριθεί στους 16 - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVjFnalloWVVkZkFqZzN0eHo0QWlmbWVJRlRwUXhvdVlfSUNBSjI0Vko3cGpTbFhRbW1PYTlnSmpEZTNfQW0wNzc2WHJHVl9tTkVfSUV5bEhOTkFuLVpOUjhITmdsQXdxVERQTVRrR0M3X09SMHRjV0FKNUg4Z3lGemdBck1YM3UwRDRCSEY3UGhUVk9aSWZpT01sSGhpaUxmbzhiSGtYaG5rUzVHNUdXQmo3NGtFOTFjbUFVbWx5SmEyZTlSUWo0dVJNdTE2eXhGUjM4U1Y2MkZWdDZTeE1NWTJVb2hqMTVhcXlj0gHwAUFVX3lxTFBhQlo2UTVQY3M0b1pUSzFlVU13ZElTaEhGa3p0OVdlWGl2NW1OUFFWcmwwNFhQUnNIU0hwdDdzeExwS2JEODhDNlY4Wk9LN0JqYU9lcFBRdDRMVlI4MlpXd2FObmwwaFQyTWF0N1dCNllOZFItOWJrQzVGYUp1alZucklhS0E3WFl6NTZyNnU2TEtGSnNYR1htV3MzQl95R3BpV1pfZWY3eFhBVVNkUTUxcC05aHhibEVianE1SzVaT3QzazlpdnQyel9pWXZwWWdQbWFJakV2V2lYWW1OZEowSnF2eF8yYkRFUkFRR3ZUdA?oc=5",
-      "pubDate": "2026-12-17T22:32:00Z",
-      "date": "2026-12-17T22:32:00Z",
-      "summary": "Παναθηναϊκός, Conference League: Το πανόραμα της διοργάνωσης, οι δύο πιθανοί αντίπαλοι των πράσινων εάν προκριθεί στους 16 Sport24 Παναθηναϊκός, Conference League: Το πανόραμα της διοργάνωσης, οι δύο πιθανοί αντίπαλοι των πράσινων εάν προκριθεί στους 16 Sport24",
+      "title": "Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFIzWHdNQkl0N245MWMyc2REUjBTX0JFa2VLVVdFMW4zNFpiVWp5QzkxY3Y2blJKZlVTcjNHTVZmYzc5UWlkc2F4ZUxVRzlaaDZOSW8tSHhZUDFURzZ0SjEzcFhyQUtrYjlZOC1wUGxQM0VzdEVrTWM1anRjd3RKdC1KQ0VHMnpTMXNKejhqbU9jRnJRUHp2MEgzdG5kdHkwQXl2MkdrLUE4aUtOMTFOcDVUTzNwQi1lTkxOa2VQaWdWa3pkeFNTMXVvUTZWZ3B2WkhEN9IBuAFBVV95cUxNUVdSZXlNN2IyOXk1QmEzamFlUWtreENLYWdIb1piazF1OG9oandMd2lCWlpiZUVsdVItYlR5enBqdnZWY18xd1g2RWxtejlGcWlybXNuekF2V0RPamU2cVFXRVBqa1ZQemgxdVBKZkFkWVBVRUZ1M3llSy1yYnc0NUFRVFdNek94TVdzVFRuZnJOdVBYM1pORWJzeHVJWjdKdHJubUxGdmdkUVZTTHc1M3k4cHNwLV9Y?oc=5",
+      "pubDate": "2026-12-18T08:42:00Z",
+      "date": "2026-12-18T08:42:00Z",
+      "summary": "Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League bwinΣΠΟΡ FM 94.6 Τα έσοδα που έχει εξασφαλίσει ο Παναθηναϊκός από τη συμμετοχή του στο Conference League bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1127,11 +1105,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTUJqZnFYYzd2dVROQ3hCbU1sSmsxd0JyNF9nVC1NSlhnX1ZnTmx4Nm1mZF9jcUlDaVlkZUUxZDd3ZTFkQ3FhRWY2Wk1zajJmdjZRZXAxcERSYzktd2JXQUxIT1NfUktmcnpPdGNFOUV5ZEQ3M1hMeFVmai1XeUhVLTFGYlNUV1FNSXpnVklCSVZfTzc1RWxtZDlDN01kel9rQVk1VHQ0V2ZHTHEtQlpsNjRqVy1SZlNHYUd1Tk1jSDFTNWZ4REJaRkE5dXYzdU1abE14a1ZRQ2pyaVlkU3fSAeMBQVVfeXFMUGgzbkd0SzQ5M0sybFlTNDYtN0tScjBScFc1MW5QQkZaN191WEU2cDZYcDRiUnRISmVHZTQ5Um9iS1doZGpCbkxGVGwyaDgtVzAyNVB3WkxjTHVCNEJDSVA2WW5peVJZQmZhcFdheGNJcTRYR1I0T1ZrQUJfVzNiejJ4MEFUd2ZaX1BCQlZ4NlhCT1JGV0JyMm9rUWRCS0Z2MUpsYXRTb0o3dUpjR3c3ZnVNTnhFeVpNcTVvUjBBeER4R3E2alRlU0trbXgtNnNNUTlhcmxqNUlwRVpQOThKTTE0VVk?oc=5",
-      "pubDate": "2026-12-18T10:36:00Z",
-      "date": "2026-12-18T10:36:00Z",
-      "summary": "Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs Sport24 Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs Sport24",
+      "title": "Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmlLVVdvZUZVNkszSHRCMElWb0FUdzZyYTJEdmluNDVuQ1Zld0xUVG43TTU1MEExa0ZsUmRpc3BzS1VMdk5EODgxM1Z2bHQ2UjFCbG5oUWg5X0phYjRMZDVUX2hNX3d4LXFfd05xb0xadGtrZGlYVHZpT1NRVzYxQnFDWUczZHVMMVJPUnhSVG5jdWctSmgyX3laRl_SAaIBQVVfeXFMT0YyaWdWMURIajVRd1A3VVMxcWhsbktOUjJZem1za2s2YXNuSEpwWkdTMU9nQzdYRVFhek9nWDMydFplVUczZWtPbjZCN0x1WFN5d2o4eTYtaVRtcmREZUMyYzlFLVVWdzdtd0tCYml1eWh2NjlfQk1TekVrZUpDNkR4MUhnd3Fxc0lsTDZQVThMUXh2dnhCOVhuSmZrSXlxV05R?oc=5",
+      "pubDate": "2026-12-18T14:01:00Z",
+      "date": "2026-12-18T14:01:00Z",
+      "summary": "Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει Sport24 Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει Sport24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1149,11 +1127,11 @@
       "image": ""
     },
     {
-      "title": "Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmlLVVdvZUZVNkszSHRCMElWb0FUdzZyYTJEdmluNDVuQ1Zld0xUVG43TTU1MEExa0ZsUmRpc3BzS1VMdk5EODgxM1Z2bHQ2UjFCbG5oUWg5X0phYjRMZDVUX2hNX3d4LXFfd05xb0xadGtrZGlYVHZpT1NRVzYxQnFDWUczZHVMMVJPUnhSVG5jdWctSmgyX3laRl_SAaIBQVVfeXFMT0YyaWdWMURIajVRd1A3VVMxcWhsbktOUjJZem1za2s2YXNuSEpwWkdTMU9nQzdYRVFhek9nWDMydFplVUczZWtPbjZCN0x1WFN5d2o4eTYtaVRtcmREZUMyYzlFLVVWdzdtd0tCYml1eWh2NjlfQk1TekVrZUpDNkR4MUhnd3Fxc0lsTDZQVThMUXh2dnhCOVhuSmZrSXlxV05R?oc=5",
-      "pubDate": "2026-12-18T14:01:00Z",
-      "date": "2026-12-18T14:01:00Z",
-      "summary": "Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει Sport24 Ο Παναθηναϊκός κοίταξε στα μάτια την ομάδα που θέλει να γίνει Sport24",
+      "title": "Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTUJqZnFYYzd2dVROQ3hCbU1sSmsxd0JyNF9nVC1NSlhnX1ZnTmx4Nm1mZF9jcUlDaVlkZUUxZDd3ZTFkQ3FhRWY2Wk1zajJmdjZRZXAxcERSYzktd2JXQUxIT1NfUktmcnpPdGNFOUV5ZEQ3M1hMeFVmai1XeUhVLTFGYlNUV1FNSXpnVklCSVZfTzc1RWxtZDlDN01kel9rQVk1VHQ0V2ZHTHEtQlpsNjRqVy1SZlNHYUd1Tk1jSDFTNWZ4REJaRkE5dXYzdU1abE14a1ZRQ2pyaVlkU3fSAeMBQVVfeXFMUGgzbkd0SzQ5M0sybFlTNDYtN0tScjBScFc1MW5QQkZaN191WEU2cDZYcDRiUnRISmVHZTQ5Um9iS1doZGpCbkxGVGwyaDgtVzAyNVB3WkxjTHVCNEJDSVA2WW5peVJZQmZhcFdheGNJcTRYR1I0T1ZrQUJfVzNiejJ4MEFUd2ZaX1BCQlZ4NlhCT1JGV0JyMm9rUWRCS0Z2MUpsYXRTb0o3dUpjR3c3ZnVNTnhFeVpNcTVvUjBBeER4R3E2alRlU0trbXgtNnNNUTlhcmxqNUlwRVpQOThKTTE0VVk?oc=5",
+      "pubDate": "2026-12-18T10:36:00Z",
+      "date": "2026-12-18T10:36:00Z",
+      "summary": "Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs Sport24 Παναθηναϊκός, Conference League: Τα προφίλ Μίντιλαντ και Γιάμπλονετς, πιθανών αντιπάλων των πράσινων στα playoffs Sport24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1226,22 +1204,22 @@
       "image": ""
     },
     {
-      "title": "Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSE1GWDQ0RzE5OHdTNzRwSV9WN000alUwd0FmR3lKWG5KX0VaV0diSk1oeWhQdGRFY2dvM2tFa2Z4Qlk3d0JDNHNsNFpiZ1FoQ0xJYkJjQWpLZ2RITmJBeFE3bHNMNmpyRndOXzFYem8tWUZidXBpTG44MFlqWWFIb3BnYjNxd1IyVnZxY0NVUjc3WWVvQUV6TXhNWFJaQ1AzNVlxbmZmSkFabFEyRTR1Y1EyLTlIRkxzVlBoenp3Q1NYTU8zRDB4cllGTXNvWnZib1FCb3o4ZHRMUdIBvgFBVV95cUxQUHAyQVpxX245ZkFVQ1RHbGlEQTJjZEVTRk1TNENCbjRlN1JjZ2JEdEcxTzNlaHBiZHozcXJ2bzRsNDZMYXhDMnhBMHg1RlFRM2Vtck1sMFBhVEE4MVdqaXBDaFBrSXZZQmtTaUN3TExUa0hjcEZxZ0ppXzA0MlJIU1FxZWVHWGZ2blF0Zk0wY2ZiTS1mSXU4aEdrckwtSklISVdYMEFzV09KZTN4R3ZBR3lKRVctcTdNZEJIc3pn?oc=5",
+      "title": "Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVk1lNWlqZVhpYUFoanltRDRGLWF4cmdpdWUyazV6UkZJYXRkelJYTnNRWi1YakhmSUhla0FrRjVnN1Vob1g5RXRNeEdqZVdPU2FfeklsUDN2Q2xFbGoyYWpSNXJuR2dXaW5iVDVpSWFRajc4WnJ0UG4tSDZReXJFei0xeFBWQ3ZWTTlZSkV3SG1nYWlDRHphcUpWOWhKRG1vanhRYkd6c2F5ekF2bU5DWFdORkNoT2R6d3gyOW1aemVQNU5FQnQyaXRZT1BDWmFQU1R6QjFWRmVEQ3PSAb8BQVVfeXFMUFY5Zm5PeGNVTnI3QTVka0V2SVlUWUNmcnVBRU1BN0VmYldlR0J1NnRva3pSc0xLTGkyX21qelRHY3htZHFmT3RzdUc5Z0VhdmR3R1gwd3k4YVp0STM0QktIYU13MW9qM2dycTdBa0g4Sjd4U0xGLUphZzR3dzRmVFdWSGtFUlp2QXBtS0haVW9YZzNfRGM3LVlUbkFzeTZ3LU5VSlVkdXI3d3ZNTVNTTWFRTHVQd0FRci1vYkpxR00?oc=5",
       "pubDate": "2026-12-18T08:42:00Z",
       "date": "2026-12-18T08:42:00Z",
-      "summary": "Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του bwinΣΠΟΡ FM 94.6 Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του bwinΣΠΟΡ FM 94.6",
+      "summary": "Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! bwinΣΠΟΡ FM 94.6 Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVk1lNWlqZVhpYUFoanltRDRGLWF4cmdpdWUyazV6UkZJYXRkelJYTnNRWi1YakhmSUhla0FrRjVnN1Vob1g5RXRNeEdqZVdPU2FfeklsUDN2Q2xFbGoyYWpSNXJuR2dXaW5iVDVpSWFRajc4WnJ0UG4tSDZReXJFei0xeFBWQ3ZWTTlZSkV3SG1nYWlDRHphcUpWOWhKRG1vanhRYkd6c2F5ekF2bU5DWFdORkNoT2R6d3gyOW1aemVQNU5FQnQyaXRZT1BDWmFQU1R6QjFWRmVEQ3PSAb8BQVVfeXFMUFY5Zm5PeGNVTnI3QTVka0V2SVlUWUNmcnVBRU1BN0VmYldlR0J1NnRva3pSc0xLTGkyX21qelRHY3htZHFmT3RzdUc5Z0VhdmR3R1gwd3k4YVp0STM0QktIYU13MW9qM2dycTdBa0g4Sjd4U0xGLUphZzR3dzRmVFdWSGtFUlp2QXBtS0haVW9YZzNfRGM3LVlUbkFzeTZ3LU5VSlVkdXI3d3ZNTVNTTWFRTHVQd0FRci1vYkpxR00?oc=5",
+      "title": "Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSE1GWDQ0RzE5OHdTNzRwSV9WN000alUwd0FmR3lKWG5KX0VaV0diSk1oeWhQdGRFY2dvM2tFa2Z4Qlk3d0JDNHNsNFpiZ1FoQ0xJYkJjQWpLZ2RITmJBeFE3bHNMNmpyRndOXzFYem8tWUZidXBpTG44MFlqWWFIb3BnYjNxd1IyVnZxY0NVUjc3WWVvQUV6TXhNWFJaQ1AzNVlxbmZmSkFabFEyRTR1Y1EyLTlIRkxzVlBoenp3Q1NYTU8zRDB4cllGTXNvWnZib1FCb3o4ZHRMUdIBvgFBVV95cUxQUHAyQVpxX245ZkFVQ1RHbGlEQTJjZEVTRk1TNENCbjRlN1JjZ2JEdEcxTzNlaHBiZHozcXJ2bzRsNDZMYXhDMnhBMHg1RlFRM2Vtck1sMFBhVEE4MVdqaXBDaFBrSXZZQmtTaUN3TExUa0hjcEZxZ0ppXzA0MlJIU1FxZWVHWGZ2blF0Zk0wY2ZiTS1mSXU4aEdrckwtSklISVdYMEFzV09KZTN4R3ZBR3lKRVctcTdNZEJIc3pn?oc=5",
       "pubDate": "2026-12-18T08:42:00Z",
       "date": "2026-12-18T08:42:00Z",
-      "summary": "Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! bwinΣΠΟΡ FM 94.6 Νικολογιάννης: «Ένας Παναθηναϊκός που δεν λύγισε και δείχνει ότι επιστρέφει και στην Ευρώπη»! bwinΣΠΟΡ FM 94.6",
+      "summary": "Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του bwinΣΠΟΡ FM 94.6 Το προφίλ των πιθανών αντιπάλων του Παναθηναϊκού: Η αήττητη Μίντιλαντ και η μαχητική Γιάμπλονετς στον δρόμο του bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1281,55 +1259,22 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός-Μπράιτον 1-1: Άντεξε στην πίεση… (highlights) - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ2oxU21qc0JsQ3c3bTNVbkpoMDB2SzRKQjZCNDRCTHlEX0E1aHI1RjB2VVhjYWRjWjczOXRCWUlyRHhQeGFzR0ZBTVpwdVpISDFFMzY4b1B5bHJwX1c1ZkpRT29wSDdBUERJbm5Lc1p0SXgxZHhoRDllRnBqMlk0bVNaTUV3X3dHTTJxWnVId2ZlVWxFVzFiVUdsQ0hGbGlIWkRlOTZ0ZFJ6a1NuejdsUkVTQm54Yi1PcmJLeDVVX1ZZUmVocjhhY3lzTVkxcE5pNVhiNnctdzFScFFFQTZxc1dWQWR3UzRO?oc=5",
-      "pubDate": "2026-12-17T21:56:45Z",
-      "date": "2026-12-17T21:56:45Z",
-      "summary": "Παναθηναϊκός-Μπράιτον 1-1: Άντεξε στην πίεση… (highlights) Novasports Παναθηναϊκός-Μπράιτον 1-1: Άντεξε στην πίεση… (highlights) Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
       "title": "Μπάγερν Μονάχου - Παναθηναϊκός Live 18-12-2026 | EuroLeague - Gazzetta.gr",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV29hRzgxVFh0YS12ZnhlRjg2WHpfTHBDeXcwd2V3bWZjb1NHVUlhWFk5SldMZWhBNFBnVVhIRWtCVXhaeVBXQURRWjdHMjV1Mm90STRPZlVtTTNrZFp3T0syQnRCWjFhOFdWcVM1ZDBUaEkwX05VNXpRVFJYekM1dDhNb1VTaVZwV1JmVk56S2ZlUW1WNExUY1BjVkJyOG9OcE56Xw?oc=5",
       "pubDate": "2026-12-18T19:36:18Z",
       "date": "2026-12-18T19:36:18Z",
-      "summary": "Μπάγερν Μονάχου - Παναθηναϊκός Live 18-12-2026 | EuroLeague Gazzetta.gr LIVE: Μπάγερν Μονάχου – Παναθηναϊκός In.gr Πράσινη τρέλα στο Μόναχο: Με 5.000 φίλους του ο Παναθηναϊκός στο SAP Garden! bwinΣΠΟΡ FM 94.6 LIVE: Μπάγερν-Παναθηναϊκός Zougla Αθλητικες μεταδόσεις: Ο Παναθηναϊκός κοντράρεται στο Μόναχο με την Μπάγερν, πού θα δείτε το ματς Sport24 Μπάγερν Μονάχου – Παναθηναϊκός: Μπήκε «ζεστός» ο Φρανσίσκο (video) Novasports Απόψε το Μπάγερν - Παναθηναϊκός: Η ώρα και το κανάλι μετάδοσης του αγώνα L",
+      "summary": "Μπάγερν Μονάχου - Παναθηναϊκός Live 18-12-2026 | EuroLeague Gazzetta.gr Παναθηναϊκός: Στο Μόναχο ο Φρανσίσκο, παίζει με Μπάγερν! bwinΣΠΟΡ FM 94.6 Πρασίνισε το Μόναχο: 5.000 φίλοι του Παναθηναϊκού στο SAP Garden για το ματς με την Μπάγερν Sport24 LIVE: Μπάγερν-Παναθηναϊκός Zougla Μπάσκετ: Μπάγερν Μονάχου - Παναθηναϊκός (Ζ) https://www.cosmotetv.gr/portal LIVE: Μπάγερν Μονάχου – Παναθηναϊκός In.gr Μπάγερν Μονάχου – Παναθηναϊκός: To «buzzer-beater» του Ρογκαβόπουλου στο ημίχρονο (video) Novasports ",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVcyMUNTY1RpWlJXQXJxbTd1WkNPQWpzMXJBY2ozd2t1cjVxaUlxM1JXcmpOZXo0dk1ZekNCcXE0a0EzYmMtQmp3eGpYUzV2U3ZEUkNBRWk1dFNSMmRUWk1zU3gzemVsU2h0SWhacEhvU0ZhRG9WOEt5aF82LVdfcW9vamFjOHdRQWx5R0pnMUhlYzFNRkVKbWlIbWhjXzZPa0FOSHRteUU5ZzhWUTRXWjhtYkN0NWV3REk1dGt6ZFN0TkEzUHB1QlFKSF9lMFdiTVZQcjRtYV9uZlNm?oc=5",
-      "pubDate": "2026-12-18T15:55:13Z",
-      "date": "2026-12-18T15:55:13Z",
-      "summary": "Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! Novasports Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! Novasports",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Πρασίνισε το Μόναχο: 5.000 φίλοι του Παναθηναϊκού στο SAP Garden για το ματς με την Μπάγερν - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSERKdmdySS1vZHVXQkJ3YWpoeXZwOTJ1QjdwUmZCd0VNVVdXYkVwMjBmRVpyNzVHMElEQWwwS2dTdHFHZ3I0ZjJaSWx0WWh6VXVIRXhmNEVQTEwtUzFTd1F3TFNQb2tXTV9MOVRTZzVKcGt5ckVTVkdEcEpCYUdEb1QzMVYyd2FqWm04c2hRVXRlaHBTT1BPSk5ELXJGU3FpbjdEb1hjeW1wSkxpRjJDMmVhN3pvM0xtS0lhNjdiT2oxX2tBeEFjel9TcnV1b3lzT0t6blB6QlJZRmfSAeABQVVfeXFMT0NXbVkyY2p3UHlBZmhJbWNMWVRBcDhBQmY0Vy1BLUJPMy1JVzl3ZXpZeWJFcXFMdlRLWU9wTml1ZzJaUlFodV9qZkJBdDkwQVV0TmtiSVZ3RHoxTVJRaXhDUzExVWFEZFJxOFZxaTdiX1ZNbjVVTlpEbVd3N3lKdGNVLUg3U1dDUXFsOExPRElXc3o3anBZRFk1YWVCQXpwbmNjV25wclg3SlhTaXRsZDF3WXJ0S1RKTEV6RHNuSVg0T0ZxYUEyUmpKY0tvaGRfbTdHZFQtWGw0aHByel9TcEI?oc=5",
-      "pubDate": "2026-12-18T18:56:00Z",
-      "date": "2026-12-18T18:56:00Z",
-      "summary": "Πρασίνισε το Μόναχο: 5.000 φίλοι του Παναθηναϊκού στο SAP Garden για το ματς με την Μπάγερν Sport24 Πρασίνισε το Μόναχο: 5.000 φίλοι του Παναθηναϊκού στο SAP Garden για το ματς με την Μπάγερν Sport24",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Μπάσκετ: Μπάγερν Μονάχου - Παναθηναϊκός (Ζ) - https://www.cosmotetv.gr/portal",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUTlxYUNyLU5Rb0JvVXJfNnlzcTJobDgtZEZ2UjZrcWw3dW1HMGIyeC1saC10eThXZndxd0RlaU1nVVFmNmROanRyZ0JNb3ZCQU52OGpDcThuNHZtRU9Zb3ZqOV9EZTZxR3Fxc1dDQW9YTHdQZk5OeGgzS2I0cEN4cjN3UzE3d2JqcktJejl5UQ?oc=5",
-      "pubDate": "2026-12-18T11:13:26Z",
-      "date": "2026-12-18T11:13:26Z",
-      "summary": "Μπάσκετ: Μπάγερν Μονάχου - Παναθηναϊκός (Ζ) https://www.cosmotetv.gr/portal Μπάσκετ: Μπάγερν Μονάχου - Παναθηναϊκός (Ζ) https://www.cosmotetv.gr/portal",
+      "title": "ΚΑΕ Παναθηναϊκός: “Μόλις ολοκληρώσαμε την καταμέτρηση των καταγγελιών της κόκκινης ΚΑΕ κατά ημών και του Δημήτρη Γιαννακόπουλου” - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVW1KSmRTdTdna25yZUN6VDVUYklFU1VKS0dzM01fT09kQjdmWTdDWDBuTVIzZEt5U3phMzgxX3dfdVhoUnNrdUkxN0RtYTdiek9fYTFDQ0Q1TzN1LTAtV0daaDdLa0xWS1YxS0xwN1pESHg3UUx2NF9RbzhFSlp2aW5OYXRHRzlILU02aDNrbzBiMEE4NjVhbGUyS1NILVJPaC1DNjAtUUFVMzBtNUhaZ1BoRVNjWjdDekduWlI0ZzE0TlJmdnZFdjhNcDZBd3FDdl9QSXllN1d2Ymt3WHRSRkFnOHZ6Z1ZMSUhSdmJn0gHzAUFVX3lxTE9nWUxVeTJVZVFhVVl1Z2tYMWVzamdNU3RqMWtCTUJ6VFVleVJGZmJzNmgtVXNmQk9SU25nT09rMXRIRE5WWkZRNDlxNHhETVdFQXdYMmgtbGloTDFXa1REMlRTTURNcm5pZC1WR1g2bnlNT1dDNkdTYUlWUGFZN1c0T3Z5bW9ySnhQc084Z19PWVJjUlRQUmhKVFJKbDVhRE52OEp1TjZyNlRucEZ1RXNjSEM1OTgwOUFxUjVYTVllUm9ydHR6LUlUR3A1WkdQRGJXUS1TNXJpbjRHMHN2NWJKZ3lnSDRiV19aalRzbk1xSzJucw?oc=5",
+      "pubDate": "2026-12-17T19:16:00Z",
+      "date": "2026-12-17T19:16:00Z",
+      "summary": "ΚΑΕ Παναθηναϊκός: “Μόλις ολοκληρώσαμε την καταμέτρηση των καταγγελιών της κόκκινης ΚΑΕ κατά ημών και του Δημήτρη Γιαννακόπουλου” Sport24 ΚΑΕ Παναθηναϊκός: “Μόλις ολοκληρώσαμε την καταμέτρηση των καταγγελιών της κόκκινης ΚΑΕ κατά ημών και του Δημήτρη Γιαννακόπουλου” Sport24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1347,6 +1292,39 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVcyMUNTY1RpWlJXQXJxbTd1WkNPQWpzMXJBY2ozd2t1cjVxaUlxM1JXcmpOZXo0dk1ZekNCcXE0a0EzYmMtQmp3eGpYUzV2U3ZEUkNBRWk1dFNSMmRUWk1zU3gzemVsU2h0SWhacEhvU0ZhRG9WOEt5aF82LVdfcW9vamFjOHdRQWx5R0pnMUhlYzFNRkVKbWlIbWhjXzZPa0FOSHRteUU5ZzhWUTRXWjhtYkN0NWV3REk1dGt6ZFN0TkEzUHB1QlFKSF9lMFdiTVZQcjRtYV9uZlNm?oc=5",
+      "pubDate": "2026-12-18T15:55:13Z",
+      "date": "2026-12-18T15:55:13Z",
+      "summary": "Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! Novasports Παναθηναϊκός: Σενάριο από Τουρκία για Μπογκντάνοβιτς – «Ακόμη και 5 εκατομμύρια»! Novasports",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "«Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWpGdGJQM2JjWmpldzFNbjNSdGg3Wm9wQUtHMURrSGpTbWx0NGFHVVhwcUFNUEdYMlZvMGg5OEIyeC1MZmhrT0hGZnVvZWlDXzJHY2liQU9pQUdES1E2SzJnOHBYZWg0Ri1jcUxUYUJPckVka2p5YXlONEFvMmRhTHowbWxwNmFEUUtXUTFJaUp2ZHE5Y2hIVTNjdk4?oc=5",
+      "pubDate": "2026-12-18T18:48:39Z",
+      "date": "2026-12-18T18:48:39Z",
+      "summary": "«Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο Gazzetta.gr «Πρασίνισε» το SAP Garden, με 5.000 φιλάθλους του ο Παναθηναϊκός στο Μόναχο Gazzetta.gr",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Πράσινη τρέλα στο Μόναχο: Με 5.000 φίλους του ο Παναθηναϊκός στο SAP Garden! - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmVyajlrcW13STRUTFhweUVIU0FhYlU0YkFNcEVEWEk1OGVaQ3YzVGhEMU9yZjlhSjM3UHNSenFoY2RwZXBYUDl1VXdKanZ5MWp5dnRJU3oxRW5JVXJ4ckg4WVhKcjVtOEtJR2txdHhaMnRVY2ZFZXB5RXAtU3JXTzhaRTNROXE4Wnl0dzhWOUoxbVc0Um1JdHk1QjBPdmcyendsbFhjOXc1LUVSLUZUOVB0UmJpcV9pTlY4LVJFcy1sT0tYNnfSAbgBQVVfeXFMTjR6aGFuYVIyeTJwMXp4aFBUeVNBUFdlMG5ZRUJQRV92S1pxWVdYNXZUR0Y0RmdVSHAyY3hPdm1PMEhlMFNGOTRienUyal9XSTYtQXpPbXprZFAzcGZ5cVlPUW9rU2dIMzdkZTl4eEdMTGwwcmRlRnMzYURJUi1DSVhQWmF0QjgydUtOZVQzbkdZT1hmTWJELVpQWjIxRDFzZ3VpbUc4U0JwNWRIM1Z2S0lLMmZUQUp2Tw?oc=5",
+      "pubDate": "2026-12-18T19:15:00Z",
+      "date": "2026-12-18T19:15:00Z",
+      "summary": "Πράσινη τρέλα στο Μόναχο: Με 5.000 φίλους του ο Παναθηναϊκός στο SAP Garden! bwinΣΠΟΡ FM 94.6 Πράσινη τρέλα στο Μόναχο: Με 5.000 φίλους του ο Παναθηναϊκός στο SAP Garden! bwinΣΠΟΡ FM 94.6",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Η δωδεκάδα του Παναθηναϊκού AKTOR για το ματς με την Μπάγερν στο Μόναχο - Sport24",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU2NIRnR5ZWs1Y3cyNjY0dU1VcUU2RlRTTTVXcTZxb0kxa2hCWjBsZVVFcHZfWUpOUkoyZ3Y5WEJ1NV9GQWUtZU1PS1B3cjZGTThrNTJ2aExMTmNTSVJEY2VIZEc4ZnJXMXg5dGJBSm5zcnJadGozV2hXNGItd2RyOFhTTW5QaVhvX1lHZmpGNVRiUGJ4YnRfV0dLVUMweUMzbGJsY3lGM2xjd3hmMGpHc3RTRkJKMXJlZDM5YUpCXzJEd9IBxwFBVV95cUxPUUNLVS1jNDBsc2Zxd2YwNVMyOHZ3S1oyRTIzU1M2THQ4Z0JtYzM4NUU1SlY3dTdYSldNdHJqSU1SNVhIb2NIZHkyV1duemZCUnVSZWlJSzk1VWQ0enZCaVhHMEo1RDVKYm1uSzVibC1FWmUxNFJIVk9VSzIzcUgwZUhXd0Y4LVRFYWZGckxya1AtQWZpWVBqOW5XZVItQk1IQTNXc1AxYW1mVjdQWENUaF9RQUlIZVhRdzUwcVg2V1pEb3Z6dnRz?oc=5",
       "pubDate": "2026-12-18T18:05:00Z",
@@ -1358,11 +1336,33 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός: Ανησυχία με Γιαμπουσέλε – Αποχώρησε κουτσαίνοντας ο Γάλλος - ΤΑ ΝΕΑ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZG0wa3gtdmhUZldFeWNMRUpxLWZvZDltcG5ReU82YkdnVENGZGZMRk9aRjlIVENybjBZbHd3SWp0Ymt1R0k3ZmhEcHI2LW1ZcGtCLWkzbXJwNG90emdJTTUxT0lQSVVNcTRPSENBQ24zUk9VZjg0YjJQdE1GT1NoeGtuTGtuTTFnR2RWVVM0aUZ1N3RWNldpamhZRTVRNkNIQXZUV1haUmphZk1ROEdJWjJhUG9lOHpfTjI4ZVR3?oc=5",
+      "pubDate": "2026-12-18T19:58:00Z",
+      "date": "2026-12-18T19:58:00Z",
+      "summary": "Παναθηναϊκός: Ανησυχία με Γιαμπουσέλε – Αποχώρησε κουτσαίνοντας ο Γάλλος ΤΑ ΝΕΑ Παναθηναϊκός: Ανησυχία με Γιαμπουσέλε – Αποχώρησε κουτσαίνοντας ο Γάλλος ΤΑ ΝΕΑ",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Μπάγερν - Παναθηναϊκός: Οι αδυναμίες των Βαυαρών και τα όσα χάνουν οι «πράσινοι» από την επίδραση του Χέιζ-Ντέ - Gazzetta.gr",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUVzQldSNFlSSDZSU0dYRlNhTkdjT3hxSGxvTERDVHVwazZvUjRNMWl2XzN4R0liZzdzZkFGSnZ3MUh2cjN1ZS1ReXlPMWtfOV9wMmRoMnVybXVHNWNHY0hjb2N2UWVyTDE2QTZ4QTJaOVlXRWdXT0VUN1lpajM0dDR2S3dROGFGd0VYM1lkb2FCeHRlVzNmQXI1Mlk4X0RiNEhYU1RrUUZGUHN3RllzS0ZBTFc2cHRoWHVQaV9n0gHDAUFVX3lxTFBDc0FfR05kZDBfc1cybGxJd0ItVTZWZERfWWtueVo3cDRURjNRdGYxMFI5M2gwMUt4SmFDVVpzaUVBVWtLU0ZpbVFMLU51T3VEWnQtdVN2TEllN3FGQUd4VDFGSUJwNnpyeWdaMUlFNTR0SVd5WTF3QkQ1RzREb3hjemxQSldqaDMxSVlPNnBQcG12UWdtdjRlMGE2MDBNTEVXaHY3VmQzR09LZEtHSEFsWUVQM3RISlo1UDMtTlphNmJXdw?oc=5",
       "pubDate": "2026-12-18T09:15:00Z",
       "date": "2026-12-18T09:15:00Z",
       "summary": "Μπάγερν - Παναθηναϊκός: Οι αδυναμίες των Βαυαρών και τα όσα χάνουν οι «πράσινοι» από την επίδραση του Χέιζ-Ντέ Gazzetta.gr Μπάγερν - Παναθηναϊκός: Οι αδυναμίες των Βαυαρών και τα όσα χάνουν οι «πράσινοι» από την επίδραση του Χέιζ-Ντέ Gazzetta.gr",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Αθλητικες μεταδόσεις: Ο Παναθηναϊκός κοντράρεται στο Μόναχο με την Μπάγερν, πού θα δείτε το ματς - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbVlZQWJyUjdudndkb1pkWVFtZng2bjU2RXVHQ1FSbGFPWkxFYkpSazdYeHJ4aTZRVkxxTzJsdHBXVWg1aFdrZjMwWnNTVEZPRjBPeVQwWmhuWVljVGZvT2lFU2dTS1dZYmhxWGM4SE9sRWVfaXN6VW8zR0k2SmdCSEN5OFJ1S3NoczRNeVV4VnN3UHgzdmhWSFVaWDg5SE80MkJBcWU1WkJjMzVHOUx0Q2cwM1BJS0J2V1ZyMFVfeE5nNnZoaVlQdTJRTW5FT3EyUGU2T2J0STZOU2Vab3NBTmVITdIB6AFBVV95cUxQRmJrclpKWHIxUmdEd1ppQURSMFYyMi1fLUV2cnlfRnFFcnRrS0RTLUZyaGxtQll6Um40ck1UM0lxOXdtYmVLdnE4eTZ3VmIwXzJtWUdMUHZfQ3kySmcwanR2MzFiandYUVVfWlJYNm1BQndtMHpTRmlvR0NTYjcteUs1OVg2UEl3OFAxbDFodFF0THlJSGJOcHZza1cxOEgxRGw1NXVEdGRFb3R1c0hKQXI2WHdDN1hBMVNEQlV5RjhQZjFCcFNVRHF3dFRXb2ZIZTN1Tkdsc3VnMDFrYVFyZUIxX0g4ZVVF?oc=5",
+      "pubDate": "2026-12-18T06:19:00Z",
+      "date": "2026-12-18T06:19:00Z",
+      "summary": "Αθλητικες μεταδόσεις: Ο Παναθηναϊκός κοντράρεται στο Μόναχο με την Μπάγερν, πού θα δείτε το ματς Sport24 Αθλητικες μεταδόσεις: Ο Παναθηναϊκός κοντράρεται στο Μόναχο με την Μπάγερν, πού θα δείτε το ματς Sport24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1402,17 +1402,6 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Στο Μόναχο ο Φρανσίσκο, παίζει με Μπάγερν! - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbVQ2QjBINjcyRDVKVF9IU01pOTBFb3VrYmtDTFhfXzRVWW9CcTBtcU9QdXVYU0NSYno2NjdDOFk0R0Vua3B5WVVaUWI1T3A2eENxS19HSGFmQjFYcE9sLXR6b05yalRKT09kMGk5d3BvcVRLN0tsMXBjcU9NbFNDR1pwY2RMbDRwMjA2ZGhmWlB2VDkzQTJSeDdhZWY1Q1dHMWJR0gGWAUFVX3lxTFBoMG11Rk43NzJkaENNTkktNzVKU25yTGJmX3hxVDR3MXBqUkRhZWNKanFxeVdqZ3BQTDBGSXFxbTZDbHRuVDZyN1V1eFlqVmVzQ1VkUmI5TGI0TE1ZUXhlQ1dyd2t6dHR5SC1kQ0hhRmhGTWt1b2o5VkNOQ20wSzE5X210Nkl4MTFXd1R1SjNPbnhzTTJ5dw?oc=5",
-      "pubDate": "2026-12-18T10:25:36Z",
-      "date": "2026-12-18T10:25:36Z",
-      "summary": "Παναθηναϊκός: Στο Μόναχο ο Φρανσίσκο, παίζει με Μπάγερν! bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Στο Μόναχο ο Φρανσίσκο, παίζει με Μπάγερν! bwinΣΠΟΡ FM 94.6",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
       "title": "Παναθηναϊκός: Εκτός με Μπάγερν ο Χέιζ-Ντέιβις, δεν ταξίδεψε με την ομάδα ο Φρανσίσκο - Sport24",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXFXb0tSV1hWbWdyNnhZMUIwMExVaXl0T081OUhmRGdWbWlJSEpXdVQtUUF5WU14aWVDWU1mV2tINFFwTWtZSzFJOW9vQTRyS2tFeDdLTzNsTjdnenFyQnJYYk1DS2lITFBFekcwUHZQZU9FOG1hZ1lWbjZHa093TlBqWVZfXy1hYUtmc1hlY0swSHFScXFjbGVIOTY1aE5Ud0ljWncyWkRBQzhjdzJ3M0tGckUwT1dkN211TjVHbDVidDM5cG1WRGVMRXoxRW1hdkHSAdcBQVVfeXFMUHdWN0dpVXhLTm5nc0o4WXFjTzJ6QnJ6VzQ0WDMwYlZySW1veUZLRXNFcTVlN1RobmZ6QmoxTUJEMUNDSHNqNUVDZEh4ZEV2YUItU2JiTFhnMXRBZWdpa3k3bG9NcVJYWXJPRDVzQUV6aVpkZTJ1d3dreGo2M0RiQldjMU9JUlFlWFZkdl9HbDRKeHAxdjZJcmZHTHdHV0JKQkxtMmlScmZXUk04cl9LbkJ4bkZrT3BVem1yYTJfTHhtbllTN3JjdS1EanJKdVNoT1ZUREpKMGs?oc=5",
       "pubDate": "2026-12-17T13:59:00Z",
@@ -1435,11 +1424,33 @@
       "image": ""
     },
     {
+      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Μπήκε «ζεστός» ο Φρανσίσκο (video) - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQmZjOEhrTVFaOTNqdDg1eFRfMVRVdHNLZm9mREluVnZrelBMYVY2T0JPVGxWQk4yZVc4dmkzZXBOejJZbDMzQWFfY0FoQ29EcWRlOUJUT0xFVklnQmtkRnR2cTgwOTdaNkhvLVdVdURhNWJfSll5OE5IaFRUQV9IaExaWW5vQlpabTc1bERuMFVpQTBuQTMxUW1zdGttWWNYOTFQMFNjT0FyR1doekpuR0s4MDF3QlNRMnRhSWJBdldvaVJhamgySnpDYmw3TTVIaFAzR0d4Yw?oc=5",
+      "pubDate": "2026-12-18T19:31:44Z",
+      "date": "2026-12-18T19:31:44Z",
+      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Μπήκε «ζεστός» ο Φρανσίσκο (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: Μπήκε «ζεστός» ο Φρανσίσκο (video) Novasports",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Δύο τρίποντα με τη βοήθεια της… τύχης για το «τριφύλλι» (video) - Novasports",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLS0tSEkwazF0alduZWFoM2FFNEJhRlYzUWM3cHZaY3I5aUdQaEIya0NuXzItX1RNSW53a0RRWHhzam82SjF3b0tHVjRETWZQNDNTd1k0ZVRTUTJ5Tndpa1cxa1VqYXYtdGMxRUt1TkRENUJrbG9CRkhZckU4OWxReXNRMVo0NWhWcHowWkxCY0tYQy1TeHlucEpzQmNVZzFhQ252UTJ5UEVVQWxzZ2ZqckpCY1o2bl9mNFJJS24zd2tjMVJibFZ6Q3lXay1NMlR4X2RNY2tEV01KZmZyNjZacEMyV1ZRaVhMWkpacTJIT1c4OTg2NkMyNGloTUtodw?oc=5",
       "pubDate": "2026-12-18T19:11:30Z",
       "date": "2026-12-18T19:11:30Z",
       "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Δύο τρίποντα με τη βοήθεια της… τύχης για το «τριφύλλι» (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: Δύο τρίποντα με τη βοήθεια της… τύχης για το «τριφύλλι» (video) Novasports",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Ανησυχία στο Τριφύλλι – Ο Γιαμπουσέλε στα αποδυτήρια, στο 2ο δεκάλεπτο - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbS1VOFJsc0E3enFvQ1NsemV4UHhGZFk5Ym9CNkM0R1ltMlliZVBpNEZHM2NMZnAxajlKVTZrZlJOWHFJc1hSRkEwdjJacGFiaVdLM1JEc05ZZzcyLWlPdWRxd1g5R0pIYWlNVDg0VWg0RmhOd2s5ZDJBM2dwTWNuZFZWZ3ZjaHBBWWRweE83ZEhSNVNRNjE5VUlXay11a2V3bHA2aVdxSUcyWHFoc1ZmUUd3aS1TZjd4NXpTakZPXzNGb0RYVHfSAcsBQVVfeXFMTVdzeEppakpQaWZJTUp2RElJS2F2Um5la05rZ1ZhMGNCcGlwQzVIbGZkSVVWRnVYRXNzSEMzNVJvY0Zyb2x4OWFjLUItbGxMS0Q3NllnV25zaFNpdzBSQ1NSRFVCRWFtUE5lMFhORkdtbUV3ekNpdnBOdGxfN0dIdzZYMUNzRklvZTluUnZPWFVWM0ltNlZsbVE3UTRzVU4zUXVNM180VU5pOF9XVTZSR2dZUGF5ZEtrcGF2TjI5cVI3NTFPNk56Q1FGd2s?oc=5",
+      "pubDate": "2026-12-18T19:53:00Z",
+      "date": "2026-12-18T19:53:00Z",
+      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Ανησυχία στο Τριφύλλι – Ο Γιαμπουσέλε στα αποδυτήρια, στο 2ο δεκάλεπτο Sport24 Μπάγερν Μονάχου – Παναθηναϊκός: Ανησυχία στο Τριφύλλι – Ο Γιαμπουσέλε στα αποδυτήρια, στο 2ο δεκάλεπτο Sport24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1457,11 +1468,33 @@
       "image": ""
     },
     {
+      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: «Πράσινο»… πολυβόλο με ασταμάτητο Φρανσίσκο (video) - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcC1COWVZak9YQk9jajNNb3dKVlNwaUQ3TU5Kc3V2UmdiS2xYVTRIU3FKRDR6Ylh6UjlEUzY0Q2NoOU1XcVNWV3EtbnBSV2NYcklrTUpKUzdudjJBTlZqOUQybl9kc0U2dzFxdXZyQVNRVjBVdmRJelh1dVcyYkdwS2FrbHRfQWZEdWxlS3NFR2xHV2I1ZGtybkhaei1RSzNLNkVRaENzb1ZFc0RQZTQzZW83MnlUalc4Z3V6dWF4WG0xRWdybVNQN01ObGcwaUNSdUgyUmJWWmc2ZllMN2lUbDBSQTlvR2ZiWkRFcQ?oc=5",
+      "pubDate": "2026-12-18T19:59:56Z",
+      "date": "2026-12-18T19:59:56Z",
+      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: «Πράσινο»… πολυβόλο με ασταμάτητο Φρανσίσκο (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: «Πράσινο»… πολυβόλο με ασταμάτητο Φρανσίσκο (video) Novasports",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Παναθηναϊκός: Χωρίς Χέιζ-Ντέιβις και Μήτογλου η δωδεκάδα με την Μπάγερν – Μέσα ο Φρανσίσκο - ΤΑ ΝΕΑ",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaW1sUzM3NEhfeUszdkFlUjlXaF9za0RiMk5lakJoT29wS2VGcHdIV1Z0VThzM20yWF9hNHpkck5ybDBTT05reldQek9ON0VqQWw0eVZPd1BzVzl6LXNDUjhPdXByS0Rua0tVaTJEOGZtMkQ2ejhRMkl3N3gtaXFoZTJtY1lBaktBQWdHeXRVbGNndmxtQkdLdHc1NU8yVTdiazRGX0hnNDFSWEl2Mks5LTE5OWdvWTVidDBETHNqdHNXWFRpaWpYc1oxNk5TdVZRZkx1cjJ3?oc=5",
       "pubDate": "2026-12-18T18:21:00Z",
       "date": "2026-12-18T18:21:00Z",
       "summary": "Παναθηναϊκός: Χωρίς Χέιζ-Ντέιβις και Μήτογλου η δωδεκάδα με την Μπάγερν – Μέσα ο Φρανσίσκο ΤΑ ΝΕΑ Παναθηναϊκός: Χωρίς Χέιζ-Ντέιβις και Μήτογλου η δωδεκάδα με την Μπάγερν – Μέσα ο Φρανσίσκο ΤΑ ΝΕΑ",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1lnNU1vNUhxQURJV2NOZkc4clJ3OEtoZjh1Ym5tSC1XdkRWMVh2V1VPbHB4b1psTUExZ3lUSENnUFZBa1kzQkRNYmZEdThfSEVCQ2hOWkFtcTRENW9xMU5HUVR4UkFXSldja0dlRjlaa0piemotYlFNbjZCTG1kZ3J5cEhKR08xbks2WE1JYWlJZFNQNnZ1eUZEWUpua254RGRjMnpaV0trMVFyYXpKS052Z1FqUTk3c0ZwbUZGQ2hWMFFMV292NVREMjdvNVF3RnA4NUhvdmJ0dzBC?oc=5",
+      "pubDate": "2026-12-18T19:30:06Z",
+      "date": "2026-12-18T19:30:06Z",
+      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1479,11 +1512,11 @@
       "image": ""
     },
     {
-      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1lnNU1vNUhxQURJV2NOZkc4clJ3OEtoZjh1Ym5tSC1XdkRWMVh2V1VPbHB4b1psTUExZ3lUSENnUFZBa1kzQkRNYmZEdThfSEVCQ2hOWkFtcTRENW9xMU5HUVR4UkFXSldja0dlRjlaa0piemotYlFNbjZCTG1kZ3J5cEhKR08xbks2WE1JYWlJZFNQNnZ1eUZEWUpua254RGRjMnpaV0trMVFyYXpKS052Z1FqUTk3c0ZwbUZGQ2hWMFFMV292NVREMjdvNVF3RnA4NUhvdmJ0dzBC?oc=5",
-      "pubDate": "2026-12-18T19:30:06Z",
-      "date": "2026-12-18T19:30:06Z",
-      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: Τρίποντες… βόμβες Γιαμπουσέλε (video) Novasports",
+      "title": "Μπάγερν Μονάχου – Παναθηναϊκός: Τραυματίστηκε και αντικαταστάθηκε ο Φρανσίσκο (video) - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpqOFEwV0EzLUo4c3pKckhzWWZnWmhVLWpTbjJvalB4dnExQTFyMHUyR1NTZFBURVlXT0o3cTd3MGthV2VSR1RjbDNBeTA0amZxdkpQR0l2ak55dHdBcXk5NTVDbU1sSzNLX2hGRHJqWWVKaUlQTVVqY0VQQ1VfVXFSVkxVSkh1NF9RdTVYZWhTSGFnLXNoYlJndVA1WC1UN242c0toU3E3SnBBbS1IRmxTakVLSk9ic0NUdWNGbENXelVxWEVPUlNLNzJoZ2JaZE5DOEp0bklRTUpQcWFOZnA5alU1dXg3RDFhYnVmVkwzRFFH?oc=5",
+      "pubDate": "2026-12-18T19:54:00Z",
+      "date": "2026-12-18T19:54:00Z",
+      "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Τραυματίστηκε και αντικαταστάθηκε ο Φρανσίσκο (video) Novasports Μπάγερν Μονάχου – Παναθηναϊκός: Τραυματίστηκε και αντικαταστάθηκε ο Φρανσίσκο (video) Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1523,17 +1556,6 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6YjU4V0d1LTlldFNvUXE5dGpEd0RIaC1YNTZhSFRvMlN4SXkwN3loRWNTaTNxdGNKOUxV?oc=5",
-      "pubDate": "2026-12-18T18:13:16Z",
-      "date": "2026-12-18T18:13:16Z",
-      "summary": "Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο Howl.link Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο Howl.link",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
       "title": "Παναθηναϊκός – Ολυμπιακός: Ο πλανήτης μπάσκετ στα πόδια των Ελλήνων - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFVwRkVtMktKeFlLM1RsV0puWElMQ21OUTFELUhTYWpUZU9Mb2c5bWw0d3I2MHJXUE4zbVpqRnROVVR1SmFVb3o3OHZ1SEVkQ254VEhjODNQMlNhV25McVhqSE9UY1VLRjBYcXYwMnBEVWZ4YzFMU2VNRGY3dDJZT3lmWGpkWFdyUkUta2JwSUpkTmJXNGtJUmJOQdIBoAFBVV95cUxNMnRyZk9Qam4wTjBBTl9oOXFwVjdBelZhUFdwQ1R0b3dMTVo2WmJwbk9MYmE3cHRMcEFNWHh6WHQteDRDTFNGMXdORkdRbFdveGVsR1pORUZrazZYQU83MjBxTEdwZUZXR3NRa2tRUjlDaUZFLWJTV092WkZ0Y24xQjl5TkhLeS02a2F2aWtjSERXTzA2QlpNcFRRTVpsbnl1?oc=5",
       "pubDate": "2026-12-10T08:00:00Z",
@@ -1545,66 +1567,22 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6YjU4V0d1LTlldFNvUXE5dGpEd0RIaC1YNTZhSFRvMlN4SXkwN3loRWNTaTNxdGNKOUxV?oc=5",
+      "pubDate": "2026-12-18T18:13:16Z",
+      "date": "2026-12-18T18:13:16Z",
+      "summary": "Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο Howl.link Παναθηναϊκός: Στην 12άδα ενόψει Μπάγερν ο Φρανσίσκο Howl.link",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Πετρίδης: «Να θυμηθεί τη σκληράδα του στην άμυνα ο Παναθηναϊκός με Μπάγερν» - bwinΣΠΟΡ FM 94.6",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0hIdE5NYnNsVmF6MzVFV3JuMkJuQWRFRXJrV09DZDRLNDZZdUFwcndtdUN6RkxpMENuZmpHbTA2V1lEV3VwVm9ibjk4RGRsZ1pQU01VX0xUQjAyOFRoeXRoaDVFS0pETmNkWjZ4V2tQR1phOHptTjNGY1R3d0lWaE9Rd3lqMkdDNUlGV2hOVXlSY01NRmNWdmxPUFJqWDBuUEdHWmdlQ0lEei02bm5LVHpRUllaaVlhZFRfSVdKb1ZTaFA2S1FYdFlkdkUwZ9IBwAFBVV95cUxNV0xYejNRNl9PVTN2X1NCbkxNRzhuRldJTDJBbk92ZGRtMEtyeE5Dcy12d0k0bDF5VVpHRzdIUjRJdkQ4YWdCdjU2YW43c0ppN1JPZDhVRW5nYnBEN1d1WFpwTW1qUURXUEg4RElvOGV4LXRRX3RxXzB4M18wQ0xxb29EcmwwcjhpQzF4UEZpU093aG1feDVNUWR1a2lmWnB5M2V1eVN2QUQtaHVBZ01CWHJyTnIxc2pnX054YzRDbzk?oc=5",
       "pubDate": "2026-12-18T09:00:28Z",
       "date": "2026-12-18T09:00:28Z",
       "summary": "Πετρίδης: «Να θυμηθεί τη σκληράδα του στην άμυνα ο Παναθηναϊκός με Μπάγερν» bwinΣΠΟΡ FM 94.6 Πετρίδης: «Να θυμηθεί τη σκληράδα του στην άμυνα ο Παναθηναϊκός με Μπάγερν» bwinΣΠΟΡ FM 94.6",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός: Η 12άδα του Ομπράντοβιτς για το παιχνίδι με την Μπάγερν - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRjdBZUtWUmxqcmx5UHNrNHR5ZlUydjBsSi1WdHd5SlRYajNPSG5UOXB4R2tqRHhyRXA1aHNDMTBlNmlNaGJMRGpNVlVyU2h4VWxXWHBmcjFqUUlOazAtRnNTdEVyZ0JaSjBVeU9zZ1FQMHN5clV2bV9MSGNFd01ELVFpckxmdHM5a0swQVJNNVQ3c3FpYmN6MWk4MHBuTVFtWlk3VG9keW1zd2RMcW81bzBudWE0clBJNHhRY9IBwgFBVV95cUxQakM0akRpcEZFbllOWGM3NnVUay1qbG16WEYybkwtVVRwQnk0TnF3WXZiX3VIeWJWVzFKS1RuT2hmM3FycUxEbEdncm1Ed1VpMjVlZ093VHc1RkZWVDFZRURkMlBaZm5EQ0RieVpGamJUVHJTX0NCRVJBVE5iWDRSTTlROHlvTEFOakZCZ3drbF8xVXBidGo2NnBmaW4tTnlHMFFqNHpmYmxYNDVSNzlrU1huRVB4MVpnVk5JWFpYNl93dw?oc=5",
-      "pubDate": "2026-12-18T18:07:15Z",
-      "date": "2026-12-18T18:07:15Z",
-      "summary": "Παναθηναϊκός: Η 12άδα του Ομπράντοβιτς για το παιχνίδι με την Μπάγερν Gazzetta.gr Παναθηναϊκός: Η 12άδα του Ομπράντοβιτς για το παιχνίδι με την Μπάγερν Gazzetta.gr",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Με Φρανσίσκο στη 12αδα ο Παναθηναϊκός κόντρα στην Μπάγερν - In.gr",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazdLZVZWOW5WYzYtSzRfR2dJUWlqMEt3ZDBmekVsWnByb0ZVTE5MckR5NFNtOUlDNUVRaHB4dlBFWkhOalFLczRQMk5zUEVpLTFtR0ZJbFV3Q0Q0ZTJGOHhMcmRVbTJxWHplZjZuQ1RZTUluUWloXzYwNnNHT0NIMnhTTUZ6TmZaM2p3NTF1V0VZbVVHNW9hVERzVmhvV3lzM0IycUY5a3B0Z9IBrwFBVV95cUxQYUtxOU1RZTRlWFFzb2hmOXBJQ3NYdXBrQTg0QnZrdWFFeXp5VVJhbVQ1dDNORWpvUUo0UkpKUVk0Q1EyanRhWE56ZmVDVm5GckJWZGZaNUlTOGxFbjJHZE1sVjY0dUVCWW1SSDU5cjJTX0x1cUZrM1R0dXBQYXhYQUY2dW9ReEk5SnRKN25lRE0wZmxybXhRYnFMNUN0aTQ0alNaNDZjS011WjZ2c1Uw?oc=5",
-      "pubDate": "2026-12-18T18:37:26Z",
-      "date": "2026-12-18T18:37:26Z",
-      "summary": "Με Φρανσίσκο στη 12αδα ο Παναθηναϊκός κόντρα στην Μπάγερν In.gr Με Φρανσίσκο στη 12αδα ο Παναθηναϊκός κόντρα στην Μπάγερν In.gr",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Τι ώρα παίζει ο Παναθηναϊκός μπάσκετ σήμερα και σε ποιο κανάλι - Agones",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTlxTHV3TUVwNG1IUWF6M0t4TzdCMEVSemh4SkxqeFBaT0thMUlua1Y2Q0pobDlPOHJkN0xtMjFhOUZyZ19fb3hvZE03RDdlZ01FSkh2YnhLeUxJc25BRjZPWkNfWFlraVBzY1NQR0Q3cHdkZXpvaTlKTEdmc09oNUJlQzVCVlFGZHVBZzd3Z21QNEFqX1RFdQ?oc=5",
-      "pubDate": "2026-12-18T05:50:00Z",
-      "date": "2026-12-18T05:50:00Z",
-      "summary": "Τι ώρα παίζει ο Παναθηναϊκός μπάσκετ σήμερα και σε ποιο κανάλι Agones Τι ώρα παίζει ο Παναθηναϊκός μπάσκετ σήμερα και σε ποιο κανάλι Agones",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SZVVBUXVOMUdzMHNpVkxwWFFSZmRjbzEtQ25kcXhCcXpzU3l1dWFnTWRPcXhKMktsSGpYWTRmemJIWU5weUxEMzBlQkV4em540gGvAUFVX3lxTE5ZZ2dscVVsbDNMeXZtS1BvRnFqU29XTUVZOG5kQUw0SkxzcWRxNzZBYzN5U0x1VTJIVXR6bWNjb3pUMDVMQmpOcWxNYWZ2VkpZSXVEck52VjJjOFhoMzR4SEpsMmdNSHJ0YVM1Ni0xU2dtSDcyRnQxcnFfWE5jQTlzcndNd2VWYlE3aXlaaGtmZUF6WVZ5M2FzZ2ZoWjRSd1AxNVJ6cmFKTjBCeUJuQTA?oc=5",
-      "pubDate": "2026-12-17T08:01:22Z",
-      "date": "2026-12-17T08:01:22Z",
-      "summary": "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός bwinΣΠΟΡ FM 94.6",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Πράσινος... βομβαρδισμός: Ξεκίνημα με 6/8 τρίποντα για τον Παναθηναϊκό - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1RmOXdlVHBHSlg5QldicmZEQ2lFMkFhb2VmbVhHbnRXZy1jdUlWMHNQS1VURlVhRmIzQkZXN1FCMU42VXp2bGVhZDRCV284emhWYWh6TWhaZncyVzNoNlJCcFdzX1pyMmxwN2puZG1hNU1OREhjSXM5TGwtbWpRUVVmNExUam9iNFBlZ1ZPLUp3ZVdtWDBhRkZtZGFaUEZwa3pSbEpDcHJTS1JGUmtHaGFMUFNPNjNHRGc?oc=5",
-      "pubDate": "2026-12-18T19:31:31Z",
-      "date": "2026-12-18T19:31:31Z",
-      "summary": "Πράσινος... βομβαρδισμός: Ξεκίνημα με 6/8 τρίποντα για τον Παναθηναϊκό Gazzetta.gr Πράσινος... βομβαρδισμός: Ξεκίνημα με 6/8 τρίποντα για τον Παναθηναϊκό Gazzetta.gr",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1693,6 +1671,28 @@
       "pubDate": "2026-12-05T08:00:00Z",
       "date": "2026-12-05T08:00:00Z",
       "summary": "Ολυμπιακός (Γ) - Παναθηναϊκός (Γ) Live 05-12-2026 | A1 Volley (W) Gazzetta.gr Ολυμπιακός (Γ) - Παναθηναϊκός (Γ) Live 05-12-2026 | A1 Volley (W) Gazzetta.gr",
+      "source": "Google News Βόλεϊ",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός, βόλεϊ ανδρών: Κατάμεστο το Μετς – Sold out ο πρώτος τελικός του Novibet League Cup “Νίκος Σαμαράς” κόντρα στον Ολυμπιακό - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQWp1d2Y0N2tZV3pIQm9wVDV5OEw0c2pNR21HTGlQaTFBZ2R0eHFreVdSX0dtTHU1aEN1YVZ3OXVoZFZKSUlZWjNFWkxhNTlQQ0xQMGhlQ0VVc2pQRjlSSzlqa1cwRlhfenVmM3ZZRkkzUXB5Ymp3REQxUzlwN3hMY2IzN3dIMUx5WlZjRjQ2akNJWEJZWGxjd29OMGFUaDAyRzFtRWlKam5FbmxsM3JGalBDRFNKX0lqVVVKa0lSeS1wMVZaTW1sdGRwemRWUlhHQmZNS19nWEJmMU54M0FfX0RPUk9XbGlZNG1QbWJVSHl2d9IB9wFBVV95cUxObjJaZTZ0VFZCRjI0R2FhSURHeXFaTGV5NHNzZFFQcWlYcHZTbkVFa0JJZkRHSElBamtsN0VaSW9WdDg3SVJGWnludnpIS0R5cTdTMmtGN2s0SjRKZ0c4OERsRjhxNnM3M1ZLZDV4dVk3eWp2YUpxSXpZOGd0bEVIdk1qNVd0LUpOZU9zWDUzLWw1TXpoVi1tWXJfb3k5RWNTWFRFekZERGYwbC1ZbHZBb1VmTUdpd0dFbHJZNWVaWXJOOEFqRzN4OW5vTEN3aU1JSmN1MDZYYmpNU3h6d0tfWFhQdEhaakJuTVo1SjUyYVdLTEMxaFBv?oc=5",
+      "pubDate": "2026-12-16T10:59:00Z",
+      "date": "2026-12-16T10:59:00Z",
+      "summary": "Παναθηναϊκός, βόλεϊ ανδρών: Κατάμεστο το Μετς – Sold out ο πρώτος τελικός του Novibet League Cup “Νίκος Σαμαράς” κόντρα στον Ολυμπιακό Sport24 Παναθηναϊκός, βόλεϊ ανδρών: Κατάμεστο το Μετς – Sold out ο πρώτος τελικός του Novibet League Cup “Νίκος Σαμαράς” κόντρα στον Ολυμπιακό Sport24",
+      "source": "Google News Βόλεϊ",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Βόλεϊ Γυναικών: Σε κυκλοφορία τα εισιτήρια για το ντέρμπι Ολυμπιακός - Παναθηναϊκός - Olympiacos SFP",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUFZCb05mTXpjRXdZUjBHTmZMUjBsekc0OVVxS3I5VDJvQ2pxcnV4d21hQUl5aXJwTFpEWXoxdmZhaGhsaXJ4Sko4WGVxeWhOaldNbktCYzBadWthQjQxUzNDcWRWemh4bG1mX2ZadXhlTDNwcVIxX0tha3BLWk42Q3BEeFFHY1RxODNyLUZYWEJ2dE44OHpMem5XSWVGV1FzNG83YVE5QWhLYUxqY1lEVngyME96WFBwamQtM29TSmEwUmJFazJndTgxN0J0dTl0dDRIalZFVnUtSXoxaGduQ1FuaHZSUQ?oc=5",
+      "pubDate": "2026-12-03T08:00:00Z",
+      "date": "2026-12-03T08:00:00Z",
+      "summary": "Βόλεϊ Γυναικών: Σε κυκλοφορία τα εισιτήρια για το ντέρμπι Ολυμπιακός - Παναθηναϊκός Olympiacos SFP Βόλεϊ Γυναικών: Σε κυκλοφορία τα εισιτήρια για το ντέρμπι Ολυμπιακός - Παναθηναϊκός Olympiacos SFP",
       "source": "Google News Βόλεϊ",
       "color": "#4285f4",
       "sport": "other",
