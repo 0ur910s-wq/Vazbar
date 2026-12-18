@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T02:29:47Z",
+  "updated": "2026-12-18T07:27:37Z",
   "sources": {
     "Athletiko": {
       "ok": true,
-      "count": 28
+      "count": 30
     },
     "NewsPao": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Trifilara": {
       "ok": true,
@@ -18,24 +18,28 @@
       "count": 30
     },
     "Google News PAO": {
-      "ok": true,
-      "count": 16
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael: HTTP 503 from https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael"
     },
     "Novasports": {
       "ok": true,
-      "count": 10
+      "count": 8
     },
     "Google News Ποδόσφαιρο": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Μπάσκετ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -49,11 +53,77 @@
   },
   "items": [
     {
+      "title": "Ο Χιούρτσελερ εξήγησε τον πανηγυρισμό του Κωστούλα: «Δεν είναι θέμα Παναθηναϊκού, είναι σπουδαίος παίκτης για εμάς»",
+      "link": "https://www.athletiko.gr/o-chioyrtseler-exigise-ton-panigyrismo-toy-kostoyla-den-einai-thema-panathinaikoy-einai-spoydaios-paiktis-gia-emas-123304",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Χιούρτσελερ εξήγησε τον πανηγυρισμό του Κωστούλα: «Δεν είναι θέμα Παναθηναϊκού, είναι σπουδαίος παίκτης για εμάς» Ο τεχνικός της Μπράιτον, Φάμπιαν Χιούρτσελερ αποθέωσε τον Μπάμπη Κωστούλα μετά το γκολ του απέναντι στον Παναθηναϊκό. πριν 8 λεπτά Κώστας Τόπας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7211387.JPG"
+    },
+    {
+      "title": "Το μήνυμα του Πελίστρι στον κόσμο του Παναθηναϊκού μετά το πρώτο γκολ του έπειτα από 22 μήνες",
+      "link": "https://www.athletiko.gr/to-minima-toy-pelistri-ston-kosmo-toy-panathinaikou-meta-to-proto-ghkol-toy-epeita-apo-22-mines-123294",
+      "pubDate": null,
+      "date": null,
+      "summary": "Το μήνυμα του Πελίστρι στον κόσμο του Παναθηναϊκού μετά το πρώτο γκολ του έπειτα από 22 μήνες Ποιο ήταν το πρώτο πράγμα που ήθελε να πει στους φίλους του Παναθηναϊκού ο Φακούντο Πελίστρι και η ξεκάθαρη ατάκα για το μέλλον του. πριν 9 λεπτά Κώστας Γουλής",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7212126.jpg"
+    },
+    {
+      "title": "Αυτός είναι ο αριθμός των εισιτηρίων που κόπηκαν στο Παναθηναϊκός - Μπράιτον",
+      "link": "https://www.athletiko.gr/aytos-einai-o-arithmos-ton-eisitirion-poy-kopikan-sto-panathinaikos-mpraiton-123302",
+      "pubDate": null,
+      "date": null,
+      "summary": "Αυτός είναι ο αριθμός των εισιτηρίων που κόπηκαν στο Παναθηναϊκός - Μπράιτον Η UEFA δημοσίευσε την επίσημη έκθεση της αναμέτρησης του Παναθηναϊκού με την Μπράιτον, γνωστοποιώντας τον ακριβή αριθμό των θεατών που βρέθηκαν στις εξέδρες του ΟΑΚΑ. πριν 16 λεπτά Κώστας Τόπας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7211338.JPG"
+    },
+    {
+      "title": "Τα σταθερά βήματα του Παναθηναϊκού για να ξαναβρεί τα «κυβικά» του (και) στην Ευρώπη",
+      "link": "https://www.athletiko.gr/ta-stathera-vimata-toy-panathinaikou-ghia-na-ksanavri-ta-kivika-toy-kai-stin-efropi-123290",
+      "pubDate": null,
+      "date": null,
+      "summary": "Τα σταθερά βήματα του Παναθηναϊκού για να ξαναβρεί τα «κυβικά» του (και) στην Ευρώπη Η γλυκιά γεύση που άφησε το φινάλε της League Phase με την Μπράιτον κι ο Παναθηναϊκός που «επιστρέφει» ένα βήμα τη φορά. Γράφει ο Κώστας Γουλής. πριν 1 ώρα Κώστας Γουλής",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/5506605.jpg"
+    },
+    {
+      "title": "Το ξεχωριστό δώρο του Παναθηναϊκού στον Ρίο Φέρντιναντ",
+      "link": "https://www.athletiko.gr/to-xechoristo-doro-toy-panathinaikoy-ston-rio-ferntinant-123291",
+      "pubDate": null,
+      "date": null,
+      "summary": "Το ξεχωριστό δώρο του Παναθηναϊκού στον Ρίο Φέρντιναντ Με ένα ξεχωριστό αναμνηστικό αποχώρησε από το ΟΑΚΑ ο Ρίο Φέρντιναντ, καθώς η ΠΑΕ Παναθηναϊκός χάρισε στον θρύλο του αγγλικού ποδοσφαίρου μία φανέλα του «τριφυλλιού». πριν 1 ώρα Κώστας Τόπας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/hzyafxqxoaadjsk.jpg"
+    },
+    {
+      "title": "Εξαλλος ο προπονητής της Μπράιτον με την διαιτησία: «Το γκολ έπρεπε να μετρήσει, δεν καταλαβαίνω γιατί παρενέβη το VAR»",
+      "link": "https://www.athletiko.gr/exallos-o-proponitis-tis-mpraiton-me-tin-diaitisia-to-gkol-eprepe-na-metrisei-den-katalavaino-giati-parenevi-to-var-123278",
+      "pubDate": null,
+      "date": null,
+      "summary": "Εξαλλος ο προπονητής της Μπράιτον με την διαιτησία: «Το γκολ έπρεπε να μετρήσει, δεν καταλαβαίνω γιατί παρενέβη το VAR» Ο Φάμπιαν Χιούρτσελερ και ο Πασκάλ Γκρος εξέφρασαν την έντονη δυσαρέσκειά τους για την παρέμβαση του VAR και την ακύρωση του γκολ της Μπράιτον στα τελευταία λεπτά της αναμέτρησης με τον Παναθηναϊκό. πριν 1 ώρα Κώστας Τόπας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/screenshot-2026-12-18-075337.png"
+    },
+    {
       "title": "«Παναθηναϊκός και Μπόκα Τζούνιορς για Τιάγκο Παλάσιος» - Πόσα χρήματα ζητάει η Εστουντιάντες",
       "link": "https://www.athletiko.gr/panathinaikos-kai-mpoka-tzoyniors-gia-tiagko-palasios-posa-chrimata-zitaei-i-estoyntiantes-123271",
       "pubDate": null,
       "date": null,
-      "summary": "«Παναθηναϊκός και Μπόκα Τζούνιορς για Τιάγκο Παλάσιος» - Πόσα χρήματα ζητάει η Εστουντιάντες Ο Παναθηναϊκός έμαθε πόσα χρήματα θα χρειαστεί να καταβάλει στην Εστουντιάντες, εάν ασχοληθεί με την απόκτηση του Αργεντινού εξτρέμ, Τιάγκο Παλάσιος. πριν 2 ώρες Κώστας Λάππας",
+      "summary": "«Παναθηναϊκός και Μπόκα Τζούνιορς για Τιάγκο Παλάσιος» - Πόσα χρήματα ζητάει η Εστουντιάντες Ο Παναθηναϊκός έμαθε πόσα χρήματα θα χρειαστεί να καταβάλει στην Εστουντιάντες, εάν ασχοληθεί με την απόκτηση του Αργεντινού εξτρέμ, Τιάγκο Παλάσιος. πριν 8 ώρες Κώστας Λάππας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -64,7 +134,7 @@
       "link": "https://www.athletiko.gr/agonia-gia-livai-ston-panathinaiko-pote-tha-ypovlithei-se-magnitiki-123272",
       "pubDate": null,
       "date": null,
-      "summary": "Αγωνία για Λιβάι στον Παναθηναϊκό - Πότε θα υποβληθεί σε μαγνητική Ο Λιβάι Γκαρσία αποχώρησε τραυματίας από το παιχνίδι του Παναθηναϊκού με την Μπράιτον και η κατάστασή του αναμένεται να αξιολογηθεί. πριν 3 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Αγωνία για Λιβάι στον Παναθηναϊκό - Πότε θα υποβληθεί σε μαγνητική Ο Λιβάι Γκαρσία αποχώρησε τραυματίας από το παιχνίδι του Παναθηναϊκού με την Μπράιτον και η κατάστασή του αναμένεται να αξιολογηθεί. πριν 8 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -75,7 +145,7 @@
       "link": "https://www.athletiko.gr/nistroyp-i-oktada-chathike-sti-nortzelant-ti-ipe-ghia-ti-katastasi-toy-livai-gkarsia-123269",
       "pubDate": null,
       "date": null,
-      "summary": "Νίστρουπ: «Είμαι πολύ ικανοποιημένος, η οκτάδα χάθηκε στη Δανία» - Τι είπε για τα μεταγραφικά Ο Τζέικομπ Νίστρουπ εξέφρασε την ικανοποίησή του για τη συνολική ευρωπαϊκή εικόνα του Παναθηναϊκού, αποθέωσε τον κόσμο της ομάδας, αναφέρθηκε στα μεταγραφικά και γνωστοποίησε πως ο Λιβάι Γκαρσία δεν θα αγωνιστεί ξανά εντός του 2026. πριν 3 ώρες",
+      "summary": "Νίστρουπ: «Είμαι πολύ ικανοποιημένος, η οκτάδα χάθηκε στη Δανία» - Τι είπε για τα μεταγραφικά Ο Τζέικομπ Νίστρουπ εξέφρασε την ικανοποίησή του για τη συνολική ευρωπαϊκή εικόνα του Παναθηναϊκού, αποθέωσε τον κόσμο της ομάδας, αναφέρθηκε στα μεταγραφικά και γνωστοποίησε πως ο Λιβάι Γκαρσία δεν θα αγωνιστεί ξανά εντός του 2026. πριν 8 ώρες",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +156,7 @@
       "link": "https://www.athletiko.gr/pelistri-charoymenos-gia-to-gkol-moy-einai-omadiki-i-prospatheia-123270",
       "pubDate": null,
       "date": null,
-      "summary": "Πελίστρι: «Χαρούμενος για το γκολ μου - Είναι ομαδική η προσπάθεια» Αναλυτικά όσα δήλωσε ο Φακούντο Πελίστρι μετά το τέλος της αναμέτρησης του Παναθηναϊκού με την Μπράιτον (1-1) στο ΟΑΚΑ. πριν 3 ώρες Ιάσωνας Νησανάκης",
+      "summary": "Πελίστρι: «Χαρούμενος για το γκολ μου - Είναι ομαδική η προσπάθεια» Αναλυτικά όσα δήλωσε ο Φακούντο Πελίστρι μετά το τέλος της αναμέτρησης του Παναθηναϊκού με την Μπράιτον (1-1) στο ΟΑΚΑ. πριν 8 ώρες Ιάσωνας Νησανάκης",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +167,7 @@
       "link": "https://www.athletiko.gr/panathinaikos-mpraiton-1-1-ta-highlights-tis-isopalias-sto-oaka-123266",
       "pubDate": null,
       "date": null,
-      "summary": "Παναθηναϊκός - Μπράιτον 1-1: Τα highlights της ισοπαλίας στο ΟΑΚΑ Δείτε τα γκολ και τις καλύτερες στιγμές από την αναμέτρηση του Παναθηναϊκού με την Μπράιτον για την 6η αγωνιστική της League Phase του Conference League. πριν 3 ώρες Κώστας Λάππας",
+      "summary": "Παναθηναϊκός - Μπράιτον 1-1: Τα highlights της ισοπαλίας στο ΟΑΚΑ Δείτε τα γκολ και τις καλύτερες στιγμές από την αναμέτρηση του Παναθηναϊκού με την Μπράιτον για την 6η αγωνιστική της League Phase του Conference League. πριν 8 ώρες Κώστας Λάππας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -108,7 +178,7 @@
       "link": "https://www.athletiko.gr/apotheose-panathinaiko-o-chioyrtseler-tha-paei-makria-sti-diorganosi-echei-entyposiako-styl-paichnidioy-123264",
       "pubDate": null,
       "date": null,
-      "summary": "Αποθέωσε Παναθηναϊκό ο Χιούρτσελερ: «Θα πάει μακριά στη διοργάνωση - Έχει εντυπωσιακό στυλ παιχνιδιού» Ο προπονητής της Μπράιτον, Φάμπιαν Χιούρτσελερ έπλεξε το εγκώμιο του Παναθηναϊκού, χαρακτηρίζοντας τον μια καλή ομάδα που πιστεύει ότι θα πάει μακριά στη διοργάνωση. πριν 3 ώρες Ιάσωνας Νησανάκης",
+      "summary": "Αποθέωσε Παναθηναϊκό ο Χιούρτσελερ: «Θα πάει μακριά στη διοργάνωση - Έχει εντυπωσιακό στυλ παιχνιδιού» Ο προπονητής της Μπράιτον, Φάμπιαν Χιούρτσελερ έπλεξε το εγκώμιο του Παναθηναϊκού, χαρακτηρίζοντας τον μια καλή ομάδα που πιστεύει ότι θα πάει μακριά στη διοργάνωση. πριν 8 ώρες Ιάσωνας Νησανάκης",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -119,7 +189,7 @@
       "link": "https://www.athletiko.gr/tettei-fantastikos-paiktis-o-pelistri-toy-eipa-prin-to-paichnidi-oti-tha-toy-kano-asist-kai-to-katafere-123262",
       "pubDate": null,
       "date": null,
-      "summary": "Τεττέη: «Φανταστικός παίκτης ο Πελίστρι, του είπα πριν το παιχνίδι ότι θα του κάνω ασίστ και το κατάφερε» Ο Ανδρέας Τεττέη αποκάλυψε όσα είχε πει στον Φακούντο Πελίστρι πριν από την αναμέτρηση του Παναθηναϊκού με την Μπράιτον. πριν 3 ώρες Κώστας Λάππας",
+      "summary": "Τεττέη: «Φανταστικός παίκτης ο Πελίστρι, του είπα πριν το παιχνίδι ότι θα του κάνω ασίστ και το κατάφερε» Ο Ανδρέας Τεττέη αποκάλυψε όσα είχε πει στον Φακούντο Πελίστρι πριν από την αναμέτρηση του Παναθηναϊκού με την Μπράιτον. πριν 8 ώρες Κώστας Λάππας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -130,7 +200,7 @@
       "link": "https://www.athletiko.gr/nistroyp-xeroyme-ton-dromo-mas-apo-do-kai-pera-eichame-exairetiki-eikona-stin-league-phase-123263",
       "pubDate": null,
       "date": null,
-      "summary": "Νίστρουπ: «Ξέρουμε τον δρόμο μας από δω και πέρα - Είχαμε εξαιρετική εικόνα στην League Phase» Αναλυτικά όσα δήλωσε ο Τζέικομπ Νίστρουπ μετά την ισοπαλία του Παναθηναϊκού με την Μπράιτον, αλλά και την πρόκριση των «πράσινων» στην επόμενη φάση. πριν 3 ώρες Ιάσωνας Νησανάκης",
+      "summary": "Νίστρουπ: «Ξέρουμε τον δρόμο μας από δω και πέρα - Είχαμε εξαιρετική εικόνα στην League Phase» Αναλυτικά όσα δήλωσε ο Τζέικομπ Νίστρουπ μετά την ισοπαλία του Παναθηναϊκού με την Μπράιτον, αλλά και την πρόκριση των «πράσινων» στην επόμενη φάση. πριν 9 ώρες Ιάσωνας Νησανάκης",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -141,7 +211,7 @@
       "link": "https://www.athletiko.gr/oi-imerominies-ton-agonon-toy-panathinaikoy-stin-endiamesi-fasi-toy-conference-league-123259",
       "pubDate": null,
       "date": null,
-      "summary": "Οι ημερομηνίες των αγώνων του Παναθηναϊκού στα playoffs του Conference League Οι ημερομηνίες των δύο αναμετρήσεων του Παναθηναϊκού στα νοκ άουτ playoffs του Conference League, με αντίπαλο μία εκ των Μίντιλαντ και Γιάμπλονετς. πριν 4 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Οι ημερομηνίες των αγώνων του Παναθηναϊκού στα playoffs του Conference League Οι ημερομηνίες των δύο αναμετρήσεων του Παναθηναϊκού στα νοκ άουτ playoffs του Conference League, με αντίπαλο μία εκ των Μίντιλαντ και Γιάμπλονετς. πριν 9 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -152,62 +222,51 @@
       "link": "https://www.athletiko.gr/me-atalanta-i-loygkano-o-panathinaikos-an-perasei-stoys-16-toy-conference-league-123258",
       "pubDate": null,
       "date": null,
-      "summary": "Με Αταλάντα ή Λουγκάνο ο Παναθηναϊκός αν περάσει στους «16» του Conference League Ο Παναθηναϊκός έμαθε το ζευγάρι του στη φάση των «16», εφόσον καταφέρει να ξεπεράσει το εμπόδιο μίας εκ των Μίντιλαντ και Γιάμπλονετς πριν 4 ώρες Ιάσωνας Νησανάκης",
+      "summary": "Με Αταλάντα ή Λουγκάνο ο Παναθηναϊκός αν περάσει στους «16» του Conference League Ο Παναθηναϊκός έμαθε το ζευγάρι του στη φάση των «16», εφόσον καταφέρει να ξεπεράσει το εμπόδιο μίας εκ των Μίντιλαντ και Γιάμπλονετς πριν 9 ώρες Ιάσωνας Νησανάκης",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
       "image": "https://cdn.athletiko.gr/portal-img/default/49/7212144.jpg"
     },
     {
-      "title": "«Μαχητής» και όρθιος Παναθηναϊκός, τερμάτισε στη 13η θέση και πάει για πρόκριση στους «16»",
-      "link": "https://www.athletiko.gr/panathinaikos-mpraiton-1-1-machitis-kai-orthios-termatise-sti-13i-thesi-kai-paei-ghia-prokrisi-me-mintilant-i-giamplonets-123121",
+      "title": "«Μέσα» ο Βεζένκοφ και δύο απρόοπτα στον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague",
+      "link": "https://www.athletiko.gr/mesa-o-vezenkof-kai-dyo-aproopta-ston-panathinaiko-to-iatriko-deltio-tis-euroleague-123301",
       "pubDate": null,
       "date": null,
-      "summary": "«Μαχητής» και όρθιος Παναθηναϊκός, τερμάτισε στη 13η θέση και πάει για πρόκριση στους «16» Ο Πελίστρι «απάντησε» στο γκολ του Κωστούλα κι ο Παναθηναϊκός δεν επέτρεψε στην Μπράιτον να φύγει με τη νίκη απ’ το «σπίτι» του. πριν 4 ώρες Κώστας Γουλής",
+      "summary": "«Μέσα» ο Βεζένκοφ και δύο απρόοπτα στον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague Αναλυτικά το ιατρικό δελτίο και όλες τις απουσίες των ομάδων για τα παιχνίδια της Παρασκευής (18/12) της 18ης αγωνιστικής στη EuroLeague. πριν 8 λεπτά Tάσος Μπαλγκάς",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5506602.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7125119.jpg"
     },
     {
-      "title": "Οι πιθανοί αντίπαλοι του Παναθηναϊκού στα playoffs του Conference League",
-      "link": "https://www.athletiko.gr/oi-pithanoi-antipaloi-toy-panathinaikoy-stin-endiamesi-fasi-toy-conference-league-123256",
+      "title": "Κωδικός... αντίδραση για τον Παναθηναϊκό στο Μόναχο",
+      "link": "https://www.athletiko.gr/kodikos-antidrasi-gia-ton-panathinaiko-sto-monacho-123276",
       "pubDate": null,
       "date": null,
-      "summary": "Οι πιθανοί αντίπαλοι του Παναθηναϊκού στα playoffs του Conference League Οι δύο πιθανοί αντίπαλοι του Παναθηναϊκού στη κλήρωση των playoffs του Conference League πριν 4 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Κωδικός... αντίδραση για τον Παναθηναϊκό στο Μόναχο Ο Παναθηναϊκός βρίσκεται στο Μόναχο για την αναμέτρηση με τη Μπάγερν, με τη νίκη να είναι μονόδρομος. πριν 35 λεπτά Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5506645.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7210792-Q2XLm.jpg"
     },
     {
-      "title": "Η τελική βαθμολογία του Conference League - Η θέση του Παναθηναϊκού",
-      "link": "https://www.athletiko.gr/i-teliki-vathmologia-toy-conference-league-i-thesi-toy-panathinaikoy-123236",
+      "title": "Μπάγερν Μονάχου - Παναθηναϊκός: Η ώρα και το κανάλι του αγώνα",
+      "link": "https://www.athletiko.gr/mpagern-monachoy-panathinaikos-i-ora-kai-to-kanali-toy-agona-123250",
       "pubDate": null,
       "date": null,
-      "summary": "Η τελική βαθμολογία του Conference League - Η θέση του Παναθηναϊκού Πώς διαμορφώθηκε η βαθμολογία της League Phase του Conference League μετά τα αποτελέσματα της τελευταίας αγωνιστικής. πριν 4 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Μπάγερν Μονάχου - Παναθηναϊκός: Η ώρα και το κανάλι του αγώνα Πού θα δείτε την εκτός έδρας αναμέτρηση του Παναθηναϊκού κόντρα στην Μπάγερν, στο πλαίσιο της 18ης αγωνιστικής της EuroLeague. πριν 1 ώρα Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5506403.jpg"
-    },
-    {
-      "title": "Πότε είναι η κλήρωση του Παναθηναϊκού για τα playoffs του Conference League",
-      "link": "https://www.athletiko.gr/pote-einai-i-klirosi-toy-panathinaikoy-gia-tin-endiamesi-fasi-toy-conference-league-123245",
-      "pubDate": null,
-      "date": null,
-      "summary": "Πότε είναι η κλήρωση του Παναθηναϊκού για τα playoffs του Conference League Η ημερομηνία της κλήρωσης και όσα πρέπει να γνωρίζετε για τη συνέχεια του Παναθηναϊκού στο Conference League. πριν 4 ώρες Βασίλης Γιαννούτσος",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5506685.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/48/7201504.jpg"
     },
     {
       "title": "Η βαθμολογία της EuroLeague πριν τα ματς Ολυμπιακού και Παναθηναϊκού",
       "link": "https://www.athletiko.gr/i-vathmologia-tis-euroleague-prin-ta-mats-olympiakoy-kai-panathinaikoy-123230",
       "pubDate": null,
       "date": null,
-      "summary": "Η βαθμολογία της EuroLeague πριν τα ματς Ολυμπιακού και Παναθηναϊκού Έτσι διαμοφώνεται η βαθμολογία της EuroLeague μετά τα παιχνίδια της πρώτης ημέρας της 18ης αγωνιστικής. πριν 4 ώρες Κωνσταντίνος Μπελιώκας",
+      "summary": "Η βαθμολογία της EuroLeague πριν τα ματς Ολυμπιακού και Παναθηναϊκού Έτσι διαμοφώνεται η βαθμολογία της EuroLeague μετά τα παιχνίδια της πρώτης ημέρας της 18ης αγωνιστικής. πριν 9 ώρες Κωνσταντίνος Μπελιώκας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +277,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-esvise-kerakia-ston-giampoysele-sto-monacho-video-123244",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός «έσβησε» κεράκια στον Γιαμπουσέλε στο Μόναχο (video) Ο Γκέρσον Γιαμπουσέλε γιόρτασε τα γενέθλιά του μακριά από το σπίτι, αλλά μαζί με όλους τους συμπαίκτες του στο Μόναχο. πριν 5 ώρες Newsroom",
+      "summary": "Ο Παναθηναϊκός «έσβησε» κεράκια στον Γιαμπουσέλε στο Μόναχο (video) Ο Γκέρσον Γιαμπουσέλε γιόρτασε τα γενέθλιά του μακριά από το σπίτι, αλλά μαζί με όλους τους συμπαίκτες του στο Μόναχο. πριν 10 ώρες Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -229,7 +288,7 @@
       "link": "https://www.athletiko.gr/mazi-me-ton-mpongka-gia-proponisi-o-nan-meta-tin-afixi-toy-panathinaikoy-sto-monacho-123222",
       "pubDate": null,
       "date": null,
-      "summary": "Μαζί με τον Μπόνγκα για προπόνηση ο Ναν μετά την άφιξη του Παναθηναϊκού στο Μόναχο Ο Κέντρικ Ναν ακολούθησε τον Ίζακ Μπόνγκα στο SAP Garden και έκανε ατομική προπόνηση, θέλοντας να βγάλει αντίδραση μετά την ήττα από τον Ερυθρό Αστέρα. πριν 6 ώρες Χρήστος Τσάλτας",
+      "summary": "Μαζί με τον Μπόνγκα για προπόνηση ο Ναν μετά την άφιξη του Παναθηναϊκού στο Μόναχο Ο Κέντρικ Ναν ακολούθησε τον Ίζακ Μπόνγκα στο SAP Garden και έκανε ατομική προπόνηση, θέλοντας να βγάλει αντίδραση μετά την ήττα από τον Ερυθρό Αστέρα. πριν 11 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -240,7 +299,7 @@
       "link": "https://www.athletiko.gr/kae-panathinaikos-96-kataggelies-kata-imon-kai-giannakopoyloy-to-mono-metrima-poy-metra-einai-7-41-22-123217",
       "pubDate": null,
       "date": null,
-      "summary": "ΚΑΕ Παναθηναϊκός για Ολυμπιακό: «96 καταγγελίες κατά ημών και Γιαννακόπουλου - Το μόνο που μετρά είναι το 7, 41, 22» Η ΚΑΕ Παναθηναϊκός τοποθετήθηκε σχετικά με τις καταγγελίες στις οποίες έχει προχωρήσει η ΚΑΕ Ολυμπιακός στην ομάδα και στον ιδιοκτήτη της. πριν 7 ώρες Χρήστος Τσάλτας",
+      "summary": "ΚΑΕ Παναθηναϊκός για Ολυμπιακό: «96 καταγγελίες κατά ημών και Γιαννακόπουλου - Το μόνο που μετρά είναι το 7, 41, 22» Η ΚΑΕ Παναθηναϊκός τοποθετήθηκε σχετικά με τις καταγγελίες στις οποίες έχει προχωρήσει η ΚΑΕ Ολυμπιακός στην ομάδα και στον ιδιοκτήτη της. πριν 12 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -251,7 +310,7 @@
       "link": "https://www.athletiko.gr/eftase-sto-monacho-o-panathinaikos-123207",
       "pubDate": null,
       "date": null,
-      "summary": "Εφτασε στο Μόναχο ο Παναθηναϊκός Η αποστολή του Παναθηναϊκου έφτασε στο Μόναχο με πτήση τσάρτερ και πλέον μπαίνει για τα καλά σε κλίμα Μπάγερν Μονάχου. πριν 8 ώρες Χρήστος Τσάλτας",
+      "summary": "Εφτασε στο Μόναχο ο Παναθηναϊκός Η αποστολή του Παναθηναϊκου έφτασε στο Μόναχο με πτήση τσάρτερ και πλέον μπαίνει για τα καλά σε κλίμα Μπάγερν Μονάχου. πριν 13 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -262,7 +321,7 @@
       "link": "https://www.athletiko.gr/to-minyma-toy-pilotoy-ston-panathinaiko-stin-ptisi-gia-monacho-me-ti-niki-123204",
       "pubDate": null,
       "date": null,
-      "summary": "Το μήνυμα του πιλότου στον Παναθηναϊκό στην πτήση για Μόναχο: «Με τη νίκη» Κατά την διαδικασία προσγείωσης του αεροπλάνου στο Μόναχο ο πιλότος έστειλε το δικό τικ μήνυμα στην αποστολή του Παναθηναϊκου. πριν 8 ώρες Χρήστος Τσάλτας",
+      "summary": "Το μήνυμα του πιλότου στον Παναθηναϊκό στην πτήση για Μόναχο: «Με τη νίκη» Κατά την διαδικασία προσγείωσης του αεροπλάνου στο Μόναχο ο πιλότος έστειλε το δικό τικ μήνυμα στην αποστολή του Παναθηναϊκου. πριν 13 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -273,7 +332,7 @@
       "link": "https://www.athletiko.gr/nan-prepei-na-eimaste-pio-epithetikoi-kai-na-vroyme-ti-prepei-na-kanoyme-kalytera-123156",
       "pubDate": null,
       "date": null,
-      "summary": "Ναν: «Πρέπει να είμαστε πιο επιθετικοί και να επικοινωνούμε περισσότερο στην άμυνα» Ο Κέντρικ Ναν μίλησε εκ μέρους των παικτών του Παναθηναϊκού στην αναχώρηση της ομάδας για το Μόναχο ενόψει του αγώνα με την Μπάγερν πριν 12 ώρες Γιάννης Γιαννικόπουλος",
+      "summary": "Ναν: «Πρέπει να είμαστε πιο επιθετικοί και να επικοινωνούμε περισσότερο στην άμυνα» Ο Κέντρικ Ναν μίλησε εκ μέρους των παικτών του Παναθηναϊκού στην αναχώρηση της ομάδας για το Μόναχο ενόψει του αγώνα με την Μπάγερν πριν 16 ώρες Γιάννης Γιαννικόπουλος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -284,7 +343,7 @@
       "link": "https://www.athletiko.gr/omprantovits-oi-paiktes-moy-katalavainoyn-pos-prepei-na-antimetopisoyn-tis-dyskoles-synthikes-de-tha-kanoyme-ta-idia-lathi-123154",
       "pubDate": null,
       "date": null,
-      "summary": "Ομπράντοβιτς: «Οι παίκτες μου καταλαβαίνουν πως πρέπει να αντιμετωπίσουν τις δύσκολες συνθήκες, δε θα κάνουμε τα ίδια λάθη» Ο Ζέλικο Ομπράντοβιτς αναγνώρισε πως ο Παναθηναϊκός δεν πρόκειται να κάνει τα ίδια λάθη που έκανε με τον Ερυθρό Αστέρα, κόντρα στην Μπάγερν Μονάχου. πριν 12 ώρες Χρήστος Τσάλτας",
+      "summary": "Ομπράντοβιτς: «Οι παίκτες μου καταλαβαίνουν πως πρέπει να αντιμετωπίσουν τις δύσκολες συνθήκες, δε θα κάνουμε τα ίδια λάθη» Ο Ζέλικο Ομπράντοβιτς αναγνώρισε πως ο Παναθηναϊκός δεν πρόκειται να κάνει τα ίδια λάθη που έκανε με τον Ερυθρό Αστέρα, κόντρα στην Μπάγερν Μονάχου. πριν 17 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -295,7 +354,7 @@
       "link": "https://www.athletiko.gr/aproopto-me-cheiz-nteivis-kai-fransisko-den-taxideyoyn-me-ton-panathinaiko-123150",
       "pubDate": null,
       "date": null,
-      "summary": "Απρόοπτο με Χέιζ-Ντέιβις και Φρανσίσκο, δεν ταξιδεύουν με τον Παναθηναϊκό στο Μόναχο Ο Νάιτζελ Χέιζ-Ντέιβις και ο Σιλβέν Φρανσίσκο δε βρίσκονται με την αποστολή του Παναθηναϊκού στο ταξίδι για το Μόναχο ενόψει του αγώνα με την Μπάγερν. πριν 12 ώρες Χρήστος Τσάλτας",
+      "summary": "Απρόοπτο με Χέιζ-Ντέιβις και Φρανσίσκο, δεν ταξιδεύουν με τον Παναθηναϊκό στο Μόναχο Ο Νάιτζελ Χέιζ-Ντέιβις και ο Σιλβέν Φρανσίσκο δε βρίσκονται με την αποστολή του Παναθηναϊκού στο ταξίδι για το Μόναχο ενόψει του αγώνα με την Μπάγερν. πριν 17 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -306,7 +365,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-taxideyei-gia-monacho-me-ton-kosmo-sto-pleyro-toy-123144",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός ταξιδεύει για Μόναχο με τον κόσμο στο πλευρό του Ο Παναθηναϊκός αναχωρεί για Μόναχο, έχοντας τον κόσμο στο πλευρό του για ακόμα μια φορά σε παιχνίδι μακριά από το Telekom Center Athens. πριν 12 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός ταξιδεύει για Μόναχο με τον κόσμο στο πλευρό του Ο Παναθηναϊκός αναχωρεί για Μόναχο, έχοντας τον κόσμο στο πλευρό του για ακόμα μια φορά σε παιχνίδι μακριά από το Telekom Center Athens. πριν 17 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -317,44 +376,88 @@
       "link": "https://www.athletiko.gr/se-leitoyrgia-inkogknito-o-tzokovits-eide-to-panathinaikos-erythros-asteras-kai-den-ton-katalave-kaneis-video-123125",
       "pubDate": null,
       "date": null,
-      "summary": "Σε λειτουργία... ινκόγκνιτο: Ο Τζόκοβιτς είδε το Παναθηναϊκός - Ερυθρός Αστέρας και δεν τον κατάλαβε κανείς (video) Ο Νόβακ Τζόκοβιτς παρακολούθησε την αναμέτρηση της αγαπημένης του ομάδας με τον Παναθηναϊκό κι έγινε αντιληπτός μόνο στα αποδυτήρια των Σέρβων, μετά το τέλος του αγώνα. πριν 15 ώρες Newsroom",
+      "summary": "Σε λειτουργία... ινκόγκνιτο: Ο Τζόκοβιτς είδε το Παναθηναϊκός - Ερυθρός Αστέρας και δεν τον κατάλαβε κανείς (video) Ο Νόβακ Τζόκοβιτς παρακολούθησε την αναμέτρηση της αγαπημένης του ομάδας με τον Παναθηναϊκό κι έγινε αντιληπτός μόνο στα αποδυτήρια των Σέρβων, μετά το τέλος του αγώνα. πριν 20 ώρες Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
       "image": "https://cdn.athletiko.gr/portal-img/default/46/7154593.jpg"
     },
     {
-      "title": "«Καμπάνες» της EuroLeague σε Παναθηναϊκό κι Ολυμπιακό - Οι λόγοι που τιμωρήθηκαν",
-      "link": "https://www.athletiko.gr/kampanes-tis-euroleague-se-panathinaiko-ki-olympiako-oi-logoi-poy-timorithikan-123119",
-      "pubDate": null,
-      "date": null,
-      "summary": "«Καμπάνες» της EuroLeague σε Παναθηναϊκό κι Ολυμπιακό - Οι λόγοι που τιμωρήθηκαν Η EuroLeague Basketball επέβαλλε πρόστιμα στον Παναθηναϊκό και τον Ολυμπιακό για υβριστικά συνθήματα. πριν 15 ώρες Newsroom",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/48/7201532.jpg"
+      "title": "Παναθηναϊκός-Μπράιτον: Η UEFA ανακοίνωσε την επίσημη προσέλευση στο ΟΑΚΑ",
+      "link": "https://newspao.gr/podosfairo/799933_panathinaikos-mpraiton-i-uefa-anakoinose-tin-episimi-proseleysi-sto-oaka.html",
+      "pubDate": "2026-12-18T07:16:11Z",
+      "date": "2026-12-18T07:16:11Z",
+      "summary": "Γνωστός έγινε ο ακριβής αριθμός των φιλάθλων που παρακολούθησαν από κοντά την ευρωπαϊκή αναμέτρηση του Παναθηναϊκού με την Μπράιτον. The post Παναθηναϊκός-Μπράιτον: Η UEFA ανακοίνωσε την επίσημη προσέλευση στο ΟΑΚΑ appeared first on Newspao.gr . Γνωστός έγινε ο ακριβής αριθμός των φιλάθλων που παρακολούθησαν από κοντά την ευρωπαϊκή αναμέτρηση του Παναθηναϊκού με την Μπράιτον. The post Παναθηναϊκός-Μπράιτον: Η UEFA ανακοίνωσε την επίσημη προσέλευση στο ΟΑΚΑ appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/screenshot_3.png"
     },
     {
-      "title": "Το τίμημα που «πλήρωσε» ο Παναθηναϊκός κι ο δείκτης ασίστ-λαθών που εκμεταλλεύτηκε ο Αστέρας",
-      "link": "https://www.athletiko.gr/to-timima-poy-plirose-o-panathinaikos-ki-o-deiktis-asist-lathon-poy-ekmetalleytike-o-asteras-123109",
-      "pubDate": null,
-      "date": null,
-      "summary": "Το τίμημα που «πλήρωσε» ο Παναθηναϊκός κι ο δείκτης ασίστ-λαθών που εκμεταλλεύτηκε ο Αστέρας Οι «πράσινοι»... παραδόθηκαν στα λάθη τους στο T-Center κι ο Ερυθρός Αστέρας δεν άφησε ανεκμετάλλευτο κανένα απ' αυτά. πριν 16 ώρες Μιχάλης Ντόκος",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5504976.jpg"
+      "title": "Παναθηναϊκός: «Πράσινη» παρέμβαση Σισέ στον Τεττέη!",
+      "link": "https://newspao.gr/podosfairo/799928_panathinaikos-prasini-paremvasi-sise-ston-tettei.html",
+      "pubDate": "2026-12-18T06:58:37Z",
+      "date": "2026-12-18T06:58:37Z",
+      "summary": "Ο Τζιμπρίλ Σισέ έστειλε το δικό του μήνυμα στον Ανδρέα Τεττέη μετά την αναμέτρηση του Παναθηναϊκού με την Μπράιτον. The post Παναθηναϊκός: «Πράσινη» παρέμβαση Σισέ στον Τεττέη! appeared first on Newspao.gr . Ο Τζιμπρίλ Σισέ έστειλε το δικό του μήνυμα στον Ανδρέα Τεττέη μετά την αναμέτρηση του Παναθηναϊκού με την Μπράιτον. The post Παναθηναϊκός: «Πράσινη» παρέμβαση Σισέ στον Τεττέη! appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/02/cisse-tetteh-1.jpg"
     },
     {
-      "title": "Οι δύο λέξεις του Ομπράντοβιτς που είπαν τα... πάντα για την ήττα του Παναθηναϊκού από τον Ερυθρό Αστέρα",
-      "link": "https://www.athletiko.gr/oi-dyo-lexeis-toy-omprantovits-poy-eipan-ta-panta-gia-tin-itta-toy-panathinaikoy-apo-ton-erythro-astera-123106",
-      "pubDate": null,
-      "date": null,
-      "summary": "Οι δύο λέξεις του Ομπράντοβιτς που είπαν τα... πάντα για την ήττα του Παναθηναϊκού από τον Ερυθρό Αστέρα Ο Παναθηναϊκός δεν μπόρεσε να δώσει συνέχεια στα θετικά αποτελέσματα στη Euroleague, με την προσγείωση να είναι... απότομη. πριν 16 ώρες Χρήστος Τσάλτας",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/7210903.jpg"
+      "title": "Μπάγερν-Παναθηναϊκός: Το AI «έβγαλε» νικητή και εκτίμηση για το σκορ",
+      "link": "https://newspao.gr/basket/799914_mpagern-panathinaikos-to-ai-evgale-nikiti-kai-ektimisi-gia-to-skor.html",
+      "pubDate": "2026-12-18T06:17:17Z",
+      "date": "2026-12-18T06:17:17Z",
+      "summary": "Η τεχνητή νοημοσύνη αναλύει την αναμέτρηση του Παναθηναϊκού στο Μόναχο και ξεχωρίζει δύο παίκτες που μπορούν να κάνουν τη διαφορά. The post Μπάγερν-Παναθηναϊκός: Το AI «έβγαλε» νικητή και εκτίμηση για το σκορ appeared first on Newspao.gr . Η τεχνητή νοημοσύνη αναλύει την αναμέτρηση του Παναθηναϊκού στο Μόναχο και ξεχωρίζει δύο παίκτες που μπορούν να κάνουν τη διαφορά. The post Μπάγερν-Παναθηναϊκός: Το AI «έβγαλε» νικητή και εκτίμηση για το σκορ appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/bayern_monachou_panathinaikos_04_provlepsi_ai.png"
+    },
+    {
+      "title": "Πήρε θέση ο Πελίστρι: «Όλα αυτά είναι ψέματα»",
+      "link": "https://newspao.gr/podosfairo/799918_pire-thesi-gia-to-mellon-toy-o-pelistri-ola-ayta-einai-psemata.html",
+      "pubDate": "2026-12-18T05:36:14Z",
+      "date": "2026-12-18T05:36:14Z",
+      "summary": "Ο Φακούντο Πελίστρι διέψευσε κατηγορηματικά τα σενάρια αποχώρησής του και μίλησε για τη μεγάλη επιθυμία του να κατακτήσει τίτλους με τον Παναθηναϊκό. The post Πήρε θέση ο Πελίστρι: «Όλα αυτά είναι ψέματα» appeared first on Newspao.gr . Ο Φακούντο Πελίστρι διέψευσε κατηγορηματικά τα σενάρια αποχώρησής του και μίλησε για τη μεγάλη επιθυμία του να κατακτήσει τίτλους με τον Παναθηναϊκό. The post Πήρε θέση ο Πελίστρι: «Όλα αυτά είναι ψέματα» appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/7212127.webp"
+    },
+    {
+      "title": "Παναθηναϊκός: Η μία προϋπόθεση για τη μεταγραφή του Φρουκ",
+      "link": "https://newspao.gr/podosfairo/799913_panathinaikos-i-mia-proypothesi-gia-ti-metagrafi-toy-froyk.html",
+      "pubDate": "2026-12-18T05:17:19Z",
+      "date": "2026-12-18T05:17:19Z",
+      "summary": "Η Live Sport αποκαλύπτει υπό ποιες συνθήκες θα μπορούσε να απασχολήσει μεταγραφικά τον Παναθηναϊκό η περίπτωση του Τόνι Φρουκ. The post Παναθηναϊκός: Η μία προϋπόθεση για τη μεταγραφή του Φρουκ appeared first on Newspao.gr . Η Live Sport αποκαλύπτει υπό ποιες συνθήκες θα μπορούσε να απασχολήσει μεταγραφικά τον Παναθηναϊκό η περίπτωση του Τόνι Φρουκ. The post Παναθηναϊκός: Η μία προϋπόθεση για τη μεταγραφή του Φρουκ appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/02/03/fruk.png"
+    },
+    {
+      "title": "Παναθηναϊκός: «Σφήνα» για Παλάσιος – Το ποσό για ένα πιθανό deal",
+      "link": "https://newspao.gr/podosfairo/799916_panathinaikos-sfina-gia-palasios-to-poso-gia-ena-pithano-deal.html",
+      "pubDate": "2026-12-18T05:03:16Z",
+      "date": "2026-12-18T05:03:16Z",
+      "summary": "Νέο δημοσίευμα από την Αργεντινή συνδέει τον Παναθηναϊκό με τον Τιάγκο Παλάσιος, αποκαλύπτοντας το ποσό που ζητά η Εστουδιάντες. The post Παναθηναϊκός: «Σφήνα» για Παλάσιος – Το ποσό για ένα πιθανό deal appeared first on Newspao.gr . Νέο δημοσίευμα από την Αργεντινή συνδέει τον Παναθηναϊκό με τον Τιάγκο Παλάσιος, αποκαλύπτοντας το ποσό που ζητά η Εστουδιάντες. The post Παναθηναϊκός: «Σφήνα» για Παλάσιος – Το ποσό για ένα πιθανό deal appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/10/palacios.jpg"
+    },
+    {
+      "title": "Τι ώρα παίζει ο Παναθηναϊκός σήμερα (18/12) στο μπάσκετ – Το κανάλι",
+      "link": "https://newspao.gr/panathinaikos-simera/799762_ti-ora-paizei-o-panathinaikos-simera-18-12-sto-mpasket-to-kanali-me-tin-mpagern.html",
+      "pubDate": "2026-12-18T05:00:48Z",
+      "date": "2026-12-18T05:00:48Z",
+      "summary": "Η δύσκολη εβδομάδα του Παναθηναϊκού συνεχίζεται στη Γερμανία, με αντίπαλο μια Μπάγερν που ανέτρεψε τα προγνωστικά απέναντι στη Ρεάλ Μαδρίτης. The post Τι ώρα παίζει ο Παναθηναϊκός σήμερα (18/12) στο μπάσκετ – Το κανάλι appeared first on Newspao.gr . Η δύσκολη εβδομάδα του Παναθηναϊκού συνεχίζεται στη Γερμανία, με αντίπαλο μια Μπάγερν που ανέτρεψε τα προγνωστικά απέναντι στη Ρεάλ Μαδρίτης. The post Τι ώρα παίζει ο Παναθηναϊκός σήμερα (18/12) στο μπάσκετ – Το κανάλι appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/bayern_monachou_panathinaikos_03_ora_kai_kanali.png"
     },
     {
       "title": "Παναθηναϊκός: Ακτινογραφία των δύο πιθανών αντιπάλων στα playoffs του Conference League",
@@ -390,70 +493,15 @@
       "image": "https://newspao.gr/wp-content/uploads/2026/12/17/screenshot_2-3.png"
     },
     {
-      "title": "Γκρος: «Ο διαιτητής μου είπε πως δεν έκανε λάθος στο γκολ του Αγιάρι, αλλά έπρεπε να συμμορφωθεί με το VAR»",
-      "link": "https://newspao.gr/podosfairo/799903_gkros-o-diaititis-moy-eipe-pos-den-ekane-lathos-sto-gkol-toy-agiari-alla-eprepe-na-symmorfothei-me-to-var.html",
-      "pubDate": "2026-12-17T23:12:41Z",
-      "date": "2026-12-17T23:12:41Z",
-      "summary": "Ο Πασκάλ Γκρος εξέφρασε τη διαφωνία του για την ακύρωση του γκολ της Μπράιτον απέναντι στον Παναθηναϊκό, αποκαλύπτοντας τη συνομιλία που υποστηρίζει ότι είχε με τον διαιτητή. The post Γκρος: «Ο διαιτητής μου είπε πως δεν έκανε λάθος στο γκολ του Αγιάρι, αλλά έπρεπε να συμμορφωθεί με το VAR» appeared first on Newspao.gr . Ο Πασκάλ Γκρος εξέφρασε τη διαφωνία του για την ακύρωση του γκολ της Μπράιτον απέναντι στον Παναθηναϊκό, αποκαλύπτοντας τη συνομιλία που υποστηρίζει ότι είχε με τον διαιτητή. Th",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
+      "title": "Μπάγερν – Παναθηναϊκός: Ώρα – Μετάδοση – Κανάλι – Για αντίδραση στο Μόναχο με σημαντικές απουσίες!",
+      "link": "https://trifilara.gr/bagern-panathinaikos-ora-metadosi-kanali-gia-antidrasi-sto-monacho-me-simantikes-apousies/?utm_source=rss&utm_medium=rss&utm_campaign=bagern-panathinaikos-ora-metadosi-kanali-gia-antidrasi-sto-monacho-me-simantikes-apousies",
+      "pubDate": "2026-12-18T02:44:41Z",
+      "date": "2026-12-18T02:44:41Z",
+      "summary": "Ο Παναθηναϊκός αντιμετωπίζει την Μπάγερν Μονάχου για τη 18η αγωνιστική της EuroLeague, θέλοντας να επιστρέψει στις νίκες μετά την ήττα από τον Ερυθρό Αστέρα. Χωρίς τον Νάιτζελ Χέιζ-Ντέιβις οι «πράσινοι», αμφίβολος ο Σιλβέν Φρανσίσκο. The post Μπάγερν – Παναθηναϊκός: Ώρα – Μετάδοση – Κανάλι – Για αντίδραση στο Μόναχο με σημαντικές απουσίες! appeared first on Trifilara.gr . Ο Παναθηναϊκός αντιμετωπίζει την Μπάγερν Μονάχου για τη 18η αγωνιστική της EuroLeague, θέλοντας να επιστρέψει στις νίκες μετά",
+      "source": "Trifilara",
+      "color": "#2d8a2d",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/pascal_grob.webp"
-    },
-    {
-      "title": "Νίστρουπ για μεταγραφές: «Δουλειά μου να κάνω καλύτερη την ομάδα» – Οι δηλώσεις στη συν. Τύπου",
-      "link": "https://newspao.gr/podosfairo/799712_nistroyp-doyleia-moy-sti-metagrafiki-periodo-na-kano-kalyteri-tin-omada-oi-diloseis-sti-syn-typoy.html",
-      "pubDate": "2026-12-17T23:04:58Z",
-      "date": "2026-12-17T23:04:58Z",
-      "summary": "Δείτε τι δήλωσε ο Τζέικομπ Νίστρουπ στη συνέντευξη Τύπου, μετά το παιχνίδι του Παναθηναϊκού με την Μπράιτον, στο πλαίσιο της 6ης και τελευταίας αγωνιστικής της League Phase του Conference League. The post Νίστρουπ για μεταγραφές: «Δουλειά μου να κάνω καλύτερη την ομάδα» – Οι δηλώσεις στη συν. Τύπου appeared first on Newspao.gr . Δείτε τι δήλωσε ο Τζέικομπ Νίστρουπ στη συνέντευξη Τύπου, μετά το παιχνίδι του Παναθηναϊκού με την Μπράιτον, στο πλαίσιο της 6ης και τελευταίας αγωνιστικής της League Ph",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/neestrup-2-scaled.webp"
-    },
-    {
-      "title": "Κόβει τα αστεία και παίρνει το διπλό – Τι ώρα παίζει ο Παναθηναϊκός σήμερα",
-      "link": "https://newspao.gr/basket/799763_kovei-ta-asteia-kai-pairnei-to-diplo-ti-ora-paizei-o-panathinaikos-simera.html",
-      "pubDate": "2026-12-17T23:00:50Z",
-      "date": "2026-12-17T23:00:50Z",
-      "summary": "Ο Παναθηναϊκός δοκιμάζεται σήμερα στο Μόναχο απέναντι στην Μπάγερν, με μοναδικό στόχο την επιστροφή στις νίκες στη EuroLeague. The post Κόβει τα αστεία και παίρνει το διπλό – Τι ώρα παίζει ο Παναθηναϊκός σήμερα appeared first on Newspao.gr . Ο Παναθηναϊκός δοκιμάζεται σήμερα στο Μόναχο απέναντι στην Μπάγερν, με μοναδικό στόχο την επιστροφή στις νίκες στη EuroLeague. The post Κόβει τα αστεία και παίρνει το διπλό – Τι ώρα παίζει ο Παναθηναϊκός σήμερα appeared first on Newspao.gr .",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/16/7210674-scaled.jpg"
-    },
-    {
-      "title": "Τι ώρα παίζει ο Παναθηναϊκός με την Μπάγερν Μονάχου στο μπάσκετ σήμερα και σε ποιο κανάλι (18/12)",
-      "link": "https://newspao.gr/panathinaikos-simera/799761_ti-ora-paizei-o-panathinaikos-me-tin-mpagern-monachou-sto-mpasket-simera-kai-se-poio-kanali-18-12-2026.html",
-      "pubDate": "2026-12-17T23:00:49Z",
-      "date": "2026-12-17T23:00:49Z",
-      "summary": "Ο Παναθηναϊκός αναζητά αντίδραση στη EuroLeague απέναντι στην Μπάγερν, που έρχεται από σπουδαία νίκη στη Μαδρίτη. Η αποστολή στο Μόναχο. The post Τι ώρα παίζει ο Παναθηναϊκός με την Μπάγερν Μονάχου στο μπάσκετ σήμερα και σε ποιο κανάλι (18/12) appeared first on Newspao.gr . Ο Παναθηναϊκός αναζητά αντίδραση στη EuroLeague απέναντι στην Μπάγερν, που έρχεται από σπουδαία νίκη στη Μαδρίτη. Η αποστολή στο Μόναχο. The post Τι ώρα παίζει ο Παναθηναϊκός με την Μπάγερν Μονάχου στο μπάσκετ σήμερα και σε π",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/bayern_monachou_panathinaikos_01_kanali_ora_euroleague.png"
-    },
-    {
-      "title": "Παναθηναϊκός, αλγόριθμος: Στα έξι μεγαλύτερα φαβορί για την κατάκτηση του Conference League!",
-      "link": "https://newspao.gr/newspao/799890_panathinaikos-algorithmos-sta-exi-megalytera-favori-gia-tin-kataktisi-toy-conference-league.html",
-      "pubDate": "2026-12-17T22:39:20Z",
-      "date": "2026-12-17T22:39:20Z",
-      "summary": "Ψηλά στις προβλέψεις του Football Ranked βρίσκεται ο Παναθηναϊκός μετά την ολοκλήρωση της League Phase, έχοντας 11% πιθανότητες να φτάσει στον τελικό. The post Παναθηναϊκός, αλγόριθμος: Στα έξι μεγαλύτερα φαβορί για την κατάκτηση του Conference League! appeared first on Newspao.gr . Ψηλά στις προβλέψεις του Football Ranked βρίσκεται ο Παναθηναϊκός μετά την ολοκλήρωση της League Phase, έχοντας 11% πιθανότητες να φτάσει στον τελικό. The post Παναθηναϊκός, αλγόριθμος: Στα έξι μεγαλύτερα φαβορί για ",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/7212112-scaled.webp"
-    },
-    {
-      "title": "Προπονητής Μπράιτον: «Πραγματικά απορώ γιατί δε μέτρησε το δεύτερο γκολ που πετύχαμε»",
-      "link": "https://newspao.gr/newspao/799884_proponitis-mpraiton-aporo-giati-de-metrise-to-deytero-gkol-poy-petychame.html",
-      "pubDate": "2026-12-17T22:24:53Z",
-      "date": "2026-12-17T22:24:53Z",
-      "summary": "Ο προπονητής της Μπράιτον, Φάμπιαν Χιούρτσελερ, εξέφρασε τα παράπονά του για το ακυρωθέν γκολ της ομάδας του απέναντι στον Παναθηναϊκό. The post Προπονητής Μπράιτον: «Πραγματικά απορώ γιατί δε μέτρησε το δεύτερο γκολ που πετύχαμε» appeared first on Newspao.gr . Ο προπονητής της Μπράιτον, Φάμπιαν Χιούρτσελερ, εξέφρασε τα παράπονά του για το ακυρωθέν γκολ της ομάδας του απέναντι στον Παναθηναϊκό. The post Προπονητής Μπράιτον: «Πραγματικά απορώ γιατί δε μέτρησε το δεύτερο γκολ που πετύχαμε» appeare",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/screenshot_3-2.png"
+      "image": ""
     },
     {
       "title": "Νίστρουπ: «Εκεί χάθηκε η οκτάδα – Οι οπαδοί μας ήταν τοπ»!",
@@ -555,15 +603,37 @@
       "image": ""
     },
     {
-      "title": "Η τελική βαθμολογία του Conference League μετά το Παναθηναϊκός – Μπράιτον",
-      "link": "https://trifilara.gr/i-teliki-vathmologia-tou-conference-league-meta-to-panathinaikos-braiton/?utm_source=rss&utm_medium=rss&utm_campaign=i-teliki-vathmologia-tou-conference-league-meta-to-panathinaikos-braiton",
-      "pubDate": "2026-12-17T22:01:22Z",
-      "date": "2026-12-17T22:01:22Z",
-      "summary": "Ο Παναθηναϊκός αναδείχθηκε ισόπαλος με 1-1 απέναντι στην Μπράιτον στο ΟΑΚΑ και θα διεκδικήσει την πρόκριση στους «16» του Conference League μέσω των Play Offs. The post Η τελική βαθμολογία του Conference League μετά το Παναθηναϊκός – Μπράιτον appeared first on Trifilara.gr . Ο Παναθηναϊκός αναδείχθηκε ισόπαλος με 1-1 απέναντι στην Μπράιτον στο ΟΑΚΑ και θα διεκδικήσει την πρόκριση στους «16» του Conference League μέσω των Play Offs. The post Η τελική βαθμολογία του Conference League μετά το Παναθ",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
+      "title": "Παναθηναϊκός: Αήττητος στο ΟΑΚΑ στο πρώτο μισό της σεζόν",
+      "link": "https://www.gazzetta.gr/football/europa-conference-league/2596167/panathinaikos-aittitos-sto-oaka-sto-proto-miso-tis-sezon",
+      "pubDate": "2026-12-18T07:05:19Z",
+      "date": "2026-12-18T07:05:19Z",
+      "summary": "Ο Παναθηναϊκός δημιούργησε ένα αήττητο σερί στα 15 παιχνίδια που έδωσε στο ΟΑΚΑ στο πρώτο μισό της σεζόν κάνοντάς να μοιάζει με πραγματική έδρα. Ο Παναθηναϊκός δημιούργησε ένα αήττητο σερί στα 15 παιχνίδια που έδωσε στο ΟΑΚΑ στο πρώτο μισό της σεζόν κάνοντάς να μοιάζει με πραγματική έδρα.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_intime_5.jpg?itok=sxQa5249"
+    },
+    {
+      "title": "Euroleague: Φινάλε στη 18η αγωνιστική με δοκιμασίες για Ολυμπιακό και Παναθηναϊκό",
+      "link": "https://www.gazzetta.gr/basketball/euroleague/2596166/euroleague-finale-sti-18i-agonistiki-me-dokimasies-gia-olympiako-kai",
+      "pubDate": "2026-12-18T06:57:12Z",
+      "date": "2026-12-18T06:57:12Z",
+      "summary": "Πού θα δείτε τη δράση της ημέρας (18/12) της Euroleague. Ο Ολυμπιακός φιλοξενεί την Παρτίζαν, στη Γερμανία με τη Μπάγερν ο Παναθηναϊκός. Πού θα δείτε τη δράση της ημέρας (18/12) της Euroleague. Ο Ολυμπιακός φιλοξενεί την Παρτίζαν, στη Γερμανία με τη Μπάγερν ο Παναθηναϊκός.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nun_fournier_intime.jpg?itok=Ph8nybpL"
+    },
+    {
+      "title": "Αθλητικές μεταδόσεις σήμερα: Το ΟΣΦΠ-Παρτίζαν, το Μπάγερν-ΠΑΟ, οι Galacticos και το Gazz Floor",
+      "link": "https://www.gazzetta.gr/football/2596162/athlitikes-metadoseis-simera-osfp-partizan-mpagern-pao-oi-galacticos-kai-gazz",
+      "pubDate": "2026-12-18T06:35:32Z",
+      "date": "2026-12-18T06:35:32Z",
+      "summary": "Δείτε το πρόγραμμα των αθλητικών μεταδόσεων της ημέρας, με τις εκπομπές του Gazzetta και τα ματς Ολυμπιακού και Παναθηναϊκού στη Euroleague. Δείτε το πρόγραμμα των αθλητικών μεταδόσεων της ημέρας, με τις εκπομπές του Gazzetta και τα ματς Ολυμπιακού και Παναθηναϊκού στη Euroleague.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/oly_omadiki1.jpg?itok=8zJixgBl"
     },
     {
       "title": "«Ο Παναθηναϊκός μπαίνει σφήνα στην Μπόκα για τον Παλάσιος»",
@@ -817,39 +887,6 @@
       "color": "#ff6b00",
       "sport": "basket",
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_intime_7.jpg?itok=e_fTEkqW"
-    },
-    {
-      "title": "Παναθηναϊκός - Μπράιτον: Οι «γλάροι» έδωσαν φανέλα τους με το όνομα του Μπάλντοκ στο «τριφύλλι»",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2596001/panathinaikos-mpraiton-oi-glaroi-edosan-fanela-toys-me",
-      "pubDate": "2026-12-17T20:27:54Z",
-      "date": "2026-12-17T20:27:54Z",
-      "summary": "Η Μπράιτον προέβη σε μία όμορφη συμβολική κίνηση για να τιμήσει τη μνήμη του αδικοχαμένου ποδοσφαιριστή Ελληνοάγγλου ποδοσφαιριστή του Παναθηναϊκού, Τζορτζ Μπάλντοκ. Η Μπράιτον προέβη σε μία όμορφη συμβολική κίνηση για να τιμήσει τη μνήμη του αδικοχαμένου ποδοσφαιριστή Ελληνοάγγλου ποδοσφαιριστή του Παναθηναϊκού, Τζορτζ Μπάλντοκ.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_brighton_intime.jpg?itok=4zxl4_01"
-    },
-    {
-      "title": "Παναθηναϊκός - Μπράιτον: Στο ΟΑΚΑ ο Ρίο Φέρντιναντ",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2596082/panathinaikos-mpraiton-sto-oaka-o-rio-ferntinant",
-      "pubDate": "2026-12-17T20:15:40Z",
-      "date": "2026-12-17T20:15:40Z",
-      "summary": "Ο παλαίμαχος Άγγλος ποδοσφαιριστής, Ριό Φέρντιναντ έφτασε στο ΟΑΚΑ καθώς ο γιος του αγωνίζεται στην Μπράιτον. Ο παλαίμαχος Άγγλος ποδοσφαιριστής, Ριό Φέρντιναντ έφτασε στο ΟΑΚΑ καθώς ο γιος του αγωνίζεται στην Μπράιτον.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/brighton.jpg?itok=oH_MbDc-"
-    },
-    {
-      "title": "Παναθηναϊκός - Μπράιτον: Οι οπαδοί του «τριφυλλιού» ύψωσαν πανό με «Don't give a f@ck» για τον Νίστρουπ",
-      "link": "https://www.gazzetta.gr/football/europa-conference-league/2596081/panathinaikos-mpraiton-oi-opadoi-toy-trifyllioy-ypsosan",
-      "pubDate": "2026-12-17T20:14:23Z",
-      "date": "2026-12-17T20:14:23Z",
-      "summary": "Οπαδοί του Παναθηναϊκού σήκωσαν επικό πανό στήριξης για τον Τζέικομπ Νίστρουπ δανειζόμενοι την ατάκα που χρησιμοποίησε στη συνέντευξη Τύπου του αγώνα με τον ΠΑΟΚ. Οπαδοί του Παναθηναϊκού σήκωσαν επικό πανό στήριξης για τον Τζέικομπ Νίστρουπ δανειζόμενοι την ατάκα που χρησιμοποίησε στη συνέντευξη Τύπου του αγώνα με τον ΠΑΟΚ.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_kosmos_intime_6.jpg?itok=4219_O82"
     },
     {
       "title": "Παναθηναϊκός, Conference League: Πού βρίσκεται το τριφύλλι στο UEFA Ranking μετά την ισοπαλία κόντρα στην Μπράιτον - Sport24",
@@ -1114,28 +1151,6 @@
       "color": "#7b2d8b",
       "sport": "other",
       "image": "https://www.novasports.gr/wp-content/uploads/2026/12/rastonder.jpg"
-    },
-    {
-      "title": "Μακάμπι Τελ Αβίβ – Παναθηναϊκός: Την Παρασκευή κυκλοφορούν τα εισιτήρια για το ματς στην Κύπρο",
-      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294518/makampi-tel-aviv-panathinaikos-tin-paraskeyi-kykloforoun-ta-eisitiria-gia-to-mats-stin-kypro/",
-      "pubDate": "2026-12-17T18:03:00Z",
-      "date": "2026-12-17T18:03:00Z",
-      "summary": "Οι φίλοι των «πρασίνων», αλλά και του μπάσκετ στο νησί, θα έχουν την ευκαιρία να εξασφαλίσουν τη θέση τους μέσω της πλατφόρμας soldoutticketbox.com , η οποία συνεργάζεται επίσημα με τον ισραηλινό σύλλογο. Όσον αφορά το κόστος, οι τιμές για τις θέσεις στις κερκίδες ξεκινούν από τα 120 ευρώ και φτάνουν έως τα 160 ευρώ, ενώ για όσους επιθυμούν να παρακολουθήσουν το παιχνίδι από τις θέσεις δίπλα στο παρκέ (court seats), το εύρος κυμαίνεται από 350 έως 600 ευρώ. Η ζήτηση αναμένεται ιδιαίτερα υψηλή, μ",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/03/panathinaikos-opadoi.png"
-    },
-    {
-      "title": "Μπάγερν Μονάχου: Επιστρέφει ο Λούτσιτς με τον Παναθηναϊκό",
-      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294497/mpagern-monaxou-epistrefei-o-loutsits-me-ton-panathinaiko/",
-      "pubDate": "2026-12-17T17:15:00Z",
-      "date": "2026-12-17T17:15:00Z",
-      "summary": "Ο Βλάντιμιρ Λούτσιτς ξεπέρασε τον τραυματισμό στον ώμο που τον ταλαιπωρούσε και τέθηκε κανονικά στη διάθεση του Άντον Γκαβέλ. Ο έμπειρος Σέρβος φόργουορντ είχε μείνει εκτός δράσης στο μεγάλο διπλό των Βαυαρών επί της Ρεάλ στη Μαδρίτη, ωστόσο πλέον είναι έτοιμος να ενισχύσει την ομάδα του. Έτσι, η Μπάγερν στην προσπάθεια της να δώσει συνέχεια στις επιτυχίες εκμεταλλευόμενη το μομέντουμ από τη νίκη στην ισπανική πρωτεύουσα, θα έχει ένα ακόμη “όπλο” στη διάθεση της. Vladimir Lucic is available agai",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2024/09/Lucic.jpg"
     },
     {
       "title": "Παναθηναϊκός – Μπράιτον: Με δύο πρώην παίκτες του Ολυμπιακού η ενδεκάδα των Γλάρων στη μάχη του ΟΑΚΑ κόντρα στους πράσινους - Sport24",
@@ -1682,17 +1697,6 @@
       "pubDate": "2026-12-16T17:31:00Z",
       "date": "2026-12-16T17:31:00Z",
       "summary": "Παναθηναϊκός: Οι θρύλοι του 1996 φωτογραφήθηκαν με τον κόσμο των πρασίνων πριν το ματς με τον Ερυθρό SPORT24 Παναθηναϊκός: Οι θρύλοι του 1996 φωτογραφήθηκαν με τον κόσμο των πρασίνων πριν το ματς με τον Ερυθρό SPORT24",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός: Το 2/11 του Ναν και οι χρόνοι του πέρυσι με Αταμάν και φέτος με Ομπράντοβιτς - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa3pHbVVZRXZ0ZnJobUt5S2hURElJY0t5RE1vamNTREY0Yi1fMk5TVlJlM0R4emU5aFN0b3M0Y0ZhcmV6VG1zVnF6bWk5WUxkYmxvY0t3Y0xza3hDOUJFMVloVEtKQjhVbEFCTDNJRHhHN1RkMzhBbXFQbmZZMFR6ZXlkN25JTy1pS2ozVk40TTkya2RWcEFYYzFTYkJwbjhlUjlRc1RTU0dYV2NkMTJXUW5MbWphemJla0lSZWlVb0hlRkZYdWNRbTJTZ0hRc2tuTk1xQzR0SW9ZRmvSAeABQVVfeXFMUFB2dnpZT2tzMkRqVzZEWTI0aW5nZ0ZCTF9seEN5MzVXMGhLckx6ODlvalJTRDBVS2FTMDRJZHYtaFZYVHI0SV8yMWZYRkJoWThWR3FHYkU3YU12aHdqelVsLU1ZeHhMRUh5VGVLTnMwS2RsbGhaU0ZyZFlGYkZXTlAxTi15Q1hZS0U2b1NMUG9YZW9QNm95U3FEWldiS3JGWm9waE9ubzdHYnFuTnNuVldnMURaYzRfRVA0VFpFYmhlb1dhWm5fRk9xVEJ0S0dPQmlJV1F0VkRvbFhaOGR0bTc?oc=5",
-      "pubDate": "2026-12-17T17:28:00Z",
-      "date": "2026-12-17T17:28:00Z",
-      "summary": "Παναθηναϊκός: Το 2/11 του Ναν και οι χρόνοι του πέρυσι με Αταμάν και φέτος με Ομπράντοβιτς Sport24 Παναθηναϊκός: Το 2/11 του Ναν και οι χρόνοι του πέρυσι με Αταμάν και φέτος με Ομπράντοβιτς Sport24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
