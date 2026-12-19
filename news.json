@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:57:57Z",
+  "updated": "2026-12-19T18:08:49Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Novasports": {
       "ok": true,
@@ -44,10 +44,21 @@
     "SDNA": {
       "ok": false,
       "count": 0,
-      "msg": "All endpoints failed: https://www.sdna.gr/podosfairo/panathinaikos: HTTP 404 from https://www.sdna.gr/podosfairo/panathinaikos"
+      "msg": "All endpoints failed: https://www.sdna.gr/podosfairo/panathinaikos: HTTP 503 from https://www.sdna.gr/podosfairo/panathinaikos"
     }
   },
   "items": [
+    {
+      "title": "Η Μπόκα Τζούνιορς θέλει να προλάβει τον Παναθηναϊκό για τον Παλάσιος",
+      "link": "https://www.athletiko.gr/i-mpoka-tzoyniors-thelei-na-prolavei-ton-panathinaiko-gia-ton-palasios-123709",
+      "pubDate": null,
+      "date": null,
+      "summary": "Η Μπόκα Τζούνιορς θέλει να προλάβει τον Παναθηναϊκό για τον Παλάσιος Η Μπόκα Τζούνιορς εξετάζει την κατάθεση πρότασης που θα περιλαμβάνει χρήματα και τον Μίλτον Χιμένες για την απόκτηση του Τιάγκο Παλάσιος, ο οποίος βρίσκεται στο μεταγραφικό στόχαστρο του Παναθηναϊκού. πριν 8 λεπτά Ανδρέας Πατίτσας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/48/imago1068885696h.jpg"
+    },
     {
       "title": "Μπεργκ στο United with Athletiko: «Δεν θέλω να το γρουσουζέψω, αλλά ο Παναθηναϊκός τα πάει εξαιρετικά με τον Νίστρουπ» (video)",
       "link": "https://www.athletiko.gr/mpergk-sto-united-with-athletiko-den-thelo-na-to-groysoyzepso-alla-o-panathinaikos-ta-paei-exairetika-me-ton-nistroyp-123649",
@@ -64,7 +75,7 @@
       "link": "https://www.athletiko.gr/ta-paichnidia-toy-panathinaikoy-poy-chanei-o-livai-gkarsia-123645",
       "pubDate": null,
       "date": null,
-      "summary": "Τα παιχνίδια του Παναθηναϊκού που χάνει ο Λιβάι Γκαρσία Ο Λιβάι Γκαρσία αναμένεται να απουσιάσει από τις επόμενες αναμετρήσεις του Παναθηναϊκού στο πρωτάθλημα μετά τη θλάση που υπέστη. πριν 2 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Τα παιχνίδια του Παναθηναϊκού που χάνει ο Λιβάι Γκαρσία Ο Λιβάι Γκαρσία αναμένεται να απουσιάσει από τις επόμενες αναμετρήσεις του Παναθηναϊκού στο πρωτάθλημα μετά τη θλάση που υπέστη. πριν 3 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +108,7 @@
       "link": "https://www.athletiko.gr/apokalyptikos-o-proponitis-tis-rieka-gia-froyk-poy-feretai-na-endiaferei-ton-panathinaiko-prepei-na-synithisoyme-ti-zoi-choris-ayton-123594",
       "pubDate": null,
       "date": null,
-      "summary": "Αποκαλυπτικός ο προπονητής της Ριέκα για Φρουκ που φέρεται να ενδιαφέρει τον Παναθηναϊκό: «Πρέπει να συνηθίσουμε τη ζωή χωρίς αυτόν» Ο προπονητής της Ριέκα, Ματίας Κεκ, προετοίμασε το έδαφος για την αποχώρηση του Τόνι Φρουκ, ο οποίος έχει συνδεθεί μεταγραφικά με ελληνικές ομάδες. πριν 7 ώρες Κώστας Τόπας",
+      "summary": "Αποκαλυπτικός ο προπονητής της Ριέκα για Φρουκ που φέρεται να ενδιαφέρει τον Παναθηναϊκό: «Πρέπει να συνηθίσουμε τη ζωή χωρίς αυτόν» Ο προπονητής της Ριέκα, Ματίας Κεκ, προετοίμασε το έδαφος για την αποχώρηση του Τόνι Φρουκ, ο οποίος έχει συνδεθεί μεταγραφικά με ελληνικές ομάδες. πριν 8 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -159,17 +170,6 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/5506735.jpg"
     },
     {
-      "title": "Δούκας: «Η ανέγερση του στεγάστρου στον Βοτανικό ξεκινά την επόμενη εβδομάδα» (video)",
-      "link": "https://www.athletiko.gr/doukas-i-aneghersi-toy-steghastroy-ston-votaniko-ksekina-tin-epomeni-evdomada-123347",
-      "pubDate": null,
-      "date": null,
-      "summary": "Δούκας: «Η ανέγερση του στεγάστρου στον Βοτανικό ξεκινά την επόμενη εβδομάδα» (video) Ο Χάρης Δούκας ανακοίνωσε πως η ανέγερση του στεγάστρου στο νέο γήπεδο του Παναθηναϊκού στον Βοτανικό ξεκινά την επόμενη εβδομάδα. 18.12.2026 Νικόλας Φιλίππου",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/14/4792409.jpg"
-    },
-    {
       "title": "Γιαμπουσέλε εν αναμονή των εξετάσεών του: «Πηγαίνω με χαμόγελο, ελπίζω να είναι καλά τα αποτελέσματα»",
       "link": "https://www.athletiko.gr/giampoysele-en-anamoni-ton-exetaseon-toy-pigaino-me-chamogelo-elpizo-na-einai-kala-ta-apotelesmata-123654",
       "pubDate": null,
@@ -196,7 +196,7 @@
       "link": "https://www.athletiko.gr/to-74-6-poy-deichnei-ton-dromo-ston-panathinaiko-gia-to-final-four-123497",
       "pubDate": null,
       "date": null,
-      "summary": "Το 74,6 που δείχνει τον δρόμο στον Παναθηναϊκό για το Final Four Η άμυνα του Παναθηναϊκού ήταν για ακόμα ένα βράδυ σε υψηλά επίπεδα, αποδεικνύοντας πως όταν υπάρχει διάθεση και ενέργεια, τα πάντα απλοποιούνται. πριν 2 ώρες Χρήστος Τσάλτας",
+      "summary": "Το 74,6 που δείχνει τον δρόμο στον Παναθηναϊκό για το Final Four Η άμυνα του Παναθηναϊκού ήταν για ακόμα ένα βράδυ σε υψηλά επίπεδα, αποδεικνύοντας πως όταν υπάρχει διάθεση και ενέργεια, τα πάντα απλοποιούνται. πριν 3 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -335,17 +335,6 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/7212593.jpg"
     },
     {
-      "title": "Παναθηναϊκός: Πέρασε και από τη Θεσσαλονίκη – Αήττητος στην κορυφή!",
-      "link": "https://newspao.gr/erasitexnis/panathinaikos-volei-gynaikon/800299_panathinaikos-perase-kai-apo-ti-thessaloniki-aittitos-stin-koryfi.html",
-      "pubDate": "2026-12-19T17:34:03Z",
-      "date": "2026-12-19T17:34:03Z",
-      "summary": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ της Ελπίδας Αμπελοκήπων και ολοκλήρωσε αήττητος τον πρώτο γύρο της Volley League γυναικών. The post Παναθηναϊκός: Πέρασε και από τη Θεσσαλονίκη – Αήττητος στην κορυφή! appeared first on Newspao.gr . Ο Παναθηναϊκός επικράτησε με 3-1 σετ της Ελπίδας Αμπελοκήπων και ολοκλήρωσε αήττητος τον πρώτο γύρο της Volley League γυναικών. The post Παναθηναϊκός: Πέρασε και από τη Θεσσαλονίκη – Αήττητος στην κορυφή! appeared first on Newspao.gr .",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/04/panathinaikos-volei-gynaikwn-scaled.jpg"
-    },
-    {
       "title": "Παναθηναϊκός: Αυτά τα ματς χάνει σίγουρα ο Γιαμπουσέλε",
       "link": "https://newspao.gr/basket/800296_panathinaikos-ayta-ta-mats-chanei-sigoyra-o-giampoysele.html",
       "pubDate": "2026-12-19T17:27:07Z",
@@ -443,6 +432,17 @@
       "color": "#0a7d2e",
       "sport": "football",
       "image": "https://newspao.gr/wp-content/uploads/2026/12/19/7212139.webp"
+    },
+    {
+      "title": "Μεγάλο πλήγμα με Λιβάι Γκαρσία – Τόσο θα μείνει εκτός δράσης",
+      "link": "https://newspao.gr/podosfairo/800222_megalo-pligma-me-livai-gkarsia-toso-tha-meinei-ektos-drasis.html",
+      "pubDate": "2026-12-19T14:27:33Z",
+      "date": "2026-12-19T14:27:33Z",
+      "summary": "Δυσάρεστα νέα στον Παναθηναϊκό από τα αποτελέσματα της μαγνητικής του Λιβάι Γκαρσία, ο οποίος θα απουσιάσει και μετά τη χειμερινή διακοπή. The post Μεγάλο πλήγμα με Λιβάι Γκαρσία – Τόσο θα μείνει εκτός δράσης appeared first on Newspao.gr . Δυσάρεστα νέα στον Παναθηναϊκό από τα αποτελέσματα της μαγνητικής του Λιβάι Γκαρσία, ο οποίος θα απουσιάσει και μετά τη χειμερινή διακοπή. The post Μεγάλο πλήγμα με Λιβάι Γκαρσία – Τόσο θα μείνει εκτός δράσης appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/23/levi-garcia-scaled.jpg"
     },
     {
       "title": "Παναθηναϊκός: Γλίτωσε τα χειρότερα ο Γιαμπουσέλε, τι έδειξαν οι εξετάσεις!",
@@ -830,11 +830,11 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/aekfc_1.jpg?itok=d_H8CUJe"
     },
     {
-      "title": "Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) - In.gr",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHJPMVpnYjJIYVlBSFlYOWlfQl9DNHkxSEV5WjhRTko1RFdSdUtGTE85czhPVXc2aG9kcm9nc21Xdy01aWpJSXhYd3BoZFJDMlBsbTV5ejFNTE5sU3RtZ2tEMmUzYVhiQ3VYV0N3R2ZHTHNISzhNWFpwVGpHWjRxdGRNdThBa0VZR2ZXRWE5aFVlek1fVU5XTHY2S2VhRDFwb3NvSy01MVFmYXZqYktUUHVRMNIBuAFBVV95cUxPRjBkNTZiaUJOQXd3NFNuYTBpdUxLMUxZdE9hSTBLWUY1dGd0cmdUUEF4NmZaXzJqNk1XR25laTZHWDVyU2phTjYzS3Ixa3JEd1MwZlFENndkQWctd3V5Z0Q0cXpLUWIwOEdLVzZ4bHhGSHQ0OHE1dE9ab2wxUTFkTmFSRkVsYWkzbTVaNko4N3BMbDdTcUtEU1pndkRvU2F1Z2lMUEJPMFBHQkttX3p3UW5EbXlGRnRr?oc=5",
-      "pubDate": "2026-12-19T12:11:41Z",
-      "date": "2026-12-19T12:11:41Z",
-      "summary": "Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) In.gr Δείτε περισσότερους τίτλους και προοπτικές στην εφαρμογή Ειδήσεις Google Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) In.gr Δείτε περισσότερους τίτλους και προοπτικές στην εφαρμογή Ειδήσεις Google",
+      "title": "Παναθηναϊκός: Θλάση δεύτερου βαθμού ο Λιβάι Γκαρσία, θα μείνει εκτός 4-5 εβδομάδες - ProtoThema",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTktpUXhyeUFjN1NXZHZ6UXZ5WmJDS0UxNjBnRXBub2ttN3FXck1Dc1Zxc1JWM3AzRFhIb1lYWC02T2lLT25hWkZQMUxjSk1udFhYanIzeHdDdThCendRZEp2OHpvUHFKYkZaNEplb0lBMjN3N05PNllNeVNpYjVFMGtxeWM4MWVMUVFpNmlTUkhsS3AxUDQyeklqell4elptSE5BUTA5VjNhOFlRVjhYOFZ0OENHYVdFM3l6VlRMMEl1MHZKdUVweWV5VmtwQdIB0wFBVV95cUxQUTJMVlV4VklwYzNBSnVneG5oU3RXQ0hpVzJscy12OGNvcjR5NzFCSFp1b3JOTENpcDFRNUNUOS1zdElieGNWTktmNncweEQ2eWVxOHRmODAwM3pWYnViZTIzdHRNTUpBWEFOTjRoZ2pfYWVkRGxYSGFjdm9PYVc2UXdZT09YQkpmWEM2WFNNWGpOUlQ1UTdlaWhkaE9QczBMUVN0Y05Jd212dDlsaU83UVRjLVdWV2pYQjJrRm1fcFVBUDZJemtCVVVIdnFCSHBnc2tJ?oc=5",
+      "pubDate": "2026-12-19T14:36:00Z",
+      "date": "2026-12-19T14:36:00Z",
+      "summary": "Παναθηναϊκός: Θλάση δεύτερου βαθμού ο Λιβάι Γκαρσία, θα μείνει εκτός 4-5 εβδομάδες ProtoThema Παναθηναϊκός: Πλήγμα με Λιβάι στους πράσινους – Θλάση δευτέρου βαθμού για τον επιθετικό, το διάστημα της απουσίας του Sport24 Χωρίς τον Λιβάι Γκαρσία η αποστολή του Παναθηναϊκού για τον αγώνα με τον Ηρακλή ProtoThema Έδειξε τη ζημιά η μαγνητική του Λιβάι - Για πόσο τον χάνει ο Παναθηναϊκός! bwinΣΠΟΡ FM 94.6 Έδειξε τη ζημιά η μαγνητική του Λιβάι - Για πόσο τον χάνει ο Παναθηναϊκός Skai.gr Παναθηναϊκός: Θ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -852,11 +852,11 @@
       "image": ""
     },
     {
-      "title": "Σίφουνας Παναθηναϊκός στο Μόναχο: Κέρδισε την Μπάγερν με ατσάλινη άμυνα και τρίποντη... καταιγίδα - Skai.gr",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlh1RGxLdk5UdVViZ21ZbXdnbEc0aE83ZThDenh1T3d1ck95cUcxM0wxTlUxdkNWVEI3T1dSQWw1Q255UEtYcDZZM0VYSE9MRmZpWDBwU0pPMHFkZkJwbUZ5N1hIdzIwSGVXaW9MbXp0cy1IVnVxZ3VhbW8xQkoyU3A3bmFpcmF6WGhIbVFvc2NidW9BRmNTNEtUQ1RCdzFBTzBqVWgzUHAybnhlVkZ4NUprRDVqd9IBuwFBVV95cUxNRzFkQVYyZ1dLalpZMHRjeDNLTFU0Z2lLS3NvNFNDbkJhcVNTdTR0Sm9qeVJtQV9WTHRMY1JJZkpwRUEwaFpuY1BSeGtEY2NMeFpCTlg2VGVfcXYwLUZleFI5QVFyVXdxZVlENWFWVllZWEItNFNkYzQ3cGxzTHBrblJ3TXFrNk4taWJ2c0NMMUYtZGJlY2FaalcweURBeXZNRXdOWURUYklnaG43TUoweFd0REN2OHVDN0RN?oc=5",
-      "pubDate": "2026-12-18T20:56:31Z",
-      "date": "2026-12-18T20:56:31Z",
-      "summary": "Σίφουνας Παναθηναϊκός στο Μόναχο: Κέρδισε την Μπάγερν με ατσάλινη άμυνα και τρίποντη... καταιγίδα Skai.gr Γκραντ: “Δεν πάω πουθενά” Sport24 EuroLeague: «Παρέλαση» του Παναθηναϊκού στο Μόναχο kathimerini Ομπράντοβιτς: «Ελέγχαμε το ματς από την αρχή μέχρι το τέλος» Newsbeast Μπάγερν – Παναθηναϊκός AKTOR 70-85: Τρίποντη καταιγίδα στο καταπράσινο Μόναχο News 24/7 Σίφουνας Παναθηναϊκός στο Μόναχο: Κέρδισε την Μπάγερν με ατσάλινη άμυνα και τρίποντη... καταιγίδα Skai.gr Γκραντ: “Δεν πάω πουθενά” Sport2",
+      "title": "Euroleague: Κυρίαρχος ο Παναθηναϊκός στο Μόναχο - Η Εφημερίδα των Συντακτών",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSUVoX2E3LTc5VXphWkJHcUpiZmxrbU11TXpYcnh0d1pHZEpHc1phYXhRbzFWaWpyX0xhckx0RHc0bEUxN2VQMFVxSmhPUDVJZUtvUjVkSnprNEhVejlvNEVQUUoyMWE5LXVxLU9vcFVqX0tvY2pTN3NHTEpCWnlkZHgtTXJmS2xGOHNucFAwcVhqZ28?oc=5",
+      "pubDate": "2026-12-18T21:02:02Z",
+      "date": "2026-12-18T21:02:02Z",
+      "summary": "Euroleague: Κυρίαρχος ο Παναθηναϊκός στο Μόναχο Η Εφημερίδα των Συντακτών Παναθηναϊκός: Η βαθμολογία μετά την άνετη νίκη των πράσινων στο Μόναχο Sport24 Γκραντ σε φίλη του Παναθηναϊκού: «Δεν πάω πουθενά» Gazzetta.gr EuroLeague: «Παρέλαση» του Παναθηναϊκού στο Μόναχο kathimerini Μπάγερν Μονάχου - Παναθηναϊκός 70-85: Έβγαλε αντίδραση και συνεχίζει σε τροχιά κορυφής ΤΟ ΒΗΜΑ Euroleague: Κυρίαρχος ο Παναθηναϊκός στο Μόναχο Η Εφημερίδα των Συντακτών Παναθηναϊκός: Η βαθμολογία μετά την άνετη νίκη των π",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -896,17 +896,6 @@
       "image": ""
     },
     {
-      "title": "EuroLeague: Πώς διαμορφώθηκε η βαθμολογία μετά τις νίκες του Παναθηναϊκού και του Ολυμπιακού - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenh5a0FydUpIZ1hQNy1iU0dPdXU1QURwbnlhdXFueGFpZzhvN3NwM09Rc3ZiWWR3dW9Qem1tdnMyZm5hRmk5QkdDSWE5Y2pFSk1QUU1MaV9KRk55NW5FdTJaTks0LUVMVkZ3TTVKbXhac1NjQ3Q2VXo5cXd5dEtfeFdKbEw4U0NvbUtacHZOSnJQaklKd1VaNko3QzRGY25zR1hSSEZ5a3hSN1JjTmoyd3c2MNIBuAFBVV95cUxPc0ZfTXdPRkRGaUpmMUVRbDBQODdmcXQtQ0pPbUxxbjFDWHliNVI3bUhnZWdkbzhYcHFXU3MydnJfZTd2cW1UWjFmanVsS1hzdXZ6SEhhLUlHRGJiMEF1YUJRbXNqSk1KNVRVMkNQNjRMTTNmc2ZZdjk4NXNfUF9kZjNEV0gxQS16aElmTTRadG4yYS1Ea3BPMTlGMzZRTzRpZ0JOZU1pZ3Y1andad0RjWTFxVndSaFBu?oc=5",
-      "pubDate": "2026-12-18T20:54:05Z",
-      "date": "2026-12-18T20:54:05Z",
-      "summary": "EuroLeague: Πώς διαμορφώθηκε η βαθμολογία μετά τις νίκες του Παναθηναϊκού και του Ολυμπιακού Gazzetta.gr Βαθμολογία Ευρωλίγκα: Ως είχε ο Ολυμπιακός στην κορυφή, κατά πόδας ο Παναθηναϊκός Eurohoops Euroleague: Μόνος πρώτος ο Ολυμπιακός, διπλό στο Μόναχο ο Παναθηναϊκός, άλωσε τη Βαρκελώνη η Βίρτους, ιστορική 40άρα ο Ερυθρός Αστέρας, δείτε βίντεο ProtoThema Βαθμολογία Ευρωλίγκας: Στην κορυφή για ακόμη μία αγωνιστική ο Ολυμπιακός - Στη μία νίκη απόσταση ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Αθλητικές μετα",
-      "source": "Google News PAO",
-      "color": "#4285f4",
-      "sport": "other",
-      "image": ""
-    },
-    {
       "title": "Την ημέρα που ο Κωστούλας έβαλε γκολ στον Παναθηναϊκό «απογειώθηκε» η αξία του - Athletiko",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHdtZlNZRmNpU015Tk94cjJtNWRSRS1WRnRUaXVjTXRWU3c1SUpJZm1xUWR2NnZnWEE1MXdCUVlZSll3OXdJZ1gyQlpMOVNLSXhoYXRsckxJR19IblhLcEJyaTFfaDhXcENLcDBydVkwdE0zdVZxelI3RFh2SXZjZXBfbGE1OEZ0emNvS0pUOUd2NGlzRW1wNUtPYVlZejZfd2tnSDU2X0U1MFBTOFo4?oc=5",
       "pubDate": "2026-12-18T13:56:00Z",
@@ -933,7 +922,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc04yVkNhYkJ3cGJFZ3Q4OUtuUmpXeTdnVHZTcHlSU1lNSWRVX2VHV1A3ZzVKUWtEVWVnUm1VVGNnY0tldVRCbFp2VGo0Q1I4V1R5WkZ1Y1pPZ3diNzRKVnlQNGJreWtwMnNkanZJcnplZEg2cUtYWnE1SVlMd1MzYy1BRVF6RHpaUkt0WklDdG9yYkstaUVRNjZaSjN1SWpZ0gGmAUFVX3lxTE5iMTZ1eUdqbVV1OGR4ZV8zOXBZbEtCem1BS3JZYk1tY0pxLTdwclpSXzZvcXM1ejdtNXFIWF9xUC1kX3JQVENjclVWQmRralJKNjk3eXpJaVl6X0JyeG9oT2lyUE1LRnVBUUQyVWs2M0FzTlhzMGRKREV6aXEwYThGWkJ6WmQ3amVhV2Z4Z3VaaFh5T3IyRTlaeDFKcFdPNGdDOVluX0E?oc=5",
       "pubDate": "2026-12-18T09:49:29Z",
       "date": "2026-12-18T09:49:29Z",
-      "summary": "Αποκάλυψη Δούκα στoν ΣΚΑΪ για το γήπεδο του Παναθηναϊκού: Η ανέγερση του στεγάστρου ξεκινά την επόμενη εβδομάδα Skai.gr Χάρης Δούκας για Βοτανικό: “Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου – Είμαστε εντός χρονοδιαγράμματος” Sport24 Δούκας: «Ξεκινά την ερχόμενη εβδομάδα η ανέγερση του στεγάστρου» Gazzetta.gr Δούκας: «Ξεκινάει η τοποθέτηση του στεγάστρου» (video) Novasports Η στιγμή που όλοι περίμεναν στον Βοτανικό: Έτοιμα τα μεγάλα τμήματα του στεγάστρου (vid) https://sport.news-24.g",
+      "summary": "Αποκάλυψη Δούκα στoν ΣΚΑΪ για το γήπεδο του Παναθηναϊκού: Η ανέγερση του στεγάστρου ξεκινά την επόμενη εβδομάδα Skai.gr Χάρης Δούκας για Βοτανικό: “Την επόμενη εβδομάδα ξεκινά η ανέγερση του στεγάστρου – Είμαστε εντός χρονοδιαγράμματος” SPORT24 Δούκας: «Ξεκινά την ερχόμενη εβδομάδα η ανέγερση του στεγάστρου» Gazzetta.gr Δούκας: «Ξεκινάει η τοποθέτηση του στεγάστρου» (video) Novasports Η στιγμή που όλοι περίμεναν στον Βοτανικό: Έτοιμα τα μεγάλα τμήματα του στεγάστρου (vid) https://sport.news-24.g",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -1127,6 +1116,17 @@
       "image": ""
     },
     {
+      "title": "Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) - In.gr",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHJPMVpnYjJIYVlBSFlYOWlfQl9DNHkxSEV5WjhRTko1RFdSdUtGTE85czhPVXc2aG9kcm9nc21Xdy01aWpJSXhYd3BoZFJDMlBsbTV5ejFNTE5sU3RtZ2tEMmUzYVhiQ3VYV0N3R2ZHTHNISzhNWFpwVGpHWjRxdGRNdThBa0VZR2ZXRWE5aFVlek1fVU5XTHY2S2VhRDFwb3NvSy01MVFmYXZqYktUUHVRMNIBuAFBVV95cUxPRjBkNTZiaUJOQXd3NFNuYTBpdUxLMUxZdE9hSTBLWUY1dGd0cmdUUEF4NmZaXzJqNk1XR25laTZHWDVyU2phTjYzS3Ixa3JEd1MwZlFENndkQWctd3V5Z0Q0cXpLUWIwOEdLVzZ4bHhGSHQ0OHE1dE9ab2wxUTFkTmFSRkVsYWkzbTVaNko4N3BMbDdTcUtEU1pndkRvU2F1Z2lMUEJPMFBHQkttX3p3UW5EbXlGRnRr?oc=5",
+      "pubDate": "2026-12-19T12:11:41Z",
+      "date": "2026-12-19T12:11:41Z",
+      "summary": "Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) In.gr Η αποστολή του Παναθηναϊκού για το παιχνίδι κόντρα στον Ηρακλή (pic) In.gr",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
       "title": "Παναθηναϊκός: Χωρίς τον Λιβάι Γκαρσία η αποστολή του Τριφυλλιού για το παιχνίδι με τον Ηρακλή - Sport24",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFVFVTZVRUYyQXg3M0EzYkQ4NURGbmFXNG5VSVhUVmFLWGlUV3VMNGJ6YVNpMWk0T0tBSXVnVzJrdHNGdEx6WnBITldRcElpWFBEYi1KU3pkcE40a3VvUllhT2pCYXd6dm01NHZNSmpwMVBWaEFqZnNJR003YzNEUVVrbnpZcXlzQjhUdU5SLXhHVHBwenhmcHdOc2E0aDVzWXB0THN0Y1FDckh2X3dhd09KU1pYWS10LVZIVXZVQ3JTRWs20gHKAUFVX3lxTE5xaVJvZ09SdHdBZlV6TlRTcGF2OFcxNUFTVVlJUmZETFk2YURzOGRXdHBzQjJBWFNwelgxbllLNFpnVktQRlZtR2lKVzloMjBzQmRUOHMzR0RhVkNJb0JXU19zOGNoY18wdnNMNFVzQnphS09KWEhtRVB6NEFDTFlvN2ZPOWsxY1hPeHZ3WmRoQkd0dUZNTmNjUG1hZHNIbmRyaU1FbU5YU0NKNTE3Sl84R2lVQW9NM0JQdHQyaUlIcHA1MGNFZ004V1E?oc=5",
       "pubDate": "2026-12-19T10:58:00Z",
@@ -1182,11 +1182,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός - Μπράιτον 1-1: Οι πράσινοι κοίταξαν στα μάτια τους γλάρους κι έδειξαν ότι έχουν πολύ μέλλον ακόμη στην Ευρώπη - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSzZlX003dzFRN3ZBYVVTaVBrWUd0dnQyTmFQUGlUanVTc0FOOTFBclg5MDVYUlF2a1BMbEpfV2pTOGI4c1B0X3FKRjRUNGxTcHV5Ykppd29maU54eXRJM3V2QUVFRzA0cU9QU1BiemFtTWd4MHBvNVR4WS03S2M5aVhiQWJ4Yy1rYzljVDhDM2g5blZrb3FBRjRYaU5QWENpcGsyY2h5SzdnRFAtVkNKQjB2dnRQXzMtTTNxb2Fzem1aZXdIQlBNSVJPdVRUZHk3SHlXRGk1NWhFbkhOS3dLaUZWbVNWSTc5?oc=5",
-      "pubDate": "2026-12-17T21:54:00Z",
-      "date": "2026-12-17T21:54:00Z",
-      "summary": "Παναθηναϊκός - Μπράιτον 1-1: Οι πράσινοι κοίταξαν στα μάτια τους γλάρους κι έδειξαν ότι έχουν πολύ μέλλον ακόμη στην Ευρώπη Sport24 Παναθηναϊκός - Μπράιτον 1-1: Οι πράσινοι κοίταξαν στα μάτια τους γλάρους κι έδειξαν ότι έχουν πολύ μέλλον ακόμη στην Ευρώπη Sport24",
+      "title": "Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNXzVGSWRiUjRTTXUwMUZmNmJ2UURtVWxldGthYzZJalI2enhDX09EajQ2TWxXblgtbEtLaG82MWtLLU5kQTFsWmFSNXdRX0JDdENadzNLR3oyTENNNTVXRGIxTG91bkRtcTN2ano2NFFNQklrY2dXZExvdUFXay14Ylk2c1RsUHMxSy00Q2JZd0tqMmlKMTJYTDJuTDl1OEpRazE3NGtUT0F0Wl9wLS1pMzNubFE5SEpYUUFNSUlkS0dDRnlxb1RHclZnQzg1R1BLREttZng1aFMyVlZaZzF4MXlBRHdKalJoTU5sRTJkWdIB9AFBVV95cUxNSnFmOHRIdHdKNDFvUmVvdkVHZDBMbDNuNS1KWnhqWHhucFAzYnZPWWUtdEdnSjA5LURhQjZJc3NxSENZZTBTM0pPdFlDWGxvN2t3djRLcVgwTnYzYzB4eUZjRjVkUTdrVk1hUXRFa3lZcDlqZi1pdUR1ZFVoc3RQc096bTBDR2twWFFDamJlb2YzQnZBZlc4aUZ2VWxxRjZfMzhRVkVqN1VCTTVOdTJ3Y2YtMHBGOHhIVTE1QlVjQ0F5U1RkbEkybGRDWXZIblByZndRRXcxbFl5SWhDVFg5eXFQN0tjT0hmd243b0d1eWlCa3V2?oc=5",
+      "pubDate": "2026-12-17T19:55:00Z",
+      "date": "2026-12-17T19:55:00Z",
+      "summary": "Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι SPORT24 Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι SPORT24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1198,17 +1198,6 @@
       "pubDate": "2026-12-19T10:40:00Z",
       "date": "2026-12-19T10:40:00Z",
       "summary": "Παναθηναϊκός: Χωρίς τον Γκαρσία κόντρα στον Ηρακλή Novasports Παναθηναϊκός: Χωρίς τον Γκαρσία κόντρα στον Ηρακλή Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNXzVGSWRiUjRTTXUwMUZmNmJ2UURtVWxldGthYzZJalI2enhDX09EajQ2TWxXblgtbEtLaG82MWtLLU5kQTFsWmFSNXdRX0JDdENadzNLR3oyTENNNTVXRGIxTG91bkRtcTN2ano2NFFNQklrY2dXZExvdUFXay14Ylk2c1RsUHMxSy00Q2JZd0tqMmlKMTJYTDJuTDl1OEpRazE3NGtUT0F0Wl9wLS1pMzNubFE5SEpYUUFNSUlkS0dDRnlxb1RHclZnQzg1R1BLREttZng1aFMyVlZaZzF4MXlBRHdKalJoTU5sRTJkWdIB9AFBVV95cUxNSnFmOHRIdHdKNDFvUmVvdkVHZDBMbDNuNS1KWnhqWHhucFAzYnZPWWUtdEdnSjA5LURhQjZJc3NxSENZZTBTM0pPdFlDWGxvN2t3djRLcVgwTnYzYzB4eUZjRjVkUTdrVk1hUXRFa3lZcDlqZi1pdUR1ZFVoc3RQc096bTBDR2twWFFDamJlb2YzQnZBZlc4aUZ2VWxxRjZfMzhRVkVqN1VCTTVOdTJ3Y2YtMHBGOHhIVTE1QlVjQ0F5U1RkbEkybGRDWXZIblByZndRRXcxbFl5SWhDVFg5eXFQN0tjT0hmd243b0d1eWlCa3V2?oc=5",
-      "pubDate": "2026-12-17T19:55:00Z",
-      "date": "2026-12-17T19:55:00Z",
-      "summary": "Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι SPORT24 Παναθηναϊκός, Conference League: LIVE η βαθμολογία της τελευταίας αγωνιστικής της League Phase – Πού βρίσκονται οι πράσινοι SPORT24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1248,22 +1237,22 @@
       "image": ""
     },
     {
-      "title": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNODI0elltczJ4aURPMW9TRFJvdXliWHFDajkwNWt4bll0cjY1QXRyUG83RTRrczNIVGUzdUE2bFpBM2psVGtFejNVTnVOZW1YLVJJMkY1VHNjWmhfcy1zU01maVJuOEtXVDRYNnY0WFo1NGZLR1JhLUZEanBDbTNVMEE0dVdSU0Q2Qmo5R19LQzY3WTBSSVd1QzdJMkNCYzRiZnlXd3hPVWRWamdsQVh2RTRUWWRWb01FcEJGaGZBOG5BLXhmUHlUS01OMk9tRlFyYV8zUDBaSUFYVlMwOHRtS25Hdm52SXVJckQyVEV2aV9VZWRTTkw0dWRHWXR6eE120gGGAkFVX3lxTE5MRktlaFA0RGNITlE2dEZ5bGJDS0p5VXhfQjkwMTg1QXQ0cFRKU3Z0Y3ZtV25hU1VDUERkN2ZYRkdyZlo5UnMwMkI0N2VDaFgtRml4alhEeThNeDZIMGkxLWZDZ3BHanNIcTMwbnhMbzd5SldIZUg2MmpTQ2Q0V3R4MFIxWDJ3R3RqMWtheTZkSmQ5cVBnZ1NkYURBZmVqNTE1bkZpMEZ6Wl9XUFMwMWhYMTNaYkhoM3ZjNzktc3NBT1dtRURlLTRQZGZzSFdXckhWUEZONlpOY09EVndqdTJPQ1VDNjA0V2pXdUxwa016d2pvSVc1OVlwNEJPb0NsQ3dLU09KMEE?oc=5",
-      "pubDate": "2026-12-17T22:03:00Z",
-      "date": "2026-12-17T22:03:00Z",
-      "summary": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24 Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24",
+      "title": "Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnNibVVidGZkSlVkNTFYUnFnOHZFVHhOZG1SSnhLb3hDOHMtYzNlLTRBT25LR0VVWXFIYWlvVm5XMWN4bkJMaGxWVTNqOXpXNkpxOFRWNGxmRUJDcFQ2OFFEdndEX0hVQkVyQTBhWGRpbnd5eWg2N2FFVVdhdk9mQzZoMlJrazVYOUNHTVZBQlRIZDhSSHNkekxZSUJOUjUyYlBZWUVDWnBOcDNQQlloNWlWVWhad9IBuwFBVV95cUxQS2lCUGNLb3ZzdFRZb3pqSFFhX0xPOS1ZT3pLV1BVenR4RGM0dU9Sb1lqUUdqRXM0NFBidEwtRkFYZ0o1cGF3anliUGdBQmJ2TW5sbDlYNXVQekZRc1J0Nko4TGNQSGdlQWxzWkF2cnp3R3NRMVZtUDJwMTVjZ3dHNzBJMnUyVDdmMjZoTWhaSW0yLWc0V0pOUnpjanBoZGZnbkhmYndrMk9rYlFFUm5WVktmREpqREhLR1Qw?oc=5",
+      "pubDate": "2026-12-19T17:23:36Z",
+      "date": "2026-12-19T17:23:36Z",
+      "summary": "Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία Gazzetta.gr Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία Gazzetta.gr",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnNibVVidGZkSlVkNTFYUnFnOHZFVHhOZG1SSnhLb3hDOHMtYzNlLTRBT25LR0VVWXFIYWlvVm5XMWN4bkJMaGxWVTNqOXpXNkpxOFRWNGxmRUJDcFQ2OFFEdndEX0hVQkVyQTBhWGRpbnd5eWg2N2FFVVdhdk9mQzZoMlJrazVYOUNHTVZBQlRIZDhSSHNkekxZSUJOUjUyYlBZWUVDWnBOcDNQQlloNWlWVWhad9IBuwFBVV95cUxQS2lCUGNLb3ZzdFRZb3pqSFFhX0xPOS1ZT3pLV1BVenR4RGM0dU9Sb1lqUUdqRXM0NFBidEwtRkFYZ0o1cGF3anliUGdBQmJ2TW5sbDlYNXVQekZRc1J0Nko4TGNQSGdlQWxzWkF2cnp3R3NRMVZtUDJwMTVjZ3dHNzBJMnUyVDdmMjZoTWhaSW0yLWc0V0pOUnpjanBoZGZnbkhmYndrMk9rYlFFUm5WVktmREpqREhLR1Qw?oc=5",
-      "pubDate": "2026-12-19T14:42:46Z",
-      "date": "2026-12-19T14:42:46Z",
-      "summary": "Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία Gazzetta.gr Παναθηναϊκός: Τα παιχνίδια που θα στερηθεί τον Λιβάι Γκαρσία Gazzetta.gr",
+      "title": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNODI0elltczJ4aURPMW9TRFJvdXliWHFDajkwNWt4bll0cjY1QXRyUG83RTRrczNIVGUzdUE2bFpBM2psVGtFejNVTnVOZW1YLVJJMkY1VHNjWmhfcy1zU01maVJuOEtXVDRYNnY0WFo1NGZLR1JhLUZEanBDbTNVMEE0dVdSU0Q2Qmo5R19LQzY3WTBSSVd1QzdJMkNCYzRiZnlXd3hPVWRWamdsQVh2RTRUWWRWb01FcEJGaGZBOG5BLXhmUHlUS01OMk9tRlFyYV8zUDBaSUFYVlMwOHRtS25Hdm52SXVJckQyVEV2aV9VZWRTTkw0dWRHWXR6eE120gGGAkFVX3lxTE5MRktlaFA0RGNITlE2dEZ5bGJDS0p5VXhfQjkwMTg1QXQ0cFRKU3Z0Y3ZtV25hU1VDUERkN2ZYRkdyZlo5UnMwMkI0N2VDaFgtRml4alhEeThNeDZIMGkxLWZDZ3BHanNIcTMwbnhMbzd5SldIZUg2MmpTQ2Q0V3R4MFIxWDJ3R3RqMWtheTZkSmQ5cVBnZ1NkYURBZmVqNTE1bkZpMEZ6Wl9XUFMwMWhYMTNaYkhoM3ZjNzktc3NBT1dtRURlLTRQZGZzSFdXckhWUEZONlpOY09EVndqdTJPQ1VDNjA0V2pXdUxwa016d2pvSVc1OVlwNEJPb0NsQ3dLU09KMEE?oc=5",
+      "pubDate": "2026-12-17T22:03:00Z",
+      "date": "2026-12-17T22:03:00Z",
+      "summary": "Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24 Βαθμολογία UEFA: Χρυσάφι η ισοπαλία του Παναθηναϊκού, διατήρησε την Ελλάδα πάνω από Τσεχία και σε μεγάλη απόσταση από την επικίνδυνη Δανία Sport24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1297,6 +1286,17 @@
       "pubDate": "2026-12-19T14:40:39Z",
       "date": "2026-12-19T14:40:39Z",
       "summary": "Λιβάι Γκαρσία: Νοκ άουτ για 4 - 5 εβδομάδες ο επιθετικός του Παναθηναϊκού λόγω θλάσης ΤΑ ΝΕΑ Λιβάι Γκαρσία: Νοκ άουτ για 4 - 5 εβδομάδες ο επιθετικός του Παναθηναϊκού λόγω θλάσης ΤΑ ΝΕΑ",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: Προπόνηση σε δύο γκρουπ εν όψει Ηρακλή - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWlZWGEtLTkySGYxTXlVOGNxNUpJZUNNYTRxZWVGQ21hakVncmpnbnZCckY4eXF6NE0xeVpsQU1HRUkzY2VIS0VJX1JRbXF6alFzOEl1eW9lV09PRDZwNUE5a1loRjB5RGV1STR1eHBLbzVlUWJzZTFmTzUzMEFTaDFmMlp4SWhmRV8yWFFaSUV5Wm9oTkVjOUduZ1d0NmFOMHlJRXFSMWtFQUc5N2xsSnRaTXpRMXpZekZ2NkQzczNka0l5ZTE1Ukp6VVVzUmct?oc=5",
+      "pubDate": "2026-12-18T14:45:22Z",
+      "date": "2026-12-18T14:45:22Z",
+      "summary": "Παναθηναϊκός: Προπόνηση σε δύο γκρουπ εν όψει Ηρακλή Novasports Παναθηναϊκός: Προπόνηση σε δύο γκρουπ εν όψει Ηρακλή Novasports",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1380,11 +1380,11 @@
       "image": ""
     },
     {
-      "title": "Απάντησε στον Παναθηναϊκό AKTOR ο Δελημπαλταδάκης: «Κάποιοι διαβλέποντας την επερχόμενη ήττα του υποψηφίου τους επέλεξαν τοξικότητα - Flash.gr",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa21HSGFGQTM0eEI0TjFaaUZtQUVZZElqWFhLclBkVmYyQmlEVXd0RnFCMWFNeTVaLU1ZUnFxUUVVVzU4bU9DS1N4Rm1QbHpnOEFJSzBzTl9qelFVdzBzb1JWaXM2cGJPOVZ5UTdtRkpjeDhnd3EwSWJxYmxoZUVqSnpNTGFwaTJRZTNDNzFLS01KSFVmSnJHa1g3T3djOFNtSVpoc3RkeXNwN3BGOFR5MXA3T2VIRmlCbE1QM3FHQk0tT1A1M2lkVVdSLUJIOE1UZG5Va1FhUVMxYnQwUGs5NWlYQXFSbEVfbzZJZkc5Y2ltQQ?oc=5",
-      "pubDate": "2026-12-19T12:00:00Z",
-      "date": "2026-12-19T12:00:00Z",
-      "summary": "Απάντησε στον Παναθηναϊκό AKTOR ο Δελημπαλταδάκης: «Κάποιοι διαβλέποντας την επερχόμενη ήττα του υποψηφίου τους επέλεξαν τοξικότητα Flash.gr Απάντησε στον Παναθηναϊκό AKTOR ο Δελημπαλταδάκης: «Κάποιοι διαβλέποντας την επερχόμενη ήττα του υποψηφίου τους επέλεξαν τοξικότητα Flash.gr",
+      "title": "Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWtHaGd4RUx5ME0wTDhGQmdCeXNVSEtFQ0JrTTM2TURodnEyNnp0M1NkZWFrcHNvWUFhdUs2SUJOdm9mWGhwMmd0TXcwcHlBcktSNkhLcXJ1Vlk0UUlzeE52SjVGRk9ndzE1ak9XSmEzRWhRUGU5M3hKc3k1dXNYWHUtWWJTWFNFNFhaMUx5ZmtRbHZtS3ItTTAtVDFpUjZuekxEXzA3N2oyVkhYV01pczhTN3NxQdIBuwFBVV95cUxNZzNfbUpiSEhJVzlKZFR5V3NOWVBvZXI5NWNYUDduQ0Z4SEE2WkhqTUhrMTBqeGdYNHc0cVQwUmNieXhWNmNQMXpfREs5bGJzZDNUX2ZYMU9yNnVFN0QxbmRYVTZpTUdTUkEtV2pkYUtBMGtKRXlabTFZRVBvcEVPVXZZdlhieEY4MUU2MW5XZkczSFVSbTdMSXFnSjl1LWxUTU5BbDRubHRIYzhiUVR1emJoMnIxUngyV0Q4?oc=5",
+      "pubDate": "2026-12-19T17:38:34Z",
+      "date": "2026-12-19T17:38:34Z",
+      "summary": "Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε Gazzetta.gr Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε Gazzetta.gr",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1462,17 +1462,6 @@
       "pubDate": "2026-12-18T19:53:00Z",
       "date": "2026-12-18T19:53:00Z",
       "summary": "Μπάγερν Μονάχου – Παναθηναϊκός: Συναγερμός στο Τριφύλλι – Ο Γιαμπουσέλε αποχώρησε με ενοχλήσεις στο γόνατο Sport24 Μπάγερν Μονάχου – Παναθηναϊκός: Συναγερμός στο Τριφύλλι – Ο Γιαμπουσέλε αποχώρησε με ενοχλήσεις στο γόνατο Sport24",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWtHaGd4RUx5ME0wTDhGQmdCeXNVSEtFQ0JrTTM2TURodnEyNnp0M1NkZWFrcHNvWUFhdUs2SUJOdm9mWGhwMmd0TXcwcHlBcktSNkhLcXJ1Vlk0UUlzeE52SjVGRk9ndzE1ak9XSmEzRWhRUGU5M3hKc3k1dXNYWHUtWWJTWFNFNFhaMUx5ZmtRbHZtS3ItTTAtVDFpUjZuekxEXzA3N2oyVkhYV01pczhTN3NxQdIBuwFBVV95cUxNZzNfbUpiSEhJVzlKZFR5V3NOWVBvZXI5NWNYUDduQ0Z4SEE2WkhqTUhrMTBqeGdYNHc0cVQwUmNieXhWNmNQMXpfREs5bGJzZDNUX2ZYMU9yNnVFN0QxbmRYVTZpTUdTUkEtV2pkYUtBMGtKRXlabTFZRVBvcEVPVXZZdlhieEY4MUU2MW5XZkczSFVSbTdMSXFnSjl1LWxUTU5BbDRubHRIYzhiUVR1emJoMnIxUngyV0Q4?oc=5",
-      "pubDate": "2026-12-19T17:38:34Z",
-      "date": "2026-12-19T17:38:34Z",
-      "summary": "Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε Gazzetta.gr Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε Gazzetta.gr",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1567,22 +1556,22 @@
       "image": ""
     },
     {
-      "title": "Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ - Taxydromos",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3g3ODhyWEgwbndnUlI2MkYydzNfUGIya0VGZ2U3b3UzNjFsVzJnNkJZMFBzZ3k5T0JETE9EWFFTOVlKaTdtbG93SjUzMkdiSWhrcVAzVlNGU2paLXZqUG13VGNFU3hWR2M2LUJ2bjBtRzN1ME1ERTlnc2tIUHMzOVN0ZnprdmIxUWYzSmFXSzkzOU1wQ0R5SHpURmROTGgycUtRZEV2ZHFUZUdOWTMtU3M3V0hBYjctdWhJRUtsUkFtTjJjNkg2NktoYVJGNlU3b2FuSUVmU0xKc3BYaGc?oc=5",
-      "pubDate": "2026-12-19T13:33:09Z",
-      "date": "2026-12-19T13:33:09Z",
-      "summary": "Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ Taxydromos Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ Taxydromos",
+      "title": "Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του - ΤΑ ΝΕΑ",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdU1vaXB1VXJaSTdFcmcwb1JzMmpkWldJSFM2S0hzejhSWnlCUjZpNGRRR3lkUEpLc2ZLTXBvUkNhTGZnVWtKTlV0Y24tZ2FNaDc2c0h4T25wSXFtZzJjUDhLWlpwSjZMS0l5M3V3RGhyeVNfVHdESjQ0V1NpSEo5RkowTV9qVHhVRldzaFFvOGNSVFFDcll4V1VHcWw0LVZI?oc=5",
+      "pubDate": "2026-12-19T17:34:00Z",
+      "date": "2026-12-19T17:34:00Z",
+      "summary": "Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του ΤΑ ΝΕΑ Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του ΤΑ ΝΕΑ",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του - ΤΑ ΝΕΑ",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdU1vaXB1VXJaSTdFcmcwb1JzMmpkWldJSFM2S0hzejhSWnlCUjZpNGRRR3lkUEpLc2ZLTXBvUkNhTGZnVWtKTlV0Y24tZ2FNaDc2c0h4T25wSXFtZzJjUDhLWlpwSjZMS0l5M3V3RGhyeVNfVHdESjQ0V1NpSEo5RkowTV9qVHhVRldzaFFvOGNSVFFDcll4V1VHcWw0LVZI?oc=5",
-      "pubDate": "2026-12-19T17:34:00Z",
-      "date": "2026-12-19T17:34:00Z",
-      "summary": "Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του ΤΑ ΝΕΑ Παναθηναϊκός: Οστικό οίδημα στο αριστερό γόνατο για τον Γκέρσον Γιαμπουσέλε μετά τον τραυματισμό του ΤΑ ΝΕΑ",
+      "title": "Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ - Taxydromos",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3g3ODhyWEgwbndnUlI2MkYydzNfUGIya0VGZ2U3b3UzNjFsVzJnNkJZMFBzZ3k5T0JETE9EWFFTOVlKaTdtbG93SjUzMkdiSWhrcVAzVlNGU2paLXZqUG13VGNFU3hWR2M2LUJ2bjBtRzN1ME1ERTlnc2tIUHMzOVN0ZnprdmIxUWYzSmFXSzkzOU1wQ0R5SHpURmROTGgycUtRZEV2ZHFUZUdOWTMtU3M3V0hBYjctdWhJRUtsUkFtTjJjNkg2NktoYVJGNlU3b2FuSUVmU0xKc3BYaGc?oc=5",
+      "pubDate": "2026-12-19T13:33:09Z",
+      "date": "2026-12-19T13:33:09Z",
+      "summary": "Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ Taxydromos Επιθετική ανακοίνωση της ΚΑΕ Παναθηναϊκός κατά Δελημπαλταδάκη-Τι απαντά ο υποψήφιος πρόεδρος της ΕΟΚ Taxydromos",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1622,33 +1611,33 @@
       "image": ""
     },
     {
-      "title": "Αντίπαλοι μόνο στο γήπεδο: Οι παίκτες του Παναθηναϊκού έσπευσαν να συμπαρασταθούν στον τραυματία Ατανάσοφ του Ολυμπιακού - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDhBNW5WWU5wSGRKcFFZRTJ6Zi1Iem93U2R4SFhySEdhVzFUUW1HT1ZGUzFBbWpPVmZsMTJfT1N5Y2dfY3Nta0tObnlwWmtRUVN2NFBMM2NRcEF5RmNGTjJNOTN1dzU3U3hhM09ic0JQeEpKMGMwenFicjMxaDdwUHZLVURkdThOSUt1ZUdaZ1Fzc3VnY0dQbmdIYU1zdUFLOW1GT1Z6TzBlMlAtb2lMalpGVHVoZG5DMjdGb2psVE84cVRKTTZPLWphRGlwTmfSAccBQVVfeXFMT3hlaWpQSnNYa2Z0bmFJWE80VVdISlBxcXhiRkpDYnpQdW1TNXE2ODhXZHRDdkNhZmpERlhKX3U4cWdMVHVjMGc5MXhhTzhUYTB6eGpoVGFjcWQxVkpqVkJXQ3dwcU0yd0laQ2NLLUIzZjhRNk9hUVZhVHZYbjMxcDVCOXNKUUNsM1hNQV91RlAwYkN2WjA5bGZkMlM0TWtBLVVhNW44dGpMWkVhQVR3SXJ5WVM0eE43OUJJSjVoV2tCYjc4NlRrOA?oc=5",
-      "pubDate": "2026-12-16T18:22:00Z",
-      "date": "2026-12-16T18:22:00Z",
-      "summary": "Αντίπαλοι μόνο στο γήπεδο: Οι παίκτες του Παναθηναϊκού έσπευσαν να συμπαρασταθούν στον τραυματία Ατανάσοφ του Ολυμπιακού bwinΣΠΟΡ FM 94.6 Αντίπαλοι μόνο στο γήπεδο: Οι παίκτες του Παναθηναϊκού έσπευσαν να συμπαρασταθούν στον τραυματία Ατανάσοφ του Ολυμπιακού bwinΣΠΟΡ FM 94.6",
+      "title": "Allwyn WBL1: Άνετες και εντυπωσιακές νίκες για Παναθηναϊκό και Αθηναϊκό - Βαριά ήττα του ΠΑΟΚ στην Καβάλα! - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1E2YWxYOHlIVDdOQ21JNEdZelQwQkdXMGZjYU5RRDM0TnN6cWpsU0otTnQ2TmxvZ2N2TWV4dXZXU2JOMnhTaC1TVkd2X0VsQnBKeXlkcVQxaV9scE81M21WNDFpVm51cVFtVldreVRtcGkxV1JndlZQc19xUjY1NDZLU1pLR0Fzcm1fTTRrY3drOE5kWk9hU096WFdBb2RWczVUVlU2bllHTm8yQ0Z1MmstaDQ1Y3BxWTN4ejBINUZTUndJamNMUNIBwAFBVV95cUxOUXVWRkFoSzBIUjJPMHl5SXpsSXFPNVUtYk8ycjBLTEpLYW9yTVhiY3VGelJlcnJWQmRPdHJVYzBVelFRREJGUFktcW0xRWhpSUFtTkFhc2piWlkxREF3LWJPQlBPTmV6OGZpdmdwVFhRNHc1SXpiTFlteDQ5Y1hNN2ExejIxSl9MQ2x3WjhhLVRqUjNMRjBRcXBISUw3UjJGMUgyeVMyU3RKMjR4cWp6Uy1mRnFZdjhIZWtOQWZBSkE?oc=5",
+      "pubDate": "2026-12-19T17:03:00Z",
+      "date": "2026-12-19T17:03:00Z",
+      "summary": "Allwyn WBL1: Άνετες και εντυπωσιακές νίκες για Παναθηναϊκό και Αθηναϊκό - Βαριά ήττα του ΠΑΟΚ στην Καβάλα! bwinΣΠΟΡ FM 94.6 Allwyn WBL1: Άνετες και εντυπωσιακές νίκες για Παναθηναϊκό και Αθηναϊκό - Βαριά ήττα του ΠΑΟΚ στην Καβάλα! bwinΣΠΟΡ FM 94.6",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Βόλεϊ Γυναικών: Εύκολη νίκη του Παναθηναϊκού με 3-1 απέναντι στην Ελπίδα Αμπελοκήπων - Onsports",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTlRBS3dCNDlnYlo2YS1hczBCZGk4S1VacExoVkRFdFZvRXBMbG9ZSmlZTXUxdmdVeWRRMVY4amNFN0VvdDBRbXZmWTVpTElNbVQ2YWFTSlhHcGJGQ24xMmplTVFJMmhRNERFeDV3MW5jSDNadmZOVWZGaFBSbjRkNndfeGZ1TkdyNGxkVXpNMlBiMGNZMzhxazhJMlQyT3VwT3hUYWZJVnVLamh2VTg2c0FNTDRrM2p3ck0wYWdtY3I4LWs?oc=5",
+      "pubDate": "2026-12-19T17:57:17Z",
+      "date": "2026-12-19T17:57:17Z",
+      "summary": "Βόλεϊ Γυναικών: Εύκολη νίκη του Παναθηναϊκού με 3-1 απέναντι στην Ελπίδα Αμπελοκήπων Onsports Βόλεϊ Γυναικών: Εύκολη νίκη του Παναθηναϊκού με 3-1 απέναντι στην Ελπίδα Αμπελοκήπων Onsports",
       "source": "Google News Βόλεϊ",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWstdHJ3Z2JpTnBWTjZDNlVvUmtkZUUtdE8tS2IzazBzM1F6RF9sVDljdHpCcE4tNngyX3NDVWhRc1J6WUgtUy13ZVFSR0tHbGc1TzM0SUZndmxpT3pKOWxzTmVfeExSa1ozb1JBam5xWmhWRjE0T1BRTjFNd3dfTFFWNXNXODJXY0xpZEJOM2Y3ZjA4WDVrSkk1b2ZIcDNrd3hDemFDZGtIUTlzalE?oc=5",
-      "pubDate": "2026-11-29T08:00:00Z",
-      "date": "2026-11-29T08:00:00Z",
-      "summary": "Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) Gazzetta.gr Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) Gazzetta.gr",
-      "source": "Google News Βόλεϊ",
-      "color": "#4285f4",
-      "sport": "other",
-      "image": ""
-    },
-    {
-      "title": "Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» - ertnews.gr",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXQwSDUxV242THlfNVpyT3hPUnJSNFhZR2p3SGpJVU9ZRkUta0tOTmZfUHBaZnZoRjZ5LUdGakRkZjN0VHdZb3NRLXFRWDVFSVE0blVPekE2cWE0Z0RiYTFrVEhPUlk4ZkRmUUVTdTBteWMxZ0Vzc3hFVUJPbkJ1TzBITnJIb1o3aGpsYlBLWDBBcjRWdVBlLUduVWEzSWs2SHB4NFZlX20xeFlRU2VYaElBUm5VUUxEXzZGWDlUNEJJdmNuWEtGQzNHONIB0AFBVV95cUxNOEFhOUtSRzZqX2JPVERaZldvOUE3MmRvMTZ0OXFMMDk5ZXpzUFdNX1Ytaml2WG1hOUh6TnpkVTNtU2FTLWtjRTQ3NjJwUVlDZHVfaE9nSnI5SG91eGVtZnZOOVk3eENTVW14RDJoTTU5V28wbDlpNlljamlYSEJ0amNMY3oxUEpLZDhYb2E1bUpWazFMQlZ1UkExWUdocFRaOGRKbjhQV2hEMjlFZlBwNEVLU21saTBMY0NDa0VvbUxwOXFKRU1CWUMzbVd0UWlv?oc=5",
-      "pubDate": "2026-12-16T19:19:00Z",
-      "date": "2026-12-16T19:19:00Z",
-      "summary": "Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» ertnews.gr Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» ertnews.gr",
+      "title": "ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEpkS1M2aHJxdU1oOW5YTURMWmJFT3VLelQtNVBDT1VyUDNQN21SYTQ1azY3TVoxejZrSl9JdmM4TENjTjZxTS1XNEo5M0ljYnM4ZlFaY0RFS2tLOTRPZlF2V1lOdHY5RkVCcEJJVFZmSGM0ZFhsVlFCOFMtOTVLNGV1WE5maWF0RWQ3T2ZsYVNyckxiYkhyYUJPQkYzNFJTSzU0?oc=5",
+      "pubDate": "2026-12-12T19:01:39Z",
+      "date": "2026-12-12T19:01:39Z",
+      "summary": "ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League Gazzetta.gr ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League Gazzetta.gr",
       "source": "Google News Βόλεϊ",
       "color": "#4285f4",
       "sport": "other",
@@ -1677,11 +1666,22 @@
       "image": ""
     },
     {
-      "title": "ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEpkS1M2aHJxdU1oOW5YTURMWmJFT3VLelQtNVBDT1VyUDNQN21SYTQ1azY3TVoxejZrSl9JdmM4TENjTjZxTS1XNEo5M0ljYnM4ZlFaY0RFS2tLOTRPZlF2V1lOdHY5RkVCcEJJVFZmSGM0ZFhsVlFCOFMtOTVLNGV1WE5maWF0RWQ3T2ZsYVNyckxiYkhyYUJPQkYzNFJTSzU0?oc=5",
-      "pubDate": "2026-12-12T19:01:39Z",
-      "date": "2026-12-12T19:01:39Z",
-      "summary": "ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League Gazzetta.gr ΠΑΟΚ - Παναθηναϊκός Live 12-12-2026 | Novibet Volley League Gazzetta.gr",
+      "title": "Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» - ertnews.gr",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSXQwSDUxV242THlfNVpyT3hPUnJSNFhZR2p3SGpJVU9ZRkUta0tOTmZfUHBaZnZoRjZ5LUdGakRkZjN0VHdZb3NRLXFRWDVFSVE0blVPekE2cWE0Z0RiYTFrVEhPUlk4ZkRmUUVTdTBteWMxZ0Vzc3hFVUJPbkJ1TzBITnJIb1o3aGpsYlBLWDBBcjRWdVBlLUduVWEzSWs2SHB4NFZlX20xeFlRU2VYaElBUm5VUUxEXzZGWDlUNEJJdmNuWEtGQzNHONIB0AFBVV95cUxNOEFhOUtSRzZqX2JPVERaZldvOUE3MmRvMTZ0OXFMMDk5ZXpzUFdNX1Ytaml2WG1hOUh6TnpkVTNtU2FTLWtjRTQ3NjJwUVlDZHVfaE9nSnI5SG91eGVtZnZOOVk3eENTVW14RDJoTTU5V28wbDlpNlljamlYSEJ0amNMY3oxUEpLZDhYb2E1bUpWazFMQlZ1UkExWUdocFRaOGRKbjhQV2hEMjlFZlBwNEVLU21saTBMY0NDa0VvbUxwOXFKRU1CWUMzbVd0UWlv?oc=5",
+      "pubDate": "2026-12-16T19:19:00Z",
+      "date": "2026-12-16T19:19:00Z",
+      "summary": "Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» ertnews.gr Δείτε τα highlights του α΄ τελικού βόλεϊ Παναθηναϊκός-Ολυπιακός για το League Cup «Νίκος Σαμαράς» ertnews.gr",
+      "source": "Google News Βόλεϊ",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWstdHJ3Z2JpTnBWTjZDNlVvUmtkZUUtdE8tS2IzazBzM1F6RF9sVDljdHpCcE4tNngyX3NDVWhRc1J6WUgtUy13ZVFSR0tHbGc1TzM0SUZndmxpT3pKOWxzTmVfeExSa1ozb1JBam5xWmhWRjE0T1BRTjFNd3dfTFFWNXNXODJXY0xpZEJOM2Y3ZjA4WDVrSkk1b2ZIcDNrd3hDemFDZGtIUTlzalE?oc=5",
+      "pubDate": "2026-11-29T08:00:00Z",
+      "date": "2026-11-29T08:00:00Z",
+      "summary": "Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) Gazzetta.gr Παναθηναϊκός (Γ) - Πανιώνιος ΓΣ (Γ) Live 29-11-2026 | A1 Volley (W) Gazzetta.gr",
       "source": "Google News Βόλεϊ",
       "color": "#4285f4",
       "sport": "other",
