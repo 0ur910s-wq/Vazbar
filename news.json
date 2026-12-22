@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T10:53:28Z",
+  "updated": "2026-12-22T11:41:11Z",
   "sources": {
     "Athletiko": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "NewsPao": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 10
+      "count": 13
     },
     "Novasports": {
       "ok": true,
-      "count": 8
+      "count": 6
     },
     "Google News Ποδόσφαιρο": {
       "ok": true,
@@ -34,8 +34,9 @@
       "count": 30
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 429 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -53,7 +54,7 @@
       "link": "https://www.athletiko.gr/posa-chrimata-prosferei-o-panathinaikos-gia-ton-tsernikof-kai-ti-zitaei-i-krasnontar-124260",
       "pubDate": null,
       "date": null,
-      "summary": "Πόσα χρήματα προσφέρει ο Παναθηναϊκός για τον Τσερνίκοφ και τι ζητάει η Κράσνονταρ Τι υποστηρίζουν στη Ρωσία αναφορικά με τις επαφές Παναθηναϊκού-Κράσνονταρ για τον Τσερνίκοφ και το «σκληρό» προφίλ του που κάνει «κλικ». πριν 52 λεπτά Κώστας Γουλής",
+      "summary": "Πόσα χρήματα προσφέρει ο Παναθηναϊκός για τον Τσερνίκοφ και τι ζητάει η Κράσνονταρ Τι υποστηρίζουν στη Ρωσία αναφορικά με τις επαφές Παναθηναϊκού-Κράσνονταρ για τον Τσερνίκοφ και το «σκληρό» προφίλ του που κάνει «κλικ». πριν 1 ώρα Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +87,7 @@
       "link": "https://www.athletiko.gr/oi-metagrafes-ton-miden-eyro-toy-nistroyp-ston-panathinaik-124164",
       "pubDate": null,
       "date": null,
-      "summary": "Οι «μεταγραφές» των μηδέν ευρώ του Νίστρουπ στον Παναθηναϊκό Ο Τζέικομπ Νίστρουπ έχει ως κύριο μέλημά του να αναβαθμίζει αγωνιστικά τους ποδοσφαιριστές που έχει ήδη στη διάθεσή του. πριν 13 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Οι «μεταγραφές» των μηδέν ευρώ του Νίστρουπ στον Παναθηναϊκό Ο Τζέικομπ Νίστρουπ έχει ως κύριο μέλημά του να αναβαθμίζει αγωνιστικά τους ποδοσφαιριστές που έχει ήδη στη διάθεσή του. πριν 14 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +98,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-apotheose-ton-nte-frai-ayto-einai-igesia-124167",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός αποθέωσε τον Ντε Φράι: «Αυτό είναι ηγεσία...» Η ΠΑΕ Παναθηναϊκός υποκλίθηκε στον Στέφαν Ντε Φράι, ο οποίος απέδειξε εμπράκτως τι σημαίνει να φοράς το περιβραχιόνιο του αρχηγού. πριν 14 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Ο Παναθηναϊκός αποθέωσε τον Ντε Φράι: «Αυτό είναι ηγεσία...» Η ΠΑΕ Παναθηναϊκός υποκλίθηκε στον Στέφαν Ντε Φράι, ο οποίος απέδειξε εμπράκτως τι σημαίνει να φοράς το περιβραχιόνιο του αρχηγού. πριν 15 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -130,7 +131,7 @@
       "link": "https://www.athletiko.gr/o-apologismos-toy-tsirivegia-oi-teleytaioi-exi-mines-itan-dyskoloi-den-epaixa-oso-tha-ithela-124143",
       "pubDate": null,
       "date": null,
-      "summary": "Ο απολογισμός του Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι, δεν έπαιξα όσο θα ήθελα» Ο Πέδρο Τσιριβέγια προχώρησε στον προσωπικό του απολογισμό για το 2026, μιλώντας με ειλικρίνεια για τον περιορισμένο χρόνο συμμετοχής του στον Παναθηναϊκό. πριν 17 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Ο απολογισμός του Τσιριβέγια: «Οι τελευταίοι έξι μήνες ήταν δύσκολοι, δεν έπαιξα όσο θα ήθελα» Ο Πέδρο Τσιριβέγια προχώρησε στον προσωπικό του απολογισμό για το 2026, μιλώντας με ειλικρίνεια για τον περιορισμένο χρόνο συμμετοχής του στον Παναθηναϊκό. πριν 18 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -163,7 +164,7 @@
       "link": "https://www.athletiko.gr/cheiroyrgithike-o-nte-frai-agonizotan-gia-ena-mina-me-spasmeno-karpo-124127",
       "pubDate": null,
       "date": null,
-      "summary": "Χειρουργήθηκε ο Ντε Φράι - Αγωνιζόταν για ένα μήνα με σπασμένο καρπό! Ο Στέφαν Ντε Φράι έβαλε τις ανάγκες του Παναθηναϊκού πάνω από τον εαυτό του, αγωνιζόμενος για έναν ολόκληρο μήνα με κάταγμα στον καρπό, προτού υποβληθεί σε επιτυχημένη χειρουργική επέμβαση. πριν 18 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Χειρουργήθηκε ο Ντε Φράι - Αγωνιζόταν για ένα μήνα με σπασμένο καρπό! Ο Στέφαν Ντε Φράι έβαλε τις ανάγκες του Παναθηναϊκού πάνω από τον εαυτό του, αγωνιζόμενος για έναν ολόκληρο μήνα με κάταγμα στον καρπό, προτού υποβληθεί σε επιτυχημένη χειρουργική επέμβαση. πριν 19 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -181,22 +182,11 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/4809602.jpg"
     },
     {
-      "title": "Το απίστευτο 8-0-0 του Παναθηναϊκού εντός έδρας με νίκες των 2+ γκολ σε κάθε αγώνα",
-      "link": "https://www.athletiko.gr/to-apisteyto-8-0-0-toy-panathinaikoy-entos-edras-me-nikes-ton-2-gkol-se-kathe-agona-123983",
-      "pubDate": null,
-      "date": null,
-      "summary": "Το απίστευτο 8-0-0 του Παναθηναϊκού εντός έδρας με νίκες των 2+ γκολ σε κάθε αγώνα Το εντυπωσιακό «8Χ8» του Παναθηναϊκού στο ΟΑΚΑ, οι νίκες με... διαφορά και τα δύο ιστορικά προηγούμενα που συνδέθηκαν με τίτλους πρωταθλητή. πριν 22 ώρες Κώστας Γουλής",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5513047.jpg"
-    },
-    {
       "title": "Την τελευταία στιγμή κρίνεται του Μπέικον ενόψει Παναθηναϊκού",
       "link": "https://www.athletiko.gr/tin-teleytaia-stigmi-krinetai-toy-mpeikon-enopsei-panathinaikoy-124269",
       "pubDate": null,
       "date": null,
-      "summary": "Την τελευταία στιγμή κρίνεται του Μπέικον ενόψει Παναθηναϊκού Αμφίβολη θεωρείται η συμμετοχή του Ντουέιν Μπέικον στον αγώνα της Dubai BC κόντρα στον Παναθηναϊκό (23/12, 18:00). πριν 42 λεπτά Χρήστος Τσάλτας",
+      "summary": "Την τελευταία στιγμή κρίνεται του Μπέικον ενόψει Παναθηναϊκού Αμφίβολη θεωρείται η συμμετοχή του Ντουέιν Μπέικον στον αγώνα της Dubai BC κόντρα στον Παναθηναϊκό (23/12, 18:00). πριν 1 ώρα Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +197,7 @@
       "link": "https://www.athletiko.gr/dubai-bc-panathinaikos-oi-diaitites-tis-anametrisis-124253",
       "pubDate": null,
       "date": null,
-      "summary": "Dubai BC - Παναθηναϊκός: Οι διαιτητές της αναμέτρησης Αυτοί θα σφυρίξουν το παιχνίδι της EuroLeague ανάμεσα σε Dubai BC και Παναθηναϊκό, το βράδυ της Τετάρτης 23 Δεκεμβρίου. πριν 1 ώρα Κωνσταντίνος Μπελιώκας",
+      "summary": "Dubai BC - Παναθηναϊκός: Οι διαιτητές της αναμέτρησης Αυτοί θα σφυρίξουν το παιχνίδι της EuroLeague ανάμεσα σε Dubai BC και Παναθηναϊκό, το βράδυ της Τετάρτης 23 Δεκεμβρίου. πριν 2 ώρες Κωνσταντίνος Μπελιώκας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +208,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-apenanti-sti-ntoympai-kai-ta-provlimata-toy-124181",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός απέναντι στη Ντουμπάι και τα προβλήματά του Ο Παναθηναϊκός βρίσκεται στο Ντουμπάι και ο Ζέλικο Ομπράντοβιτς καταστρώνει ήδη το πλάνο του για να παρουσιάσει μια ομάδα έτοιμη σε όλους τους τομείς. πριν 4 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός απέναντι στη Ντουμπάι και τα προβλήματά του Ο Παναθηναϊκός βρίσκεται στο Ντουμπάι και ο Ζέλικο Ομπράντοβιτς καταστρώνει ήδη το πλάνο του για να παρουσιάσει μια ομάδα έτοιμη σε όλους τους τομείς. πριν 5 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -229,7 +219,7 @@
       "link": "https://www.athletiko.gr/ta-ellinika-toy-choyantso-kai-to-taxidi-sto-ntoympai-mesa-apo-tin-vintage-camera-toy-panathinaikoy-video-124173",
       "pubDate": null,
       "date": null,
-      "summary": "Τα ελληνικά του Χουάντσο και το ταξίδι στο Ντουμπάι μέσα από την vintage κάμερα του Παναθηναϊκού (video) Ένα απολαυστικό βίντεο από vintage κάμερα δημοσίευσε η ΚΑΕ Παναθηναϊκός με τα ελληνικά του Χουάντσο προς τον Σλούκα να κλέβουν την παράσταση. πριν 13 ώρες Tάσος Μπαλγκάς",
+      "summary": "Τα ελληνικά του Χουάντσο και το ταξίδι στο Ντουμπάι μέσα από την vintage κάμερα του Παναθηναϊκού (video) Ένα απολαυστικό βίντεο από vintage κάμερα δημοσίευσε η ΚΑΕ Παναθηναϊκός με τα ελληνικά του Χουάντσο προς τον Σλούκα να κλέβουν την παράσταση. πριν 14 ώρες Tάσος Μπαλγκάς",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -240,7 +230,7 @@
       "link": "https://www.athletiko.gr/eftase-sto-ntoympai-o-panathinaikos-124125",
       "pubDate": null,
       "date": null,
-      "summary": "Εφτασε στο Ντουμπάι ο Παναθηναϊκός Η αποστολή του Παναθηναϊκου έφτασε το βράδυ της Δευτέρας στο Ντουμπάι ενόψει του αγώνα με την ομάδα του Τσάβι Πασκουάλ την Τετάρτη. πριν 16 ώρες Χρήστος Τσάλτας",
+      "summary": "Εφτασε στο Ντουμπάι ο Παναθηναϊκός Η αποστολή του Παναθηναϊκου έφτασε το βράδυ της Δευτέρας στο Ντουμπάι ενόψει του αγώνα με την ομάδα του Τσάβι Πασκουάλ την Τετάρτη. πριν 17 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -273,7 +263,7 @@
       "link": "https://www.athletiko.gr/omprantovits-ola-einai-kala-echoyme-ton-stocho-mprosta-mas-124036",
       "pubDate": null,
       "date": null,
-      "summary": "Ομπράντοβιτς: «Ολα είναι καλά, έχουμε τον στόχο μπροστά μας», τι είπε για την κατάσταση του Χέιζ-Ντέιβις Οι δηλώσεις του Ζέλικο Ομπράντοβιτς κατά την αποχώρηση του Παναθηναϊκού ενόψει της αναμέτρησης εναντίον της Dubai BC. πριν 23 ώρες Χρήστος Τσάλτας",
+      "summary": "Ομπράντοβιτς: «Ολα είναι καλά, έχουμε τον στόχο μπροστά μας», τι είπε για την κατάσταση του Χέιζ-Ντέιβις Οι δηλώσεις του Ζέλικο Ομπράντοβιτς κατά την αποχώρηση του Παναθηναϊκού ενόψει της αναμέτρησης εναντίον της Dubai BC. 21.12.2026 Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -284,7 +274,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-petaei-gia-ntoympai-me-ton-kosmo-sto-pleyro-toy-124028",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός πετάει για Ντουμπάϊ με τον κόσμο στο πλευρό του Σε ρυθμό Euroleague μπαίνει και πάλι ο Παναθηναϊκός που αντιμετωπίζει τη Ντουμπάϊ έχοντας τον κόσμο μαζί του. πριν 23 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός πετάει για Ντουμπάϊ με τον κόσμο στο πλευρό του Σε ρυθμό Euroleague μπαίνει και πάλι ο Παναθηναϊκός που αντιμετωπίζει τη Ντουμπάϊ έχοντας τον κόσμο μαζί του. 21.12.2026 Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -295,7 +285,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-taxideyei-sto-ntoympai-me-simo-mitogloy-kai-giorgo-sampani-124034",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός ταξιδεύει στο Ντουμπάι με Σίμο Μήτογλου και Γιώργο Σαμπάνη Ο Παναθηναϊκός ετοιμάζεται για το παιχνίδι με την Dubai BC και θα ταξιδέψει στα Ηνωμένα Αραβικά Εμιράτα, έχοντας γνωστές παρουσίες στο πλευρό του. πριν 23 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός ταξιδεύει στο Ντουμπάι με Σίμο Μήτογλου και Γιώργο Σαμπάνη Ο Παναθηναϊκός ετοιμάζεται για το παιχνίδι με την Dubai BC και θα ταξιδέψει στα Ηνωμένα Αραβικά Εμιράτα, έχοντας γνωστές παρουσίες στο πλευρό του. 21.12.2026 Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -423,17 +413,6 @@
       "image": "https://newspao.gr/wp-content/uploads/2026/12/19/panathinaikos-volei-andrwn-scaled.jpg"
     },
     {
-      "title": "Παναθηναϊκός: Τι άλλαξε μέσα σε λίγες ημέρες για τον Πελίστρι",
-      "link": "https://newspao.gr/podosfairo/800614_panathinaikos-ti-allaxe-mesa-se-liges-imeres-gia-ton-pelistri.html",
-      "pubDate": "2026-12-22T08:23:56Z",
-      "date": "2026-12-22T08:23:56Z",
-      "summary": "Ο Φακούντο Πελίστρι παρουσιάζει αισθητά βελτιωμένη εικόνα, με τον Ουρουγουανό εξτρέμ του Παναθηναϊκού να αποκτά μεγαλύτερη αυτοπεποίθηση στο παιχνίδι του. The post Παναθηναϊκός: Τι άλλαξε μέσα σε λίγες ημέρες για τον Πελίστρι appeared first on Newspao.gr . Ο Φακούντο Πελίστρι παρουσιάζει αισθητά βελτιωμένη εικόνα, με τον Ουρουγουανό εξτρέμ του Παναθηναϊκού να αποκτά μεγαλύτερη αυτοπεποίθηση στο παιχνίδι του. The post Παναθηναϊκός: Τι άλλαξε μέσα σε λίγες ημέρες για τον Πελίστρι appeared first on",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/20/pellistri-scaled.webp"
-    },
-    {
       "title": "Ντουμπάι: «Πονοκέφαλος» πριν από τον Παναθηναϊκό!",
       "link": "https://trifilara.gr/ntoubai-ponokefalos-prin-apo-ton-panathinaiko/?utm_source=rss&utm_medium=rss&utm_campaign=ntoubai-ponokefalos-prin-apo-ton-panathinaiko",
       "pubDate": "2026-12-22T10:45:08Z",
@@ -511,26 +490,15 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Τι ισχύει για την επιστροφή του Ντε Φράι μετά το χειρουργείο!",
-      "link": "https://trifilara.gr/panathinaikos-ti-ischyei-gia-tin-epistrofi-tou-nte-frai-meta-to-cheirourgeio/?utm_source=rss&utm_medium=rss&utm_campaign=panathinaikos-ti-ischyei-gia-tin-epistrofi-tou-nte-frai-meta-to-cheirourgeio",
-      "pubDate": "2026-12-21T16:17:18Z",
-      "date": "2026-12-21T16:17:18Z",
-      "summary": "Η εκτίμηση για τη διαθεσιμότητα του Ολλανδού κεντρικού αμυντικού με την επανέναρξη του πρωταθλήματος. The post Παναθηναϊκός: Τι ισχύει για την επιστροφή του Ντε Φράι μετά το χειρουργείο! appeared first on Trifilara.gr . Η εκτίμηση για τη διαθεσιμότητα του Ολλανδού κεντρικού αμυντικού με την επανέναρξη του πρωταθλήματος. The post Παναθηναϊκός: Τι ισχύει για την επιστροφή του Ντε Φράι μετά το χειρουργείο! appeared first on Trifilara.gr .",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Ασύλληπτο: Χειρουργείο για Ντε Φράι! – Έπαιζε έναν μήνα με κάταγμα στον καρπό",
-      "link": "https://trifilara.gr/asyllipto-cheirourgeio-gia-nte-frai-epaize-enan-mina-me-katagma-ston-karpo/?utm_source=rss&utm_medium=rss&utm_campaign=asyllipto-cheirourgeio-gia-nte-frai-epaize-enan-mina-me-katagma-ston-karpo",
-      "pubDate": "2026-12-21T16:12:53Z",
-      "date": "2026-12-21T16:12:53Z",
-      "summary": "Ο Ολλανδός αρχηγός του Παναθηναϊκού έσφιξε τα δόντια για να μη λείψει από τις αγωνιστικές υποχρεώσεις του «Τριφυλλιού» και υποβλήθηκε σε χειρουργική επέμβαση το πρωί της Δευτέρας. The post Ασύλληπτο: Χειρουργείο για Ντε Φράι! – Έπαιζε έναν μήνα με κάταγμα στον καρπό appeared first on Trifilara.gr . Ο Ολλανδός αρχηγός του Παναθηναϊκού έσφιξε τα δόντια για να μη λείψει από τις αγωνιστικές υποχρεώσεις του «Τριφυλλιού» και υποβλήθηκε σε χειρουργική επέμβαση το πρωί της Δευτέρας. The post Ασύλληπτο: ",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
+      "title": "Παρτίζαν: Έπλεξε το εγκώμιο του Ομπράντοβιτς για την είσοδο στο «Hall of Fame»",
+      "link": "https://www.gazzetta.gr/basketball/euroleague/2597337/partizan-eplexe-egkomio-toy-omprantobits-gia-tin-eisodo-sto-hall-fame",
+      "pubDate": "2026-12-22T11:20:20Z",
+      "date": "2026-12-22T11:20:20Z",
+      "summary": "Μετά τον Παναθηναϊκό και η Παρτίζαν έβγαλε το... καπέλο στον Ζέλιμιρ Ομπράντοβιτς για την είσοδό του στο «Hall of Fame» του 2027. Μετά τον Παναθηναϊκό και η Παρτίζαν έβγαλε το... καπέλο στον Ζέλιμιρ Ομπράντοβιτς για την είσοδό του στο «Hall of Fame» του 2027.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/partizan_3.jpg?itok=TVWTQSPl"
     },
     {
       "title": "Ντουμπάι BC - Παναθηναϊκός: Εξαιρετικά αμφίβολος ο Μπέικον",
@@ -753,22 +721,22 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/ernagomez_moaitis_xpaobcgr.jpg?itok=rpRdb4Nw"
     },
     {
-      "title": "Παπαπέτρου στο Gazz Floor: «Ο Παναθηναϊκός μπορεί να είναι η μόνη ομάδα στην Ευρώπη που μπορεί να καλύψει το κενό όποιου παίκτη λείψει»",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597042/papapetroy-sto-gazz-floor-o-panathinaikos-mporei-na-einai-i-moni",
-      "pubDate": "2026-12-21T12:00:59Z",
-      "date": "2026-12-21T12:00:59Z",
-      "summary": "Ο Ιωάννης Παπαπέτρου αναφέρθηκε στο γεμάτο και ποιοτικό ρόστερ που διαθέτει ο Παναθηναϊκός - σε βαθμό, δε, που δεν μπορεί να συγκριθεί μ' άλλο στην Ευρώπη. Ο Ιωάννης Παπαπέτρου αναφέρθηκε στο γεμάτο και ποιοτικό ρόστερ που διαθέτει ο Παναθηναϊκός - σε βαθμό, δε, που δεν μπορεί να συγκριθεί μ' άλλο στην Ευρώπη.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/papapetrou_0.jpg?itok=kw-xLAHR"
+      "title": "Αθανασίου: «Ο πιο σημαντικός Γενάρης για τον Παναθηναϊκό μετά του ’23 - Αρέσει πολύ ο Τσερνίκοφ» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVBicmdKSkhzSjMxYWNIeXFxVjB0WjZ3QjdRRzBRZzRleTA1MXZWcG44YmJJMUFnTmNmVFhpMExBNkVfMzdFdnowQ1o1MlFuaHV0MTlHMkhMenNlcWNYdFpiTFJmaG9XRFlNTWFmV1VHQXBaZUw2bExHbnZLbDFvNkt3NzVaM0w3VFNfY1ZIQlREb1BiRDVZR3haOTF5b0k3SWluMEtnRi1taVpPVkhvYlpSLW9oMXhERVp1cUlGU0lYVElDSnRFdlQzbDM4Q0hZMWVfVWY5YmlXcWVVTTlGLXFYSmNrblBpUnd1dEZ1XzHSAdsBQVVfeXFMT3pOWDFvVVJnaDJIbFBDYUJ2MUlWdnFoRkFRdmd6OTlLUzFVRjZOQnJ4QTJZZGpDOUZlLVpXcjVCOUtzZE5mWUxTUDV1UlNNcTM2U1lzcHFZRzZKN2h3WUYwc3JDQ0x0d3JCWmtJc3VSeDJ1Z1ZocGJyZllsbDUtN1ZpYXhDRnM3QVJha21BMDlBbXQ5RFN3Sno3VHJLZkFVNTNzUXl0REVTN0wyVG05eXV1eFZsTFdWNm9scEkwVFMtazVrUmYyVHJkYTNlOVhQYW5PaEhQNkZZVlE0?oc=5",
+      "pubDate": "2026-12-22T09:39:14Z",
+      "date": "2026-12-22T09:39:14Z",
+      "summary": "Αθανασίου: «Ο πιο σημαντικός Γενάρης για τον Παναθηναϊκό μετά του ’23 - Αρέσει πολύ ο Τσερνίκοφ» bwinΣΠΟΡ FM 94.6 Δεσύλλας: «Η εντυπωσιακή πρόοδος του Παναθηναϊκού και τι ισχύει με Τσέρνικοφ, Νταλ» bwinΣΠΟΡ FM 94.6 Αθανασίου στο Q&A του ΠΑΟ: «Είμαι στεναχωρημένος που δεν υπήρχε καμία κλωτσιά από τον Ηρακλή, για να έπαιρ Gazzetta.gr Νιστρουπισμός θα πει: Φέρτε Μπράιτον και Ηρακλή… Skai.gr Γκαραγκάνης: «Τα δεδομένα για 8άδα και το πλάνο Νίστρουπ» Foxbet.gr Αθανασίου: «Ο πιο σημαντικός Γενάρης για ",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
     },
     {
-      "title": "Γουίλκινς: «Τεράστιο για μένα το τρόπαιο με τον Παναθηναϊκό» (vid) - SDNA",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTThvMGxfLU9vR1lvN0R0YXZaQ1FKZVBDbGNnUGM2REl3eVJmM3dydWZaQlZIdnAtd21Ycm9MQXJrTW9CZktSRHRwekN1ZDcxQmRacDdWNTluM1JLRWV5aEs2MnZhY2p2SW5uS25ldFR6ZXh2R1NNODhDNjZLRms5UzM5MVN4UXo5QTd5aXQteVRmazhLTkg4THB6WQ?oc=5",
-      "pubDate": "2026-12-21T23:59:00Z",
-      "date": "2026-12-21T23:59:00Z",
-      "summary": "Γουίλκινς: «Τεράστιο για μένα το τρόπαιο με τον Παναθηναϊκό» (vid) SDNA Χουάντσο και Λεσόρ στο All In για τους θρύλους του Παναθηναϊκού: «Μας εμπνέουν να γράψουμε τη δική μας ιστορία»! bwinΣΠΟΡ FM 94.6 Ντομινίκ: Ο Παύλος, το Παρίσι και η συμβουλή του στους τωρινούς παίκτες του Παναθηναϊκού Eurohoops Παναθηναϊκός: Πόσο κοστίζει η επετειακή φανέλα για το ευρωπαϊκό του 1996 SPORT24 Παναθηναϊκός: Η αγκαλιά Γιαννακόπουλου-Ντομινίκ και το σουτ αλά... Κόρφας! Gazzetta.gr Γουίλκινς: «Τεράστιο για μένα τ",
+      "title": "Βόμβα: Απαγορεύτηκε η διαιτησία στον Χριστινάκη που σφύριζε Ολυμπιακός-Παναθηναϊκός! - SDNA",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGVNUzdid3Z0UHBhN0VBV0FMbGFSWjZGdjVuMmlxZktpRXI5WnFxcVEza1NZeG03MVdrMml3ak1fSjFObzFWdG9XWl9kOXBIak5DS2w5NnVtZGZaZUZ3eWxWa2hPcGZNVDkyemFVY0xUYXpzdnVhQldUcTM5VXBUalFwem1TZ1lyQWh0V3hZVllHb2MyQUZhRHhKdlRXU3o2SjBYb2h0WlZkTEh3bkoxaHdfcnlYWEt5c1Uw?oc=5",
+      "pubDate": "2026-12-22T10:50:34Z",
+      "date": "2026-12-22T10:50:34Z",
+      "summary": "Βόμβα: Απαγορεύτηκε η διαιτησία στον Χριστινάκη που σφύριζε Ολυμπιακός-Παναθηναϊκός! SDNA Νέα δικαστική εξέλιξη στο ελληνικό μπάσκετ – Απαγόρευση διαιτησίας στον Χριστινάκη https://sport.news-24.gr/ Νέα εξέλιξη στο BasketGate: Περιοριστικός όρος σε διαιτητή μετά την απολογία του Epoli.gr Λιόλιος Gate: Απαγορεύτηκε η διαιτησία στον Χριστινάκη που σφύριζε Ολυμπιακός - Παναθηναϊκός Newsbomb Βόμβα: Απαγορεύτηκε η διαιτησία στον Χριστινάκη που σφύριζε Ολυμπιακός-Παναθηναϊκός! SDNA Νέα δικαστική εξέλι",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -779,40 +747,62 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZXFyYUItSzVaQUVicGIzbHVBak1nT0hnV0tjc2k5dGRkU09NLVA5TzNYeEcySFlaZWJxc1JFXzFHb3diVS1IZXZ0TjJUWXM1ZDNwQ1M3UkFjWEpXSlpKRVpfamVmOHozdkdjbktXRWlSNVFQaEFuQkNobEFRVnBaOFNkei1lZ0pURG5EbTNDYzhtbklscjBvSUxJU3RsTXVBZG15YWR3M3BPbFZYdzVrUi1qSlFUbHNMeDNBc3dsVzRFeGw0M2E5YWRsR1E3MkhfLXQxNTk2cFMweGpUSk01T3I4NGTSAeoBQVVfeXFMUGt1LUdjbW00YXNZU2ZKQW1aZW82NW5lX1FnYS1qdnBacjZ5czhuUllGTk9BdXUyRnpUNmJwZmJzVUdjR2x0amgwTG04ZnhOZU1HQWxjYU9NWjMwWkwtRHl1cEZMVGprd1lEMVU2WTlDM0VmNWpQTURBS3RyMUQwb09QSmlWZ21lNkZ2MjZGN29fLTBOVXdqaThESWRzdlVpaTVXNmVMMDN4djdEbW1ZM2Mxemg1RFIxNVAyR1JuRmpod29sYjZNM3B2b042U2t5T2ltWHFxTjZwM0hXQnRZdU9RY2p3VHFKeXlR?oc=5",
       "pubDate": "2026-12-22T06:56:29Z",
       "date": "2026-12-22T06:56:29Z",
-      "summary": "Αθλητικές μεταδόσεις με Μπάγερν – Ολυμπιακός, Άρης – Ροστόκ, Αντβέρπ – ΑΕΚ, Ολυμπιακός – Παναθηναϊκός και Ίντερ – Λάτσιο NewsIT Οι χριστουγεννιάτικες αναμετρήσεις των «αιωνίων» στην Euroleague είναι στον bwinΣΠΟΡ FM 94,6 Skai.gr Αθλητικές μεταδόσεις: Πού θα δείτε Μπάγερν - Ολυμπιακός στην Euroleague και τις «μάχες» Άρη και ΑΕΚ iefimerida.gr Οι αθλητικές μεταδόσεις της Τρίτης (22/12) – Πού θα δείτε την ευρωπαϊκή εκτός έδρας μάχη του Ολυμπιακού με ENIKOS Αθλητικές μεταδόσεις σήμερα: Tο Gazz Floor,",
+      "summary": "Αθλητικές μεταδόσεις με Μπάγερν – Ολυμπιακός, Άρης – Ροστόκ, Αντβέρπ – ΑΕΚ, Ολυμπιακός – Παναθηναϊκός και Ίντερ – Λάτσιο NewsIT Αθλητικές μεταδόσεις: Πού θα δείτε Μπάγερν - Ολυμπιακός στην Euroleague και τις «μάχες» Άρη και ΑΕΚ iefimerida.gr Οι αθλητικές μεταδόσεις της Τρίτης (22/12) – Πού θα δείτε την ευρωπαϊκή εκτός έδρας μάχη του Ολυμπιακού με ENIKOS Οι αθλητικές μεταδόσεις της ημέρας (22/12): Δράση με EuroLeague και EuroCup ΤΑ ΝΕΑ Αθλητικές μεταδόσεις σήμερα: Tο Gazz Floor, οι Galacticos, το",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Ολυμπιακός - Παναθηναϊκός: Τι αποτέλεσμα θέλουν για την κατάκτηση του Novibet League Cup - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSDl5Rkp6QjhCSW5HQi1QaG1qamlReHJRWlZUZnFxR1dOYzVvQWZRMmZqVURTV1pnUDBBeUt1NzUzckRGNjdUekNkZmptbTFGaW84dmVwQlBXR3NRdDRnWmU3cmZ0TnVUeDA3bDFXRlREWWRGUGMyVkZxU0hqc0xKZTRuT3lIamFuMGRlWVRGNmY1cEhNUUxPN3FtY1VoNUpyN2RVLVpodHZwb0tzZXdXU3pENXctWDBLWV9VOWhWZ9IBxAFBVV95cUxPR3ZOc0Jwbm1xQlpUMXlkZ2cwZGNmdzJ1WUlrRm9oeW5wVzdFX3N4SGdDQ0piWVhPM0UyaC1GUlh6TVRsUTZGSnRoTkwxTk9jVmRoSmVFZDhsU1dlT2IwSXZOdElPWENISDZGTEV2SjNRTlR3T0l6YTFhbTVCX0ZUNTJnUUlSLWVDZU1hOEo1aHkzVHJoNFZmV0NMNXVZNl9rMWNzZnhIZnVEcF94Qm9sX19qQkh1cUVHMUdTX0hldm5LSm5X?oc=5",
-      "pubDate": "2026-12-22T08:48:30Z",
-      "date": "2026-12-22T08:48:30Z",
-      "summary": "Ολυμπιακός - Παναθηναϊκός: Τι αποτέλεσμα θέλουν για την κατάκτηση του Novibet League Cup Gazzetta.gr Έτοιμος για τον δεύτερο τελικό του Novibet League Cup \"Νίκος Σαμαράς\" ο Ολυμπιακός ONEX Olympiacos SFP Αφεντικό στο Μετς! – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Βόλεϊ: Ο Παναθηναϊκός εκμεταλλεύτηκε τον τραυματισμό του Ατανάσοφ κι έκανε το πρώτο βήμα για το Λιγκ Καπ η ναυτεμπορικη Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός bwinΣΠΟ",
+      "title": "Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREFSMkt0VjdyckdQMkEyRW10alY5TGlnMURFbmcxd0llUENPd1pnVkdYOVc3QS1OVWxvcXBfSUtfVlRrQzJfeWxLbXVNNlByMVRlaWtWZlZLYzF3QVFOb1NjaHJ1ZDRNTTNFblJucmJaRkdzaHNHRk1tVW04MDFBTVRqWG9wS3FwVGViV1dFbmZuTnE5VXYyemphMU91QUJDcXJVUlJaeHl1blJTcEJ3WUYtTzY0Snc0dFdQVWxsWdIBtwFBVV95cUxONW1JelNVVkpqRnNSU0E0R3ZqRVNyS296QVp2Zks0NlFaTWVKbEpUeGcwcTc3QmpYeHBNSDdJd0s4Y3BpdjZFWlBsVl9JdnJWTnNKNVFRU3dPQ01wN1lMenBFUjNpUnpySG53bEVGcnJndTdvNGg5SzhrWDhMeEYydzE5Z2VLMkJyeHBfRkpIWk1udUtjUERYb2ktdWRxbW9FTXpWeXpJMEpVNWhSY1B3c3dscUU4Nms?oc=5",
+      "pubDate": "2026-12-22T06:30:00Z",
+      "date": "2026-12-22T06:30:00Z",
+      "summary": "Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Ολυμπιακός – Παναθηναϊκός: Πού θα δείτε τον 2ο τελικό του Novibet League Cup “Νίκος Σαμαράς” ο οποίος θα κρίνει και τον τίτλο ανάμεσα στους δύο αιώνιους SPORT24 Ολυμπιακός - Παναθηναϊκός: Τι αποτέλεσμα θέλουν για την κατάκτηση του Novibet League Cup Gazzetta.gr Ολυμπιακός - Παναθηναϊκός Προγνωστικά & Ανάλυση (22/12/2026) www.novibet.gr Βόλεϊ: Ο Παναθηναϊκός εκμεταλλεύτηκε τον",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Αναχώρησε με τέσσερις απουσίες για το Ντουμπάι - News 24/7",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEZTY3F4TFQySU42WFkwTjUxTFBORUVlZ0oxZlBXSkM5ODh5WjNLa0RkdXgtU3BmYTFlOEItUDNNZ0VlcUpsMnJPWl91NjNJOGIwcTB6WUNRcGxGUm5TbHNnNThLWlc3bjB2c1JhajdUZk1iaWN5REhtOWRKOU1pUGlJNm9MY043UEoyVWtMWnp5ME1NbkxrMFFB0gGfAUFVX3lxTFB0QzYtVW5famhfUHN0bzlNSUtaQlpzeVZiZ1VKUmpfbmxrQjBSN1NGRVAwRGtkXzNFdDFEajdfWGZrUVVTU1hRZE83d2VXdTRnRTh4Y2l1dnZUN19OTHBIbU1KZDFpaEZmek50MnlITUNOMDB0UERIVmwwZk1IUjFWZk9FTFlWcGVTV0lTNjBtenVyblZNVVJHUDBxSzJzWQ?oc=5",
-      "pubDate": "2026-12-21T11:54:00Z",
-      "date": "2026-12-21T11:54:00Z",
-      "summary": "Παναθηναϊκός: Αναχώρησε με τέσσερις απουσίες για το Ντουμπάι News 24/7 Οι διαιτητές στo Ντουμπάι BC - Παναθηναϊκός Μακεδονικό Πρακτορείο Ειδήσεων Πετρίδης: «Απαιτητικό το παιχνίδι του Παναθηναϊκού στο Ντουμπάι κι έρχεται 15ήμερο… φωτιά» bwinΣΠΟΡ FM 94.6 H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική SPORT24 Ομπράντοβιτς για Ντουμπάι: Να μειώσουμε τα λάθη μας Alpha TV Παναθηναϊκός: Αναχώρησε με τέσσερις απουσίες για το Ντουμπάι News 24/7 Οι διαιτητές στo Ντουμπάι BC - Π",
+      "title": "Χουάντσο και Λεσόρ στο All In για τους θρύλους του Παναθηναϊκού: «Μας εμπνέουν να γράψουμε τη δική μας ιστορία»! - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYXZwRm1WR2puR001X3QybGJNRG5HTkVZaEJuLVlqNFBYdndoX0FBNWRKYmlJQnNFUXM4TEczdUlMbGZYS0hpVTZMbU91clpGYzdEV2FyZU42NzdjMzNFZ2ZzaE5HOFh5WURBMjgxTXZ1Rm9vNm12cEtnaF9rdlliZzVpMjlBYkxiT1VUOXREdU1scm5OMG4xbmRXLWdURFZFQy10bGh6bll5ZFZJbHlnRkhieGtzQXhyeUHSAbIBQVVfeXFMTmtha1E1OUVXdjQ1X0RJcF95Zy14OTBfUS1sbGlaWF9wbjF3c2RNMzc5VFNnV0VuUG93cjQxT1FTblJ3STRtZWpyVF80dTdBRUQ4MEhqbUp4UElWcFp1ZlJiOTlnNU54bFZxbWl2OUdhM295d3JualdFZmpMZURjQXFmWDFtMVQ2Q0Jpa2s0bnVZc1huaDdSY0ltZEpJZzByS0Vtakh2YUs0cXJhWWFjLVI0dw?oc=5",
+      "pubDate": "2026-12-22T00:08:00Z",
+      "date": "2026-12-22T00:08:00Z",
+      "summary": "Χουάντσο και Λεσόρ στο All In για τους θρύλους του Παναθηναϊκού: «Μας εμπνέουν να γράψουμε τη δική μας ιστορία»! bwinΣΠΟΡ FM 94.6 Ντομινίκ: Ο Παύλος, το Παρίσι και η συμβουλή του στους τωρινούς παίκτες του Παναθηναϊκού Eurohoops Παναθηναϊκός: Πόσο κοστίζει η επετειακή φανέλα για το ευρωπαϊκό του 1996 SPORT24 Παναθηναϊκός: Η αγκαλιά Γιαννακόπουλου-Ντομινίκ και το σουτ αλά... Κόρφας! Gazzetta.gr Γιαννακόπουλος: «Μαζί με τον Ομπράντοβιτς, για να ξεπεράσουμε τη Ρεάλ Μαδρίτης σε ευρωπαϊκά τρόπαια» ΤΑ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Πρώτος και καλύτερος όλων ως τώρα ο Παναθηναϊκός, πηγαίνει πλέον για ένα ανάλογο 2027 - Athletiko",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOXAtTzdTczZ5OV9PYkxSY3lVWHh0Xy11RFI0SksyMzlIU3NlcHdXMzBWbWxETmhhSGptMHh4THVJUnloaThNbFZRQXZMbk5DQmRTUjZqVTE4ZV8tWTlfRjdjS3gwd2xrQkF6dV85YmVqQ2g5WDNmZUxQcG9Ddm1ZRWR6V0FXVGFwUVl6RWN6ZE4wSWR2aURUbjRlS2hHSnhnUXh4TVZaczZXYlJIQlgtVEN3aXJ4WlFx?oc=5",
-      "pubDate": "2026-12-20T22:28:00Z",
-      "date": "2026-12-20T22:28:00Z",
-      "summary": "Πρώτος και καλύτερος όλων ως τώρα ο Παναθηναϊκός, πηγαίνει πλέον για ένα ανάλογο 2027 Athletiko «Καθάρισε» στο β' μέρος ο Παναθηναϊκός Μακεδονικό Πρακτορείο Ειδήσεων Παναθηναϊκός: Έκλεισε το 2026 όπως αρμόζει σε μια ομάδα που θέλει να γίνει πρωταθλήτρια SPORT24 Η επίθεση κάνει την διαφορά Gazzetta.gr Γιορτή πριν τις γιορτές, αποθέωση Νίστρουπ και τώρα... μεταγραφές ProtoThema Πρώτος και καλύτερος όλων ως τώρα ο Παναθηναϊκός, πηγαίνει πλέον για ένα ανάλογο 2027 Athletiko «Καθάρισε» στο β' μέρος ο",
+      "title": "Όταν δεν έχει Κάνγκουα… έχει Νίστρουπ ο Παναθηναϊκός – Άλλαξε όλο το παιχνίδι με τρεις κινήσεις - Newsbeast",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZUhZVVdSODZVQWJwbEpaOXpWNGJiMmNNUHdkZl9qNloyd3loam53QWp3b3ZuWkZvUEUyVktCZHh4T01MV1RudE9aWGwzalpuOG1zRWJOWUtoaDM0WGtGRDJZTHBMSzZ6MDFDdkN0bTYzV1NUdmVTX0QyV2x6OXRpYlJHQldHRXFLc3lWMy1SMU1zaWVOa1pWZHcyd2prUnlYZUFiVUh1Y3VzLU5RSGhBQ1E2YkZ5S2tlU3lWdFBEQkptN0UwVDRoc3o1U0tXTXZGc3VIY0o1UGRzMGdv?oc=5",
+      "pubDate": "2026-12-20T21:59:15Z",
+      "date": "2026-12-20T21:59:15Z",
+      "summary": "Όταν δεν έχει Κάνγκουα… έχει Νίστρουπ ο Παναθηναϊκός – Άλλαξε όλο το παιχνίδι με τρεις κινήσεις Newsbeast «Καθάρισε» στο β' μέρος ο Παναθηναϊκός Μακεδονικό Πρακτορείο Ειδήσεων Παναθηναϊκός: Έκλεισε το 2026 όπως αρμόζει σε μια ομάδα που θέλει να γίνει πρωταθλήτρια SPORT24 Η επίθεση κάνει την διαφορά Gazzetta.gr Γιορτή πριν τις γιορτές, αποθέωση Νίστρουπ και τώρα... μεταγραφές ProtoThema Όταν δεν έχει Κάνγκουα… έχει Νίστρουπ ο Παναθηναϊκός – Άλλαξε όλο το παιχνίδι με τρεις κινήσεις Newsbeast «Καθά",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Ντουμπάι BC - Παναθηναϊκός: Εξαιρετικά αμφίβολος ο Μπέικον - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmZwY2U5NndIY2JJYmRzb0Zjd0l4U3lSVVhFWHQzcTE1Ulo4ZWFxUkVBd3lBdk5KOTJWTGQ4dlA4NURaM0x1QXdhOTltZU9FYUhXdUctUllCbHpWZnFwRmxudkNCTVV4RmNpNW54WjhIM2Eyd0JBWlJSUzlOWGZZODBmam9vbWtMazlTaXZrWTJrcUF0NEUyNEJPVV9fMUU1ckl1S3pMZk1mdWVlTG1j0gG0AUFVX3lxTE05bkYxaURyN09ZbFZZSmdsVVpKWG00MUU3N2ttdWxNSFIyc01pMlNfV09LVTVfb0VQVzNzTkRuZFlDUFk2RS1ycE1qUE1RUWN5X1EydEJlbzNMclpweDVaX2gwNEVrWmlhLUR1QUR3TjZiTUN3YThzMDFRbWZ4a0Y1eFhhbjdETWVONHRBTi1pcDJhcTl4ZmkyT01JSXdHQjNQV1Y4cTRvTEF3QkR5VDI5N1gzMg?oc=5",
+      "pubDate": "2026-12-22T10:31:14Z",
+      "date": "2026-12-22T10:31:14Z",
+      "summary": "Ντουμπάι BC - Παναθηναϊκός: Εξαιρετικά αμφίβολος ο Μπέικον Gazzetta.gr EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι SPORT24 Οι διαιτητές στo Ντουμπάι BC - Παναθηναϊκός Μακεδονικό Πρακτορείο Ειδήσεων Πετρίδης: «Απαιτητικό το παιχνίδι του Παναθηναϊκού στο Ντουμπάι κι έρχεται 15ήμερο… φωτιά» bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Τα ελληνικά του Χουάντσο και το ταξίδι για Ντουμπάι (video) Eurohoops Ντουμπάι BC - Παναθηναϊκός: Εξαιρετικά αμφίβολος ο Μπέι",
+      "source": "Google News PAO",
+      "color": "#4285f4",
+      "sport": "other",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η έκπληξη σε Πελίστρι και Φαν Ντρόνγκελεν – Το aftermovie του Τριφυλλιού - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDdiNWR0LWxnWnExNHVFbXcwQkxTVEVjb2JmYjJIak5sc2FqVWQyMms0TlFQakNDbzNrenMtXzZ6dWdNUWZHdHdrajFZZllVRmtMSGwwWnlkWVpUWEpPbS1BbFotaG1YMGdLTlFtZVB6ZHNXRXlYcS1xRjRYOVhNLU84Q25QbUxmcjhfME9rT1NjQXFreFRCTDBQZ2ZqOFRtNnpQSHhyallFRXY4amlOWm90ekkxREJubktWbHppbUcwZlNWZWpZejdvSGVvODJxekE1aUhGdHZFMnNuQ19iRNIB5gFBVV95cUxQYlpWVVUyWnJvV3plNUpNbmlINEpPQXJSd29BWWVhOUI4cW9Uc3dJcGhkZEJLOHo0M0JmXzYxLUg2cVFLb0lnSVdsZTk0MlljRzNwcmhJSjZCc3pLN0x6RGEzQTBnOHhlN3UySFNhdzREdE43M0loUFFXMlh5VWZrNEVOTV9oWGJFLVNfWGpiTFlkYi1id3QzYm9jR3BiLWtDMHMyR2xrM3NJRGk2Y3hfNjVTR1RjTEhGaU1MMnZHX0I1YUZ0MWlRcjRqcXh3MElEZFZsdWxNMThYZnhRRHdzWk13UHRIQQ?oc=5",
+      "pubDate": "2026-12-21T17:18:00Z",
+      "date": "2026-12-21T17:18:00Z",
+      "summary": "Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η έκπληξη σε Πελίστρι και Φαν Ντρόνγκελεν – Το aftermovie του Τριφυλλιού SPORT24 Παναθηναϊκός: Αποθέωση Φρανκ για Νίστρουπ, τον έχρισε ως τον επόμενο Δανό προπονητή στην Premier League SPORT24 Παναθηναϊκός: Η αποθέωση σε Νίστρουπ, Πελίστρι, Φαν Ντρόνγκελεν Gazzetta.gr Αποθέωσε Νίστρουπ ο Τόμας Φρανκ Zougla Τζέικομπ Νίστρουπ: «Μετά το πρώτο γκολ όλα έγιναν πιο εύκολα, ακόμα δεν έχουμε καταφέρει τίποτα» ΤΑ ΝΕΑ Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -823,29 +813,29 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb29ReHpYd3FjLWYzakNYak1Tcm9CcW1ybV9RU2lFc29oT2ZlTWRmSUF3WmkxMy1tcV9vMkVUZzhsNUNPcjJTMVJDR3VISW8wcjh1TUNscktrUmFVNENTLXBGYmVmd010SEFuUHQxRzRrNUZqeG81QTEzVnJXRzBCcDUybGhnY0RzeXdGd3puanVaTTBza1pDdGF2My1PU0pCQ1c5UXpoU01VQWpZWThxYkRlVDVPdVk1Umc4TTlIM1UtU2tzRm9sYlJnSlBYSjNFem9UaC0xeHNQXzdaQTRZ?oc=5",
       "pubDate": "2026-12-21T07:39:00Z",
       "date": "2026-12-21T07:39:00Z",
-      "summary": "Πόσους βαθμούς χρειάζεσαι για να πάρεις πρωτάθλημα; Τα σπασμένα κοντέρ του Παναθηναϊκού και το παράδοξο της ΑΕΚ Athletiko Παναθηναϊκός: Η σοβαρή δουλειά έφερε δίκαιη πρωτιά kathimerini Super League 1: Με νίκες συνέχισαν Παναθηναϊκός και Ολυμπιακός, «έχασε έδαφος» η ΑΕΚ μετά την ισοπαλία με τον Άρη 902 Κερδισμένοι οι «αιώνιοι», απώλεια για την ΑΕΚ | ΑΘΛΗΤΙΣΜΟΣ | ΡΙΖΟΣΠΑΣΤΗΣ ριζοσπαστης Βαθμολογία: Ο Παναθηναϊκός απομακρύνθηκε από την ΑΕΚ, που πάει με έξτρα πίεση στο ντέρμπι με τον Ολυμπιακό Skai.",
+      "summary": "Πόσους βαθμούς χρειάζεσαι για να πάρεις πρωτάθλημα; Τα σπασμένα κοντέρ του Παναθηναϊκού και το παράδοξο της ΑΕΚ Athletiko 22/12/2026 - Σελ. 26 - ΑΘΛΗΤΙΣΜΟΣ Rizospastis Παναθηναϊκός: Η σοβαρή δουλειά έφερε δίκαιη πρωτιά kathimerini Super League 1: Με νίκες συνέχισαν Παναθηναϊκός και Ολυμπιακός, «έχασε έδαφος» η ΑΕΚ μετά την ισοπαλία με τον Άρη 902 Γκέλα η ΑΕΚ, 0-0 με τον Άρη και -9 από την κορυφή, ο Παναθηναϊκός 3-1 τον Ηρακλή, ο Ολυμπιακός 4-0 τον Παναιτωλικό, ο ΟΦΗ 1-0 την Καλαμάτα, όλα τα γκολ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός, μεταγραφές: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJ6OFZUUm1fSl9OeWlTcTlSdXBFTWRueEZfelRwSEt6RjIzeXRnT1g0X1owOVhYTlRKR3NHMFlGenlxTk1vNVVZdXVSSWFkalIxSDRuRVNZZll5N09WaTI5ZmFIR2liUzd6Ym9pM0IzeEhNMHpzMXNoQnZURkplcXNIRGg5MVVNam5FN0ZrOE9rblYteDdrX1JlU2swNmp1dzB5a0REdWc1djlfTExr0gG0AUFVX3lxTE9Nb3RQUVp3clowa215N0pISjRib1pVWTBMM18yclJ1OENRZG9CaHlIYUU2aGUwSkI0MGE3NWxJNFd1Y25aRG1TYWRNNkw3bEhKbEtNdUpvc0ZMUmlmalZwRHBsNV91THZEUmZDUXY3dy00dnNmVTVVRjlSU3NwLVFQSFhiTXh2RnBYMEx4cXZKOWk4QlRmaGJCLVd3N3dQb0dpRVA3MkZ3RGJ6ZUtLeE1VZWh0SA?oc=5",
-      "pubDate": "2026-12-21T17:15:00Z",
-      "date": "2026-12-21T17:15:00Z",
-      "summary": "Παναθηναϊκός, μεταγραφές: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ SPORT24 Παναθηναϊκός, μεταγραφές: Τα τέσσερα προφίλ που ψάχνει το τριφύλλι για τον Ιανουάριο SPORT24 O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ Gazzetta.gr Ο εξτρέμ που ξεχώρισε ο Παναθηναϊκός, ο Έλληνας αντι-Ντόρσεϊ στον Ολυμπιακό και οι αλήθειες του Ματσάρι Newsbeast Παναθηναϊκός: Το μεταγραφικό μυστικό του Νίστρουπ τον Ιανουάριο bwinΣΠΟΡ FM 94.6 Παναθηναϊκός, μεταγραφές: Κίνηση των πρα",
+      "title": "O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlRGcF9MUVVkMmdLYVVUMW45NExaSEFGSFlaN0gwVlJBWXdQWDNHS1BVUThfc01EN191TVhSQ2ZOUmVYYXMySzRpVmptdWxQLWtHTzNGTGppbXhNYWNSRFlhZXZPenlfemg0YXFmcGo5UzRTTkpFMFBNRUswa1VVd0NCLW1XcjRQRUJGVnd2WWdtTDB6eVRmZkNZNHFDMDFJZXVvQkJaMG5yZjBSUF9tVkZpT1hJWHZIT0xaNTZn0gHDAUFVX3lxTE9NSTVqZi1HeGJDZW4xWnZyTXVDTUc1a1N1V2dBM25CVGtYT00tdXBDRWJrdnpIdm9CUUtRcVpJV1N3ZGQyTHItRVFpVGNqbmctdlNQM0hGQlJXbktiZkVwU3RmTTFNX1lvOG9jNUt2QmpaRWpKYlhNSEt6enhUNlZiVXFxdUtfZFZoUWVpTENuVzhXNFduTi1oekNsMFE0OHVva0oxd0hnUFA1LVM3QzZQTnFrQzhmSHF6UnloRXdfNmlfWQ?oc=5",
+      "pubDate": "2026-12-21T22:07:57Z",
+      "date": "2026-12-21T22:07:57Z",
+      "summary": "O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ Gazzetta.gr Παναθηναϊκός, μεταγραφές: Τα τέσσερα προφίλ που ψάχνει το τριφύλλι για τον Ιανουάριο SPORT24 Ο εξτρέμ που ξεχώρισε ο Παναθηναϊκός, ο Έλληνας αντι-Ντόρσεϊ στον Ολυμπιακό και οι αλήθειες του Ματσάρι Newsbeast Παναθηναϊκός: Στο μεταγραφικό στόχαστρο ο Πέτερ Νόσα Νταλ Aftodioikisi.gr Παναθηναϊκός: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ kerkida O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
       "image": ""
     },
     {
-      "title": "ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY0kwUmtxT2h4UzhsVFU3SW1rMi1fNF9RS3ItRkxkb3hJQXhJdm1VaW8tQS0zdXFIWTAtbXlhSFQtWGFDM0NldE5mVElDck5WUHhEc201SnlWUTJzMHBtZndKVk1aUVpnMG0yQW1fOUx1Uk10Y1dPQzR1SkNGbGsyODNPMjZ4dndzSU1mdDVZRDRaSzlzZlpoVW9sbkpHSU9NMTVfT2FiRkdmdGRTLVJ4TnV5a0Y5RFNyTGQxYmVGVkdpd1Nrd2liOGE5d2ppeWJ6Y0xHczY2c3FZVVN2Mk1mRlR3WTJ1WEdoLWMtRF9NUW1IRDV6c0xKTkRvUjFIZw?oc=5",
-      "pubDate": "2026-12-21T20:01:52Z",
-      "date": "2026-12-21T20:01:52Z",
-      "summary": "ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! Novasports Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού SPORT24 Mεξικανικό «κανόνι» στο ραντάρ ΑΕΚ και ΠΑΟ Zougla Μεξικανικά σενάρια συνδέουν τον Αλί Άβιλα με ΑΕΚ και Παναθηναϊκό Gazzetta.gr Μετά τον Ολυμπιακό, μπαίνουν στο κάδρο ΑΕΚ και Παναθηναϊκός: Ο Μεξικανός φορ που κάνει θόρυβο! ΣΠΟΡ FM 94.6 ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλ",
+      "title": "Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVVybEgzRkREXzNRby11aDBTaGNDV01lR2NJbHNMVzBBZkpFSG5mb3Z6eGlQLXNKRWR1ajRFYlRGU28xMmNjUkgzNkdZZHFNM3g4WjY4d2oxbnR1a3YxRVYzUkRURjhKcEJwbzVRaU8xMFlJczFTY3JXWVM3Y0tPSEZiYWtZbXpTQlhWdFlTRGFnTXVlLWd2Z05ETlJwckNaTjlteW9UeVd0YmvSAbABQVVfeXFMTUhuVTFnU2doUGQtS1JiWW93bU5PY2ZKZk5JM0t3UXF4ckVvQmkwZ2NhODdpeUpzZFFKVzRqQnpKTUNDMkVhZ05zYnRmOGJvZjBSNld1R3RYY0NpejQ1UURqTl9ZMUNBa0JGbkhfbHNja0xzQlQ0akxZZHF1bkFvQkJoMmVJNVdjSWNFQzRwY2dBbS1HU2dvWTJWSUFOZVZZYkhhTG5lRE5lRFd0amlGT0s?oc=5",
+      "pubDate": "2026-12-22T06:08:00Z",
+      "date": "2026-12-22T06:08:00Z",
+      "summary": "Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού SPORT24 ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! Novasports Mεξικανικό «κανόνι» στο ραντάρ ΑΕΚ και ΠΑΟ Zougla Μεξικανικά σενάρια συνδέουν τον Αλί Άβιλα με ΑΕΚ και Παναθηναϊκό Gazzetta.gr «Παναθηναϊκός για Άβιλα» – Η ρήτρα των 7,5 εκατ. ευρώ https://sport.news-24.gr/ Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού SPORT24 ΑΕΚ και Παναθηναϊκ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -856,7 +846,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRDlTbHFkX1hXYlhEUFpXcnZyaTNfQTl1Nmx6SGlKUF9TQW4zaUJnZkVOcjJlSGNSUi1iT1NiOTVWSFVPRWk2SHJfWU1LbXVsX2N5QlI3SWcyLTgyQkRRVDl2MTJ0MlhfRTRLV1lFbXFvMlFIM1FwT1kyajZtWGFleU9kbHIyYUltX1ZTN1VkM080Y0FsdWQxS1dmVkJhem5XWkg4dzZNMHpBR1XSAbABQVVfeXFMUEZEWkxMLUZ5X0pTU2JKa3laa2tyTWkxY0ZKbHhRdnJUWmVFZ2t5blFKZzZLVXNJMzJSN3dMYUk2Q2dYTGlWdFREMnR2SVFnWVd4SUtTaDg5TE1TVUFwSThOalh6NWRfQUp6cjA5YW85a2VWYi1NWjRUb3V6WFdodnRLXzJfc2hGbHAxR3QtbmoxUUMxSFhKS3d2MXRkaWdxQTZqSng0LUlKakpGNFY1WUM?oc=5",
       "pubDate": "2026-12-21T16:12:00Z",
       "date": "2026-12-21T16:12:00Z",
-      "summary": "Παναθηναϊκός: Χειρουργήθηκε στον καρπό ο Ντε Φράι, έπαιζε για έναν μήνα με σπασμένο καρπό SPORT24 Η ανάρτηση του Παναθηναϊκού για τον Ντε Φράι Alpha TV Υποβλήθηκε σε επέμβαση στον καρπό ο Ντε Φράι Μακεδονικό Πρακτορείο Ειδήσεων Ντε Φράι: Μπήκε στο χειρουργείο για τον καρπό ο Ολλανδός στόπερ Gazzetta.gr Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Χειρουργήθηκε στον καρπό ο Ντε Φράι, έπαιζε για έναν μήνα με σπασμένο καρπό SPORT24 Η αν",
+      "summary": "Παναθηναϊκός: Χειρουργήθηκε στον καρπό ο Ντε Φράι, έπαιζε για έναν μήνα με σπασμένο καρπό SPORT24 Παναθηναϊκός: Το αποθεωτικό post του Τριφυλλιού προς τον ηγέτη Στέφαν Ντε Φράι SPORT24 Υποβλήθηκε σε επέμβαση στον καρπό ο Ντε Φράι Μακεδονικό Πρακτορείο Ειδήσεων Η ανάρτηση του Παναθηναϊκού για τον Ντε Φράι Alpha TV Ντε Φράι: Μπήκε στο χειρουργείο για τον καρπό ο Ολλανδός στόπερ Gazzetta.gr Παναθηναϊκός: Χειρουργήθηκε στον καρπό ο Ντε Φράι, έπαιζε για έναν μήνα με σπασμένο καρπό SPORT24 Παναθηναϊκό",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -872,6 +862,17 @@
       "color": "#4285f4",
       "sport": "other",
       "image": ""
+    },
+    {
+      "title": "Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό",
+      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304141/amfivolos-o-mpeikon-kontra-ston-panathinaiko/",
+      "pubDate": "2026-12-22T11:09:00Z",
+      "date": "2026-12-22T11:09:00Z",
+      "summary": "Αγωνία στην Ντουμπάι BC με τη συμμετοχή του Ντουέιν Μπέικον, ο Αμερικανός φόργουορντ ταλαιπωρείται με χτύπημα στον αστράγαλο από την αναμέτρηση με τη Βιλερμπάν και η συμμετοχή του κόντρα στον Παναθηναϊκό θα κριθεί την τελευταία στιγμή. Παράλληλα αμφίβολοι για τον Τσάβι Πασκουάλ είναι και οι Ντάβιον Μιντζ, Κλέμεν Πρέπελιτς και ΜακΚίνλεϊ Ράιτ. Δεδομένη είναι η απουσία του Μαμαντού Τζαϊτέ, ο οποίος βρίσκεται στο στάδιο αποθεραπείας μετά την ρήξη αχίλλειου τένοντα. Θυμίζουμε ότι το παιχνίδι του Πανα",
+      "source": "Novasports",
+      "color": "#7b2d8b",
+      "sport": "other",
+      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/bacon-dubai-bc.png"
     },
     {
       "title": "Αυτός ο Παναθηναϊκός αρέσει πολύ και ξανακερδίζει τον κόσμο του",
@@ -929,55 +930,11 @@
       "image": "https://www.novasports.gr/wp-content/uploads/2026/09/pellistri-1.jpg"
     },
     {
-      "title": "Παναθηναϊκός: Το μήνυμα για Ντε Φράι – «Ηγεσία είναι το παράδειγμα που δίνεις»",
-      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15303421/panathinaikos-to-minyma-gia-nte-frai-igesia-einai-to-paradeigma-pou-dineis/",
-      "pubDate": "2026-12-21T20:35:21Z",
-      "date": "2026-12-21T20:35:21Z",
-      "summary": "Τον σεβασμό και την εκτίμηση που έχει κερδίσει ο Στέφαν Ντε Φράι από την πρώτη περίοδο της παρουσίας του στον Παναθηναϊκό ανέδειξε η «πράσινη» ΠΑΕ με μία ξεχωριστή ανάρτηση στα μέσα κοινωνικής δικτύωσης. Ο έμπειρος Ολλανδός κεντρικός αμυντικός αγωνίστηκε για περίπου έναν μήνα έχοντας υποστεί κάταγμα στον καρπό, χωρίς να αφήσει την ομάδα του. Συγκεκριμένα, συμμετείχε σε οκτώ αναμετρήσεις, προκειμένου να βρίσκεται στο πλευρό των συμπαικτών του μέχρι τη διακοπή των Χριστουγέννων. Παναθηναϊκός: Χειρ",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/08/7051809.jpg"
-    },
-    {
-      "title": "Παναθηναϊκός: Vintage ματιά και χριστουγεννιάτικες ευχές στον δρόμο για το Ντουμπάι! (video)",
-      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303384/panathinaikos-vintage-matia-kai-xristougenniatikes-eyxes-ston-dromo-gia-to-ntoumpai-video/",
-      "pubDate": "2026-12-21T20:21:22Z",
-      "date": "2026-12-21T20:21:22Z",
-      "summary": "Μια διαφορετική, πιο ρετρό ματιά στο ταξίδι της αποστολής προς το Ντουμπάι πρόσφερε η ΚΑΕ Παναθηναϊκός , επιλέγοντας να απαθανατίσει τη διαδρομή από την Αθήνα με vintage κάμερα . Πέρα από τις εικόνες από το παρασκήνιο της μετακίνησης προς τα Εμιράτα , το βίντεο περιλαμβάνει και χριστουγεννιάτικες ευχές στα ελληνικά, δίνοντας έναν ζεστό και εορταστικό τόνο στην αναχώρηση των «πρασίνων». Δείτε αυτή τη δημοσίευση στο Instagram. Η δημοσίευση κοινοποιήθηκε από το χρήστη Panathinaikos BC (@paobcgr) Μι",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/fransisco.jpg"
-    },
-    {
-      "title": "ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο… Γκονζάλες του Ολυμπιακού!»",
-      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15303353/aek-kai-panathinaikos-gia-meksikano-i-ritra-ton-7-5-ekat-kai-o-gkonzales-tou-olympiakou/",
-      "pubDate": "2026-12-21T20:01:52Z",
-      "date": "2026-12-21T20:01:52Z",
-      "summary": "Ένα νέο όνομα από την αγορά του Μεξικού προστίθεται στη μεταγραφική επικαιρότητα των ΑΕΚ και Παναθηναϊκού, εν όψει της χειμερινής περιόδου. Σύμφωνα με δημοσίευμα της μεξικανικής «Récord», οι δύο ελληνικές ομάδες εξετάζουν την περίπτωση του Αλί Άβιλα , ο οποίος αγωνίζεται στην επιθετική γραμμή της Κερέταρο. Όπως αναφέρει το σχετικό ρεπορτάζ, ο Μεξικανός φορ βρίσκεται στο μεταγραφικό ραντάρ της ΑΕΚ και του Παναθηναϊκού, χωρίς όμως να έχει φτάσει μέχρι στιγμής κάποια επίσημη πρόταση στα γραφεία της",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/ali-avila.jpg"
-    },
-    {
       "title": "Παναθηναϊκός: Χτίζεται, δοκιμάζεται, αλλά προχωρά με εντυπωσιακό απολογισμό! - Novasports",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSWhkNER3c3VzdGtpaVpWMzNOSXBDMFlkTXZRVm1MSTVZN3kzYlN1ZnktbFNvSWMySVctb1A2czF0Qnh0TmFqR3llLVZhR3VQY1dXNV9WRFN2Mk43YzJFdGJydXl0QmxIZVcyek8tSDFYc0NiU0ZpYldraFEzUWhGWVFOc3VTUVBUMjNzMW83Z0g4ZGZfMnltRzNNWE1aZjMxdjdXd3MycmNXRzdDU0MxV29UbXlvUS1FbkhiZkNqYkdfQkIwbEdpTlR0R1c2UmxkVjIxZA?oc=5",
       "pubDate": "2026-12-21T16:30:00Z",
       "date": "2026-12-21T16:30:00Z",
       "summary": "Παναθηναϊκός: Χτίζεται, δοκιμάζεται, αλλά προχωρά με εντυπωσιακό απολογισμό! Novasports Παναθηναϊκός: Χτίζεται, δοκιμάζεται, αλλά προχωρά με εντυπωσιακό απολογισμό! Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVVybEgzRkREXzNRby11aDBTaGNDV01lR2NJbHNMVzBBZkpFSG5mb3Z6eGlQLXNKRWR1ajRFYlRGU28xMmNjUkgzNkdZZHFNM3g4WjY4d2oxbnR1a3YxRVYzUkRURjhKcEJwbzVRaU8xMFlJczFTY3JXWVM3Y0tPSEZiYWtZbXpTQlhWdFlTRGFnTXVlLWd2Z05ETlJwckNaTjlteW9UeVd0YmvSAbABQVVfeXFMTUhuVTFnU2doUGQtS1JiWW93bU5PY2ZKZk5JM0t3UXF4ckVvQmkwZ2NhODdpeUpzZFFKVzRqQnpKTUNDMkVhZ05zYnRmOGJvZjBSNld1R3RYY0NpejQ1UURqTl9ZMUNBa0JGbkhfbHNja0xzQlQ0akxZZHF1bkFvQkJoMmVJNVdjSWNFQzRwY2dBbS1HU2dvWTJWSUFOZVZZYkhhTG5lRE5lRFd0amlGT0s?oc=5",
-      "pubDate": "2026-12-22T06:08:00Z",
-      "date": "2026-12-22T06:08:00Z",
-      "summary": "Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού SPORT24 Παναθηναϊκός, μεταγραφές: Ο Αλί Άβιλα της Κερέταρο στο… πιάτο του τριφυλλιού SPORT24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -995,6 +952,17 @@
       "image": ""
     },
     {
+      "title": "Δεσύλλας: «Κινείται για παίκτες έτοιμους για πρωταθλητισμό ο Παναθηναϊκός, όχι για πρότζεκτ» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbXlSR0F6MDJwN1NPYVo4djZRMUpkbG4zVUVGT0JrT256bU5MTTgyRGlaTkpQVlhSbnBTSXdBTUZmckpJWVpvLXBzR25NX2FFQ1VRb2RoMnpEcWJOSU01UUFienMyVGhRMzMtWUEwbHB4T21TWmZHNk1IMG1NdDR3c0c1NWRDWlRwSERBbXRMYjZ4Tm9LVFBmV1BQLWNFeURqeGhzdF9DWE91aFhBV25ueG1WaWNVTG1YVEdKa240MWl5M2ktV2RESGtFYk10SmtsaWllekxjVFdaR1JQYTQtUXZjbmTSAc8BQVVfeXFMUE9GQ2xVdjY0SGhhQy1yeUFKcy1PTk9OY2FXUWJxUWtWQUhRd3I4V2ZCcGVPUjRrZV9sNnN0SmRDN0llMWtSTWdEdkpuQVd1R2I4OHduY2ZrS1BHdy1fUGpRS21VVkVPQzdsTHN5WDdCdTVvT2pPQ0hQN1BHUFF3UEtEZkE3cmV5cHI5d2dIZ042TjdyMHdqd21zeWZzQ1ZCd09wMHVDMEdtUk1OVHN2SG8tM1hBbGZmOGNnU2pCVEpOUkFUSTA1YkdIOElJb1BN?oc=5",
+      "pubDate": "2026-12-22T10:05:00Z",
+      "date": "2026-12-22T10:05:00Z",
+      "summary": "Δεσύλλας: «Κινείται για παίκτες έτοιμους για πρωταθλητισμό ο Παναθηναϊκός, όχι για πρότζεκτ» bwinΣΠΟΡ FM 94.6 Δεσύλλας: «Κινείται για παίκτες έτοιμους για πρωταθλητισμό ο Παναθηναϊκός, όχι για πρότζεκτ» bwinΣΠΟΡ FM 94.6",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
       "title": "Αυτός ο Παναθηναϊκός αρέσει πολύ και ξανακερδίζει τον κόσμο του - Novasports",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVV0Q3ZKOEpBUEd2Q2Y3YnlkTXdBZk9LcVloRkt0WS00OGZMTVRDczJfTWdBZ0xYUlo1ZU9XcGNrNjB2T2hVdE9Lem9mX3Z6QzY3RS1taHd3QzdFX0FXREN0SXZpVm5EZEZXU0g1bGxlVk1LZDZqTE5xSkNZb1BFN0JSYXd5aVVmb3J0YU1FdUZSUG1OM290QUk3NUZlOGFBR3VmREwtUTVVN2lMMEhPRUxiUzk0a1lBWlpVYVFyeS1pc0hhRW9nbVNR?oc=5",
       "pubDate": "2026-12-22T10:39:00Z",
@@ -1006,11 +974,11 @@
       "image": ""
     },
     {
-      "title": "Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzhZSzFYYnlpUG56aElWc0FtZEIwSEhQN3R3ZjluUWVlTXlEeThwRVFFYmw3QjgtZjRGTGdURTlWOWRBdFZXbHJvSXdiM0pJeldTYVJCUkppT01BR0JmWTN0a3VGUW9DQjlxdEZOVFhVLWF6UzBISko5WEhOdjl6czFWS05aVzZYdndwVG42T1J0aWpPYlRrTVJ3b1A2emZObWo5N1RQcUg1VDVUNlBkUzVGaV9aM1JiMVFWTk9rT1VrRHlMX1dhSlRROUtGNkHSAboBQVVfeXFMUDlDU3d2VVJLbHFLdDZUeWVUOWVpUVZnQ2JPM3JqVGVURTFpN3VXVlVQM21NMldaR2txRDNvNHlSMy1ZcVBLVVFyb3BpcDg5eW9ndFdfYmVWTVpKSHNKRW10cFdGT1ItTnNhRXZzMnRaN3dnMWlnRmVsRkNaSHhDa3o5dW52eFhUUE9QTUNRckhiSkkteE1jTm5aazlOSzZYMDd3aVEzNEVZM3dMS3E3djVqTGl2VWpVODNB?oc=5",
-      "pubDate": "2026-12-22T10:05:00Z",
-      "date": "2026-12-22T10:05:00Z",
-      "summary": "Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» bwinΣΠΟΡ FM 94.6 Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» bwinΣΠΟΡ FM 94.6",
+      "title": "Παναθηναϊκός, μεταγραφές: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEJ6OFZUUm1fSl9OeWlTcTlSdXBFTWRueEZfelRwSEt6RjIzeXRnT1g0X1owOVhYTlRKR3NHMFlGenlxTk1vNVVZdXVSSWFkalIxSDRuRVNZZll5N09WaTI5ZmFIR2liUzd6Ym9pM0IzeEhNMHpzMXNoQnZURkplcXNIRGg5MVVNam5FN0ZrOE9rblYteDdrX1JlU2swNmp1dzB5a0REdWc1djlfTExr0gG0AUFVX3lxTE9Nb3RQUVp3clowa215N0pISjRib1pVWTBMM18yclJ1OENRZG9CaHlIYUU2aGUwSkI0MGE3NWxJNFd1Y25aRG1TYWRNNkw3bEhKbEtNdUpvc0ZMUmlmalZwRHBsNV91THZEUmZDUXY3dy00dnNmVTVVRjlSU3NwLVFQSFhiTXh2RnBYMEx4cXZKOWk4QlRmaGJCLVd3N3dQb0dpRVA3MkZ3RGJ6ZUtLeE1VZWh0SA?oc=5",
+      "pubDate": "2026-12-21T17:15:00Z",
+      "date": "2026-12-21T17:15:00Z",
+      "summary": "Παναθηναϊκός, μεταγραφές: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ SPORT24 Παναθηναϊκός, μεταγραφές: Κίνηση των πρασίνων για τον Τσαρλς Σαγκό της Άρσεναλ SPORT24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1094,22 +1062,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3ZXak1nb0hUelF4Ql9mUVpGTC1jQzN3RzN3amJXWGVnUjJwMkxPXzVnc1gxSkR2bzZCbjZjLWlBTWxnYTQ0MVpHR2M4dy01cVM1Qjd4aHhmZWd2U3pNWGJHa29DTlhCSkRMY0dRQk5OYnMtOHkycExkaDdFLVQ0LTRzT1EtREtqUDlj?oc=5",
-      "pubDate": "2026-12-22T03:59:10Z",
-      "date": "2026-12-22T03:59:10Z",
-      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWNSWWluT2laOWE4XzVTNWhhUnl0emp0MDRLaHhKdXQyaDZHYkVRei1mTzRrWTVqUXRIZ2xrOS16WWdCeTFtVXNmY1pYVmRKMmhpNHBUa2FLSXRZeVZhMjI5YTU4TWhNNFBtTHpuX1I4S1hLOGw3UEZyUXdQd3c5dW1jelZlOEUxWFMwU0hvSUlqYkZvTkdzRjAxelRPUTFDMFNrcFZqV3U1QW1xQ0MzOTg4SWZydU5wTUttMEtRanZMR2pUQnRYOEZzR3k4OEJLZ1dMT29n0gHAAUFVX3lxTFBzVEEzWVphV1hNUnVvVWw3TkFJdGQ5ZlNRZ1JiQmdIaGJFeGNFM2ZzNXJJbXR6bG9TVHJnX1BYRFVJTXByaHlKakgzMTZ4UURQcjNyZnF0RkY0ZkdPTlNIZWhmLXkzR3V4Z2hqWkhWenVmZ1UxVXhaeDNDejVUZ1Y2Rnk2QkZvSTUwWjBYcmJGRUR3RXVIaUpLS1NsUXBEVzc3RmtETzVDazJ0dV82R000M2FyS2lfTWZMZjc3UVVNQw?oc=5",
-      "pubDate": "2026-12-22T05:51:00Z",
-      "date": "2026-12-22T05:51:00Z",
-      "summary": "Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» bwinΣΠΟΡ FM 94.6 Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» bwinΣΠΟΡ FM 94.6",
+      "title": "Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzhZSzFYYnlpUG56aElWc0FtZEIwSEhQN3R3ZjluUWVlTXlEeThwRVFFYmw3QjgtZjRGTGdURTlWOWRBdFZXbHJvSXdiM0pJeldTYVJCUkppT01BR0JmWTN0a3VGUW9DQjlxdEZOVFhVLWF6UzBISko5WEhOdjl6czFWS05aVzZYdndwVG42T1J0aWpPYlRrTVJ3b1A2emZObWo5N1RQcUg1VDVUNlBkUzVGaV9aM1JiMVFWTk9rT1VrRHlMX1dhSlRROUtGNkHSAboBQVVfeXFMUDlDU3d2VVJLbHFLdDZUeWVUOWVpUVZnQ2JPM3JqVGVURTFpN3VXVlVQM21NMldaR2txRDNvNHlSMy1ZcVBLVVFyb3BpcDg5eW9ndFdfYmVWTVpKSHNKRW10cFdGT1ItTnNhRXZzMnRaN3dnMWlnRmVsRkNaSHhDa3o5dW52eFhUUE9QTUNRckhiSkkteE1jTm5aazlOSzZYMDd3aVEzNEVZM3dMS3E3djVqTGl2VWpVODNB?oc=5",
+      "pubDate": "2026-12-22T10:05:00Z",
+      "date": "2026-12-22T10:05:00Z",
+      "summary": "Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» bwinΣΠΟΡ FM 94.6 Το αποθεωτικό ποστάρισμα του Παναθηναϊκού για Ντε Φράι: «Αυτό είναι ηγεσία…» bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1127,22 +1084,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkNieEVDbF9kUzIySjR2YUp6ZXhwMFJUUTItSDEtdl9JTjVsR25reTB2Tk1yZG1kRlNrZFIxWDV6Tjc3eVVBd05mMWtZTHBhdmYyNVFiQ292NGxvODNNeVBaNXFpXzNtelUzNHFBQWZrNGd2RlpPbnhoTVNqMm1aZEp6MjNoQm5aU2c?oc=5",
-      "pubDate": "2026-12-22T02:18:37Z",
-      "date": "2026-12-22T02:18:37Z",
-      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZHlUT2twRFFtVmo2a2szZEh4ZkRhTUJ0OW9Ub083WUZTcFRpWGJFQ0ExakRzQlgtc0RWamhFMlJVa3lrb1V0STlNN1VqZV9HX3htZXMwRFJCQ2E4b0tTVmYyY1NyOHB5Wjk4amdGRXhfajlmNXQxQ1F6M2hmVmtzMDdPcDJyUmVZZTNWRVRqT3dZVmhfeF9WZXlmb1hva2ZHZmQwWXN3bVNydGUwUlptQXhFOW1lc3RvQW13bWgtR00yWXJHeU90OGNUR1IzLTBTLWJGdWhCbThxX3lJWHh0cWNiczU3aVpWSlHSAdQBQVVfeXFMTWFCWkYyWXNESDlqLUREeG5udzVJOGk1VUwyLV9lX1FUQ2NzYVdWaUR1QTJjbFRrU1dXeUhmVkswWUdiWTY5S2tiQXJRNnFsNVJGd2tJZU5kc2VKbGZ6YmV6M184U2RkVGtTd1pzWG4yNWRTeVlkcXBwdTlhY0taQ0dETHp5SmE0V2JXdW9hZDkzYXdVRDhIcVZzOWplR2ZleHZFUTR6dXdHbjU4ZDBqZzhsUEhoQnhXS2p5c3Z5ekV1ei1VVF91bDZaWDRiLVc3N1hkMFk?oc=5",
-      "pubDate": "2026-12-21T19:28:00Z",
-      "date": "2026-12-21T19:28:00Z",
-      "summary": "Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6 Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6",
+      "title": "Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWNSWWluT2laOWE4XzVTNWhhUnl0emp0MDRLaHhKdXQyaDZHYkVRei1mTzRrWTVqUXRIZ2xrOS16WWdCeTFtVXNmY1pYVmRKMmhpNHBUa2FLSXRZeVZhMjI5YTU4TWhNNFBtTHpuX1I4S1hLOGw3UEZyUXdQd3c5dW1jelZlOEUxWFMwU0hvSUlqYkZvTkdzRjAxelRPUTFDMFNrcFZqV3U1QW1xQ0MzOTg4SWZydU5wTUttMEtRanZMR2pUQnRYOEZzR3k4OEJLZ1dMT29n0gHAAUFVX3lxTFBzVEEzWVphV1hNUnVvVWw3TkFJdGQ5ZlNRZ1JiQmdIaGJFeGNFM2ZzNXJJbXR6bG9TVHJnX1BYRFVJTXByaHlKakgzMTZ4UURQcjNyZnF0RkY0ZkdPTlNIZWhmLXkzR3V4Z2hqWkhWenVmZ1UxVXhaeDNDejVUZ1Y2Rnk2QkZvSTUwWjBYcmJGRUR3RXVIaUpLS1NsUXBEVzc3RmtETzVDazJ0dV82R000M2FyS2lfTWZMZjc3UVVNQw?oc=5",
+      "pubDate": "2026-12-22T05:51:00Z",
+      "date": "2026-12-22T05:51:00Z",
+      "summary": "Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» bwinΣΠΟΡ FM 94.6 Αθανασίου: «Έκρυψε την μπάλα ο Παναθηναϊκός - Κρατάμε το όνομα του Τσερνίκοφ» bwinΣΠΟΡ FM 94.6",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1160,11 +1106,44 @@
       "image": ""
     },
     {
+      "title": "Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZHlUT2twRFFtVmo2a2szZEh4ZkRhTUJ0OW9Ub083WUZTcFRpWGJFQ0ExakRzQlgtc0RWamhFMlJVa3lrb1V0STlNN1VqZV9HX3htZXMwRFJCQ2E4b0tTVmYyY1NyOHB5Wjk4amdGRXhfajlmNXQxQ1F6M2hmVmtzMDdPcDJyUmVZZTNWRVRqT3dZVmhfeF9WZXlmb1hva2ZHZmQwWXN3bVNydGUwUlptQXhFOW1lc3RvQW13bWgtR00yWXJHeU90OGNUR1IzLTBTLWJGdWhCbThxX3lJWHh0cWNiczU3aVpWSlHSAdQBQVVfeXFMTWFCWkYyWXNESDlqLUREeG5udzVJOGk1VUwyLV9lX1FUQ2NzYVdWaUR1QTJjbFRrU1dXeUhmVkswWUdiWTY5S2tiQXJRNnFsNVJGd2tJZU5kc2VKbGZ6YmV6M184U2RkVGtTd1pzWG4yNWRTeVlkcXBwdTlhY0taQ0dETHp5SmE0V2JXdW9hZDkzYXdVRDhIcVZzOWplR2ZleHZFUTR6dXdHbjU4ZDBqZzhsUEhoQnhXS2p5c3Z5ekV1ei1VVF91bDZaWDRiLVc3N1hkMFk?oc=5",
+      "pubDate": "2026-12-21T19:28:00Z",
+      "date": "2026-12-21T19:28:00Z",
+      "summary": "Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6 Αθανασίου: «Η καλύτερη ομάδα με συνέπεια, σταθερότητα και όμορφο ποδόσφαιρο ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY0kwUmtxT2h4UzhsVFU3SW1rMi1fNF9RS3ItRkxkb3hJQXhJdm1VaW8tQS0zdXFIWTAtbXlhSFQtWGFDM0NldE5mVElDck5WUHhEc201SnlWUTJzMHBtZndKVk1aUVpnMG0yQW1fOUx1Uk10Y1dPQzR1SkNGbGsyODNPMjZ4dndzSU1mdDVZRDRaSzlzZlpoVW9sbkpHSU9NMTVfT2FiRkdmdGRTLVJ4TnV5a0Y5RFNyTGQxYmVGVkdpd1Nrd2liOGE5d2ppeWJ6Y0xHczY2c3FZVVN2Mk1mRlR3WTJ1WEdoLWMtRF9NUW1IRDV6c0xKTkRvUjFIZw?oc=5",
+      "pubDate": "2026-12-21T20:01:52Z",
+      "date": "2026-12-21T20:01:52Z",
+      "summary": "ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! Novasports ΑΕΚ και Παναθηναϊκός για Μεξικανό – «Η ρήτρα των 7,5 εκατ. και ο... Γκονζάλες του Ολυμπιακού! Novasports",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
       "title": "Παναθηναϊκός: Το μήνυμα για Ντε Φράι – «Ηγεσία είναι το παράδειγμα που δίνεις» - Novasports",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa25wTWNiRHQ4N0kxQ2FDaUZNc2NoMUJGQUlsSmxBM3R0enBaeUtDMmowOFllWDdiZnBHTzd1X2NQMUVBMlY5d0lybjRmVmVyNFY0UXVZbFhwZ3VaT2NqSGMzOS1XQ2dsck1ZeVdUZ2tDdlFVR0ZweWJkbFBrXzRJTERYOGxKTTNndnJwLU9teHRYR3FYXzF0elRnUkNEOVl2NmhZZFdPQ2F0U21sN05Ea1c3Z0syRUQxY0hTMHJJMWVBVEVrMlpSZmdXRWxjSlZtcVBDalZSb0Y3ZVJvUkVKcXhRSlhKbWR0azY5Rw?oc=5",
       "pubDate": "2026-12-21T20:35:21Z",
       "date": "2026-12-21T20:35:21Z",
       "summary": "Παναθηναϊκός: Το μήνυμα για Ντε Φράι – «Ηγεσία είναι το παράδειγμα που δίνεις» Novasports Παναθηναϊκός: Το μήνυμα για Ντε Φράι – «Ηγεσία είναι το παράδειγμα που δίνεις» Novasports",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWNEam5ZTGxVXy1CMjRMZ01yMUU1dXhZSWFXUXBGVkN3elQxSVpRbFNrTTBQeVZQem1tcUc2cHIydVdCWFJMUTZpS0cyeV90MzRKV2JrWjlLeFYwRnpGR1ZmMGhZS1FGYnNqeEdwOEctQ0JibktybW9qWG9yZTM2ZGQwSkIzX3JEclE?oc=5",
+      "pubDate": "2026-12-21T16:27:56Z",
+      "date": "2026-12-21T16:27:56Z",
+      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1215,17 +1194,6 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNVExZnF0RFIwM1FWRVZldFJJeFRkTUlCUVVDR1JCbFl0ZXRhNF9pY1pIVjRGVmppejZ4LWNCYWtaY0lGdmNpbmtVMUc4RElDTUxHX0FoRU13c3d3blNRS04zZzRScWZCZlZTQUZaODZNd1B1NlBwVHp3ZV9WS3ZUZk1qSDl5Z05UT0djbGU3S1F1Wm9raTdWTEM4bGk3cGZneHF4RktwQkJVOEw1QS1lNWxvaGhKTXBZSWhsVkRiRWlhWUpRWE5SbmRjRmNaZTdodDVmSHFmbUQza3JPU2J3RFlPMkdLeFEwQ2c?oc=5",
-      "pubDate": "2026-12-21T16:10:31Z",
-      "date": "2026-12-21T16:10:31Z",
-      "summary": "Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! Novasports Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
       "title": "«Ανατροπή δεδομένων με Πελίστρι στον Παναθηναϊκό» - Novasports",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0xnbVRFNVJOc1E4UXhUcWZDeUo4QVppMnJlbEswZHU2bG9zU010TW8weGpBVzc1Q0RzdVpQS1hUN0t2dWdzZml0OGt4ZEpNMEpwTjFHLWRGRmxfek1DRzdqWWl3bUhjQmY0bW5tSWtiYkQzX3FmNUEweFBlNURVUU1KelZHT2N2UTNtN3A2YkVjQktLTGowdXR0SVRsS29KZEhtWFdHN3BPcV9pM09rOS0tTS1yTGYyU3ctaU9VMHp6dzhIaVJsRGhn?oc=5",
       "pubDate": "2026-12-21T21:43:19Z",
@@ -1237,22 +1205,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η έκπληξη σε Πελίστρι και Φαν Ντρόνγκελεν – Το aftermovie του Τριφυλλιού - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDdiNWR0LWxnWnExNHVFbXcwQkxTVEVjb2JmYjJIak5sc2FqVWQyMms0TlFQakNDbzNrenMtXzZ6dWdNUWZHdHdrajFZZllVRmtMSGwwWnlkWVpUWEpPbS1BbFotaG1YMGdLTlFtZVB6ZHNXRXlYcS1xRjRYOVhNLU84Q25QbUxmcjhfME9rT1NjQXFreFRCTDBQZ2ZqOFRtNnpQSHhyallFRXY4amlOWm90ekkxREJubktWbHppbUcwZlNWZWpZejdvSGVvODJxekE1aUhGdHZFMnNuQ19iRNIB5gFBVV95cUxQYlpWVVUyWnJvV3plNUpNbmlINEpPQXJSd29BWWVhOUI4cW9Uc3dJcGhkZEJLOHo0M0JmXzYxLUg2cVFLb0lnSVdsZTk0MlljRzNwcmhJSjZCc3pLN0x6RGEzQTBnOHhlN3UySFNhdzREdE43M0loUFFXMlh5VWZrNEVOTV9oWGJFLVNfWGpiTFlkYi1id3QzYm9jR3BiLWtDMHMyR2xrM3NJRGk2Y3hfNjVTR1RjTEhGaU1MMnZHX0I1YUZ0MWlRcjRqcXh3MElEZFZsdWxNMThYZnhRRHdzWk13UHRIQQ?oc=5",
-      "pubDate": "2026-12-21T17:18:00Z",
-      "date": "2026-12-21T17:18:00Z",
-      "summary": "Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η έκπληξη σε Πελίστρι και Φαν Ντρόνγκελεν – Το aftermovie του Τριφυλλιού SPORT24 Παναθηναϊκός: Η αποθέωση στον Νίστρουπ και η έκπληξη σε Πελίστρι και Φαν Ντρόνγκελεν – Το aftermovie του Τριφυλλιού SPORT24",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός: Ποιος είναι ο Αλεξάντρ Τσερνίκοφ και τι μπορεί να προσφέρει - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVhhS3RDd2hvOVYyQjJET1lTNVRWUURyNXgxTDZ5cEFXMXdJcU9OeUU3Tks0dzN5TGtBR0xxRDdQWVRERkg1dV9IMFJIWV9ZSDkyRkU1NkRUS1MwdXBVR1lILUZ4QkdwWkt4UVE5Y1UxbG03WVhkX2RNeG1iUXRsenBXXzRSeXJlTWpYMGF4ZDYtTkQxb2w5TktaMDVTd2FHenRCS21EcTBNMVlvV1pGWjJJUjhBNGVxZFZV0gHAAUFVX3lxTE1VcnpNMDZzS1lVRjM0d0E3QTVtQUxCT1FrM0ZPRVB6aHdpRlY1angxV2dRM1piMVdPdnQ4YlVhU0ZEaTlMSm1rbWNQbElUMEpHSU44WmhWZFRRSU5SSmYyOTBFUVQza3RXQkpGSjNJV294MGJuMmdQSXRaMWk3NU5rNTZHOXE3OGZzcmJibVFoaWNwRHQ5S0dyVGRtTWNrNDVXMEtGcXRDdXVkVTZPSnNEUEE3cGg4Rld2M25EMzlWNg?oc=5",
-      "pubDate": "2026-12-22T07:40:55Z",
-      "date": "2026-12-22T07:40:55Z",
-      "summary": "Παναθηναϊκός: Ποιος είναι ο Αλεξάντρ Τσερνίκοφ και τι μπορεί να προσφέρει Gazzetta.gr Παναθηναϊκός: Ποιος είναι ο Αλεξάντρ Τσερνίκοφ και τι μπορεί να προσφέρει Gazzetta.gr",
+      "title": "Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNVExZnF0RFIwM1FWRVZldFJJeFRkTUlCUVVDR1JCbFl0ZXRhNF9pY1pIVjRGVmppejZ4LWNCYWtaY0lGdmNpbmtVMUc4RElDTUxHX0FoRU13c3d3blNRS04zZzRScWZCZlZTQUZaODZNd1B1NlBwVHp3ZV9WS3ZUZk1qSDl5Z05UT0djbGU3S1F1Wm9raTdWTEM4bGk3cGZneHF4RktwQkJVOEw1QS1lNWxvaGhKTXBZSWhsVkRiRWlhWUpRWE5SbmRjRmNaZTdodDVmSHFmbUQza3JPU2J3RFlPMkdLeFEwQ2c?oc=5",
+      "pubDate": "2026-12-21T16:10:31Z",
+      "date": "2026-12-21T16:10:31Z",
+      "summary": "Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! Novasports Παναθηναϊκός: Χειρουργείο για Ντε Φράι – Έπαιζε ένα μήνα με σπασμένο καρπό! Novasports",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1281,66 +1238,22 @@
       "image": ""
     },
     {
-      "title": "Πετρίδης: «Οι απαιτήσεις του αγώνα με την Ντουμπάι και ο ανεβασμένος Μπόνγκα στον Παναθηναϊκό» - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDBSRnUtbGtaR0RXenFXTXlVU1pOQXlmclFGazhpa19UazhYQ2QySkNYdExud0ZobWRlMVh5TU9WbVo1OXJwSVJsTXZlWXNUcGpKNVY4Q0JESDhQdXZ1cWNqTThwT29zVjVvX3FPRU5kYjlEUnZQZ21BRk8tSkRIOW5UMjVDYzNITUx2c1hQTmU1RTVXazFxdXlHMHgtYmhzSjZ6WWxHRHRwd3hNYUJuWkRlZTNOemdGMVBEWTU4SFlmTThoR0ZGajd6azVuY1Y2dDBZ0gHGAUFVX3lxTE9sVlJEa2p3T0E2bHpBb25BaTVHenZacDQ2Yno4NW1YZnlYZ2wwX1prZmhfR2FXQTNGbkw4MlZFOWVUS1cxX082QTZUcmhIWUU4TUFqWWtWY0tVZjZrLXRobGI5N3RZVXhaRDV6bW51OWFyMWVFR2VvcjNtUGJwTmk1dS05VDJZUUtfa004MFMzRE4tZ2JGZ3ZnSWpYZEN6RlVza0xSNl9iUnota3JpRm1FdEJTay1CNFI1TG80bm1LUDNkaXpYZw?oc=5",
-      "pubDate": "2026-12-22T09:56:00Z",
-      "date": "2026-12-22T09:56:00Z",
-      "summary": "Πετρίδης: «Οι απαιτήσεις του αγώνα με την Ντουμπάι και ο ανεβασμένος Μπόνγκα στον Παναθηναϊκό» bwinΣΠΟΡ FM 94.6 Πετρίδης: «Οι απαιτήσεις του αγώνα με την Ντουμπάι και ο ανεβασμένος Μπόνγκα στον Παναθηναϊκό» bwinΣΠΟΡ FM 94.6",
+      "title": "Πετρίδης: «Απαιτητικό το παιχνίδι του Παναθηναϊκού στο Ντουμπάι κι έρχεται 15ήμερο… φωτιά» - bwinΣΠΟΡ FM 94.6",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTTdaU3Jwa2ZLcW1WQUlzbldydjNEMk1lYUxRXzgyUXVmUHV2TEZhMDVBZlhma0RKcEdBVTZhNXJmUk5qZldnVU5KVzcxR2ZRdnltZkkzWmIzTkNDcHlVeEJlQTZwQ0NQRGNWNlhlbGhzWmxPX2lpQnZMZGN1VDI3RWt6aG94SzJSN2daZ0pGeW9sN2g0WDctQVRVX0tydndnVkVjcnZPQmdiY09HSTFUZFZpbmdSTzRwRDZfbk1xeXQ1LXBxNHlVUWJUV29ld01GNGRnWVluRUdmR0lZeGfSAdABQVVfeXFMTnExLTEweEh5Yy1Mc2VubmFjVldidkhsa0s0RkpfN0JOOHBnZ0tDdnZFdG93akFYdkNsQzdiR3BzeWR2dkZiMnNaYko3Y2pkYUgxTEVZUGNMNWhTUXQyZ0xDN19YclF5MzNmQ3prRWN2eW9oam5ZcEpoaUQwaFU3VWFWZW55TVRxcHJBZmZka0RPTC1URGw1eTZtenZ2dnFqY20xSXhBdW1wMExQaW82RGEtUDcyR1FjZjR1UTRHUE5UMjVVd3ByQmg0elBUSkJTcw?oc=5",
+      "pubDate": "2026-12-21T20:36:03Z",
+      "date": "2026-12-21T20:36:03Z",
+      "summary": "Πετρίδης: «Απαιτητικό το παιχνίδι του Παναθηναϊκού στο Ντουμπάι κι έρχεται 15ήμερο… φωτιά» bwinΣΠΟΡ FM 94.6 EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι SPORT24 Ντουμπάι – Παναθηναϊκός: Η αμυνά μου η ζωή μου Novasports Πετρίδης: «Απαιτητικό το παιχνίδι του Παναθηναϊκού στο Ντουμπάι κι έρχεται 15ήμερο… φωτιά» bwinΣΠΟΡ FM 94.6 EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι SPORT24 Ντουμπάι – Π",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός - Δόξα Λευκάδας ELABET: Η «πράσινη» παρακάμερα - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUhEMFJOZzNTd3Z1UTNyYWZSVlZ3X1gybnU2akxGS091aXpGVmxaTnFZdEcycURLWVhfSjQxY2huaFFmQk9TdlBkQ3dwM0hvdHByZnFyTmluSWtHSHdBbm1BQmMwTDR1bkZRTnRlZjc3NVlMVFNnUVdhaEx2ZE13aEV3akp5MDVpQ0NVVm5Qam5TTHF2UmlIcC1RZVctNldZSW9RTkk0TlFFQ0d2eXl6MFlB0gG3AUFVX3lxTFBfQ2lXUzhzNFZDU0R6Ymo2RnRpVnllTEEzcjdrMVRJcnpsOWx1dHd1RUJjR0VDOTdWenNUTnBSU1Z1YlNTRFR4dVdJWF9vd2N0Xy1Sd2NYQk1OZjN6TWZoNXJkdGpnajZ1QzgwZ2Nhd3VnVkI0akVIeHM2a0JMTGt2ZURVb2VldUdtdG0yaW5RSXVLSEJBaWE0bUNrTFlycDRhQ09Vdm5JQU01b1hLZ1BHeXJ1T0d3bw?oc=5",
-      "pubDate": "2026-12-21T18:18:12Z",
-      "date": "2026-12-21T18:18:12Z",
-      "summary": "Παναθηναϊκός - Δόξα Λευκάδας ELABET: Η «πράσινη» παρακάμερα Gazzetta.gr Παναθηναϊκός - Δόξα Λευκάδας ELABET: Η «πράσινη» παρακάμερα Gazzetta.gr",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmZMSHJSVDcyZDlfZWZvYUlrMUhYWmRiVkNXUjVyMUZvNS1ZVl9rQW9GVVVpTnVaYzlrNVdfRTYwRnJDc1J5aUpIRE5JbmdMTjdvdk8zVVNLOXVLRWhWMDdaVjZJZ01wNEp2cTFXbDZsWE5uN1VkM0hEODFYMDBwdjlnd3VSV1hkWWZENUd4dTM4NXFIOXo0Z1VGN05ab090b2RLa2h1SGNrX2F4Y3hHY2NmQjNLVmFwYjhCNVVGZ2dlX1FJTndsWnd0RGw3UklFN3ZVUEN3eDAzRFdwZzVjQXV30gHnAUFVX3lxTFB0QkdzeWR6REpzLTg1TzJQMTB6VWFOQWVYTnZiX0l1QmpTWEtVamVIV1ZrWmhudVhPdHJQc3ZRWndQdEs1TXBzMUtiOV9EbmlMLXdxOWQzdUR3RHFTUVlXZHo4bDVHa3l1djJkSmNxaDN3V29LZ0doZDJpVXZFMzF5NXVqMzlqNTNPNmhjZ0ZZckR0ZEhfVDNKTkJoMWV5ZW1GY0NHeTAzZGkxdUhQVFBVMEwzZWh0YWpuOE1pbjdRWk9ueGJsQUgyRFBraEFmVmt2QnJPdGpoYndhSFlZa3d4SzVuM0RpSQ?oc=5",
-      "pubDate": "2026-12-20T19:46:00Z",
-      "date": "2026-12-20T19:46:00Z",
-      "summary": "Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο SPORT24 Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο SPORT24",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός - Δόξα Λευκάδας Live 20-12-2026 | GBL - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUZvWmMwSG4wdi02UXUwU2N3TWZTV0d3YlB4UEdFa3JzMVhleXM1MnJ1UjUxMF9YeEppXy1ENUZvOFhkell5bTYwcUxNdWF3OXFPVVZ0T0ZMSGtySHg4Q2p1akhGM2s3N3R6ZzltdmdDR2JaRzNzSHdZRzFWQ0ZSVU1BVVdOT1N6UFlad0U5dm9kY2VTOGV1T0l0UzBOSTk4azE2aTJqOXluM01QRFBV?oc=5",
-      "pubDate": "2026-12-20T19:43:25Z",
-      "date": "2026-12-20T19:43:25Z",
-      "summary": "Παναθηναϊκός - Δόξα Λευκάδας Live 20-12-2026 | GBL Gazzetta.gr Παναθηναϊκός - Δόξα Λευκάδας Live 20-12-2026 | GBL Gazzetta.gr",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd09IdXhyeXRndjRrZ2dLaWowV3lvYmlSZnlXMkQtM0ZVZklfeGtrczA0QkZHd0ZvYjJKbDJMZjlOMDQ1elpBaHlEVUhPVnNPVmp6dTc4M0tPLTcyR3I5eEZ3SXdkUm5MVWVCWWR5cnhVVGh6UF9yaWtrVXM5c0E3MUdPcTVBMGxKSXFoZzkza1RlVWJCX183eVlZM1JKV2RNWnBZTXZCMHlkNDJVZFVWb29kTmUwMk82R0E?oc=5",
-      "pubDate": "2026-12-22T08:39:00Z",
-      "date": "2026-12-22T08:39:00Z",
-      "summary": "Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός Novasports Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός Novasports",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague - NewsIT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzdpWE1VUnU5TzRCSE9lQ2tTcDY3OW43a3I0NHR4M2xtMTdONWlnMXRHUE5xREx0VUs2QU5vNFdTTktxQm5aSENtTXdaenJTQ3FoWnFRWDFhMHhERFZPLUgzYlktUDFIR0dWTWthY28yenB4S2FzSFN6bklLYlB5aUxWZXBtRHRUVVdqb3JxN1JWUjlDb0xNNnVmNVo3WmhfYURGdmtzNDRxWVBTbzlzdTFn?oc=5",
+      "title": "Παναθηναϊκός - Ολυμπιακός Live 11-12-2026 | EuroLeague - Gazzetta.gr",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVJGVmRaNW9jTTY4cEtWNnhVOVVVaEUtNkxNcHc3MEllSExZVTJ6UUxaR2pzR1VYYmNra2hhZFhDdW1CcDBJODdZQ0ZpZ1hfWUVYVmFqZDhISzcxdE1ZOWxBRHRRNFNiUlNHNVAwRzZPeTFvN285TWhScHN4bmlnR1hWcnZ3NVlmeUVvc1RlOENVeF9JaU9LTGFkbDU?oc=5",
       "pubDate": "2026-12-11T08:00:00Z",
       "date": "2026-12-11T08:00:00Z",
-      "summary": "Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague NewsIT Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague NewsIT",
+      "summary": "Παναθηναϊκός - Ολυμπιακός Live 11-12-2026 | EuroLeague Gazzetta.gr Παναθηναϊκός - Ολυμπιακός Live 11-12-2026 | EuroLeague Gazzetta.gr",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1358,11 +1271,11 @@
       "image": ""
     },
     {
-      "title": "Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWpSRDBJeFVqcUE5SG1qU2RVdExiNk5PRjEtUkJ1bHh4akVQVm5ZdzdiU0ZUcjA5VVN5TFNmX0xSRy1xcnQ0ZlgwUWRFNnNWQ0pJWjNOQ2hFeWNyM3B3Q3lBRmdhTWxyQ2FSbTlhNDVvSjZMcEpua0ZldkdlTllEcjdsYzZwTHkxS2hQSXlJdk1HZFNjbjFwU0p0eDAxSG85N25YdFFvcEExWVpiS3U1VkVXVGI5Y2FLbm83VUwwUdIBxAFBVV95cUxPSDhTbUQyV1p1Y0NlNlpCVE8xZ3llZC1KOFRETUk4b2FGdHUyV1Jma3hyeWM4d0NRSS1GeU9ULWwyclBmNnNON3FlYTFEazBVS2JpelExVUNVNEluOGo4SXRrVkdCUHc1OFQxemRVTVVfZHBYZ1BhdmFHZVhTVF9FS3ZjOC1WbkVSX2FZVFF6MkdUMlZVNzFXUHRac3hxR3F5c1pqQkwwZlVOUHZqVDJIWU1pbUVUc3Y5OG1QMk5MOUVWZDV6?oc=5",
-      "pubDate": "2026-12-21T11:38:00Z",
-      "date": "2026-12-21T11:38:00Z",
-      "summary": "Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι SPORT24 Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι SPORT24",
+      "title": "Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague - NewsIT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzdpWE1VUnU5TzRCSE9lQ2tTcDY3OW43a3I0NHR4M2xtMTdONWlnMXRHUE5xREx0VUs2QU5vNFdTTktxQm5aSENtTXdaenJTQ3FoWnFRWDFhMHhERFZPLUgzYlktUDFIR0dWTWthY28yenB4S2FzSFN6bklLYlB5aUxWZXBtRHRUVVdqb3JxN1JWUjlDb0xNNnVmNVo3WmhfYURGdmtzNDRxWVBTbzlzdTFn?oc=5",
+      "pubDate": "2026-12-11T08:00:00Z",
+      "date": "2026-12-11T08:00:00Z",
+      "summary": "Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague NewsIT Παναθηναϊκός – Ολυμπιακός 83-76 Τελικό: «Πράσινο» το ντέρμπι της Euroleague NewsIT",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1391,6 +1304,17 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός για Φασούλα: «Η νίκη του αποτελεί επιστέγασμα της πολυετούς προσπάθειάς μας για κάθαρση» - Skai.gr",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGNaTV9kLVpEUU93VThSOGx6RWZST3M2ZTVDWThpTmZKVHZ0RURMMGpNek9Ca3ZKSThITkh3NWRXSEpEcnNUQWxCZHlBSVBqWmp0bEQwMVpHWllnUGJIbXIxSWhfc3dqWVNBWXQwOUUwZ2NHWGFFVFI4ZE1iQ1hYeFBDdl9LMC1Tc0hVN2pNclh2S3A3OUFGeWhFSExYTjZUX2hQdVpXaGRCdEFrX1hwbXRLU0FhelY5VlU5UWsxRdIBxAFBVV95cUxOZWtnUGdMeEtsa19JNm84U09GYkxlNF9MeXVYQ2VSVEtHODQ2WWI3TGJNNkZUb3pGQW0waE9pX1F0WWdCa1FnX2pDczZ6ajBndVd5cTd4UTZDcEJpQ2xZM3cwM3VMQjNVTWRyWEFRdFlCQXhIb3lqM0xGZEhta3poRXVOazc0b0Z1XzZKbk83UUlCTTZBVUdTTTRTbDdPcjBkQTRfa0hfeUNXTlhhcENoeG9HZWRMZ0ZsSnE1LVhrWkNIbDZD?oc=5",
+      "pubDate": "2026-12-20T21:53:38Z",
+      "date": "2026-12-20T21:53:38Z",
+      "summary": "Παναθηναϊκός για Φασούλα: «Η νίκη του αποτελεί επιστέγασμα της πολυετούς προσπάθειάς μας για κάθαρση» Skai.gr Παναθηναϊκός για Φασούλα: «Η νίκη του αποτελεί επιστέγασμα της πολυετούς προσπάθειάς μας για κάθαρση» Skai.gr",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "ΚΑΕ Παναθηναϊκός: “Η νίκη του Παναγιώτη Φασούλα αποτελεί επιστέγασμα της προσπάθειάς μας για κάθαρση στο ελληνικό μπάσκετ” - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWXo2VlJTR2wxeUNUQVM0dzJybWVGRVQ5RTYySHVjRk10cHZGc2hNcjUxdFRFaVoyTFpVYzdMZ3lRX2V3Vmg0eVZFUlBfZmZwWEtObTBnQmdlZlBXclhiT0lZR1JTMnl0bF9UU0V3Z0ZMT3VqM0tIMDRrLWhvWm9KNF9OZU4xaVkzbEtSejk4UHFHU1dURlZKOGdZMENjcTctODNfTG10REJESFl4S0c2NUpZSjVNdXY1Q1djUjI1Q1diVC1iT1lTSVlvbWdWRVpXamU3S2FlU0paQWvSAeABQVVfeXFMTmpLc1g4RERPZzNTeDUtVUk4V2Z2eHJhUXdWV2xyODRXaXBOa2Z4VDV3MWJXZ1M0MDl4VnVrTzA2clpmRVh4NDQ4QjhyQ2I4OC1vYWJaMkxFNmUwajhLSVJzb3k4TWg0MC12bUhTT1hQSzBKVlYwM1V3dE5PMXliam9Ea21mU21ZOTh0Vy1WRXd6WmpCZDlkcnBhRVJWTDBIbW5yYm9YdGNodjNTVHdGNXdtRW0xeXZwZHhRdks1YTVwLTZzYURSVjYxMXRLdjd6QXFNMmdJdUNzaXZ3YzVnOVc?oc=5",
       "pubDate": "2026-12-20T21:47:00Z",
@@ -1413,11 +1337,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" - Eurohoops",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaHdsbDRIbUVxOFkybWFfc1JuZjNEcE5Xa09yWk9DdUZVbzFQZnRrNXpTV2Q0S2l3ZWpoZEIxRkdSNVNCakFraXZkNTU3S1hiNzVIQ2dsTG9rVGF2VVdyV05YNXhEVGR6dEJLZ3lESUxGdlo2elhibnpWcmNLT1ZaSkwzYlhqWlV3cFc2NDZzRDBfVHNLTVc3UWFRZ0txNnQ0UjBIVDBZTFR3X1V6djJ5R2Y2eTlJbUwwaHBtYjBpWG9melFHRFhZWVRSYjhKU2dpeEVXbThERG5aS3FjbFVfMkhtRkxJNUFr?oc=5",
-      "pubDate": "2026-12-20T21:49:00Z",
-      "date": "2026-12-20T21:49:00Z",
-      "summary": "Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" Eurohoops Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" Eurohoops",
+      "title": "Παναθηναϊκός - Ολυμπιακός: Live η εξέλιξη του ντέρμπι για τη 16η αγωνιστική της EuroLeague - ΤΑ ΝΕΑ",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWs2SDlmTlNGOVA4RDdTclF5WEQ1OHJSb3dHbGVfNWl0bmhKSDNIUUhIZjJZS2FfMFdGWGxJWmpqRjRQWkUwUG9kN1J4RUs4bk5OMlhFQW1Ram01MW51SzdqZ0JTWEVjdE5wdXROS24wQXdodDhMSVpTUGg2N1pkdEVhVUNTaHd2clItWXpn?oc=5",
+      "pubDate": "2026-12-11T08:00:00Z",
+      "date": "2026-12-11T08:00:00Z",
+      "summary": "Παναθηναϊκός - Ολυμπιακός: Live η εξέλιξη του ντέρμπι για τη 16η αγωνιστική της EuroLeague ΤΑ ΝΕΑ Παναθηναϊκός - Ολυμπιακός: Live η εξέλιξη του ντέρμπι για τη 16η αγωνιστική της EuroLeague ΤΑ ΝΕΑ",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1435,6 +1359,17 @@
       "image": ""
     },
     {
+      "title": "Τα εισιτήρια για τον αγώνα Κυπέλλου με τον Πανσερραϊκό – Παναθηναϊκός Αθλητικός Όμιλος\" - pao1908.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHZGbHJLY2d0OXlnSUVydGVrZWFncGJsbm1hOEdaaENDRWhyUTVBS3VvMl9PVXA2U0E4XzBEVjhaSHItR1ZSd2dFZXl6b0FIVUZvakFsbGxpNC1nNW5Kdi1FbG5qTlQ0OEViZDViMUpyRHpPWG1pVXZKblVjSHJ5SkRZQVhCREN4a1Vr?oc=5",
+      "pubDate": "2026-12-21T07:00:10Z",
+      "date": "2026-12-21T07:00:10Z",
+      "summary": "Τα εισιτήρια για τον αγώνα Κυπέλλου με τον Πανσερραϊκό – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com Τα εισιτήρια για τον αγώνα Κυπέλλου με τον Πανσερραϊκό – Παναθηναϊκός Αθλητικός Όμιλος\" pao1908.com",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Ντουμπάι BC-Παναθηναϊκός: Οι διαιτητές του αγώνα - bwinΣΠΟΡ FM 94.6",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWFEWFpKT1BDVDhNdVd2eS1hOEIzRE9yTW04REVHT2wtNGhjRU9OY0g4eDJBSVBRV09qTXZuTDllc3hhM0dQaV93b0hKN3AzSjZGRTk1Mzg3WFBnbG00NnlKUEVwdVljZEJFUkUwaUlnaTFaY1dYRnBiWmMzQ3FiQW1tM2NHSzRKZnRxcS0wRWpOcHotUl9US3lLa0xWQXhibFVydlNZaHB1d9IBnAFBVV95cUxPbnl0T3FHRkE3UHRUeXZIbk84RnZyelhSNEVaQWY2YXFlX1RjTmtlR29fV09IaTNjd2tkT2Rpd2pZc3JoVHdLb1FqbW5YYnFPYXM5YkRDVUU5Ymdqd3FHX2ZxdlV0V2VzN3c5OVlOYWZiUU8wLW81SVFZQjh4a2ktSGZNdWxRU1M3R042UXRxWEFyZlFidWlmaFZRNVo?oc=5",
       "pubDate": "2026-12-22T08:10:28Z",
@@ -1446,11 +1381,22 @@
       "image": ""
     },
     {
-      "title": "NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUhrZkV3OHVZdDJDSW81VC1uSTYyeTdSRE81YWlEQm9rN09Da2RTWElMWk45ejQ2OXdQSkg3UnpDNnZiZl94Q1VYeUhzZ25RVnRmZzFtMGY5STlpdERQWTMxc05SYURvdjFhb3poYmcxcnVkSVJsbFlTcDFPOVlZbk5HN1REbE40cFZIR3ZkdFZpOUhreEd0TzZFYndmV2NYOHVQcHVnNThkTG5pS3VUanh4RUI3UzNUSi0tTW5wajNkdXFNVVczUjRKd0ZoUUFqdDlrX2NONm4tTnczRzJxMDhMSVh6Z2dsNWNhbVRuWWFjbGZZenNmaGhMbTI?oc=5",
-      "pubDate": "2026-12-21T16:17:21Z",
-      "date": "2026-12-21T16:17:21Z",
-      "summary": "NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα Novasports NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα Novasports",
+      "title": "Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό - Zougla",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1BDckx4ZmFneDhWeS0xV010WWxUN3NmOUR6TW53V3dLTlJZcldqZHJ0TTI1NEF5anBpRjdObFFtRUVfYUxqSXlTWE5BY25ETThhTmhlbERXbVdhMkZuZXhib1QtRG5hdUJqSGFyS05XZk9UUDlPVXZyWGlxdXM3TWRjMktwTkZySm1pcm9zRTNTODJnY2lDQlBDd2JLT2Y3bHlReg?oc=5",
+      "pubDate": "2026-12-22T11:22:50Z",
+      "date": "2026-12-22T11:22:50Z",
+      "summary": "Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό Zougla Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό Zougla",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" - Eurohoops",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaHdsbDRIbUVxOFkybWFfc1JuZjNEcE5Xa09yWk9DdUZVbzFQZnRrNXpTV2Q0S2l3ZWpoZEIxRkdSNVNCakFraXZkNTU3S1hiNzVIQ2dsTG9rVGF2VVdyV05YNXhEVGR6dEJLZ3lESUxGdlo2elhibnpWcmNLT1ZaSkwzYlhqWlV3cFc2NDZzRDBfVHNLTVc3UWFRZ0txNnQ0UjBIVDBZTFR3X1V6djJ5R2Y2eTlJbUwwaHBtYjBpWG9melFHRFhZWVRSYjhKU2dpeEVXbThERG5aS3FjbFVfMkhtRkxJNUFr?oc=5",
+      "pubDate": "2026-12-20T21:49:00Z",
+      "date": "2026-12-20T21:49:00Z",
+      "summary": "Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" Eurohoops Παναθηναϊκός για εκλογή Φασούλα: \"Η συντριβή του συστήματος που διέλυσε τα πάντα συνιστά θρίαμβο του μπάσκετ\" Eurohoops",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1468,11 +1414,22 @@
       "image": ""
     },
     {
-      "title": "Ντουμπάι – Παναθηναϊκός: Η αμυνά μου η ζωή μου - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeFFrczFJaGhwbU9vVjhsTDQwNWloZ1AzNGlwdTJWamF2a0FSaTB4NGZaeTJQM0IzbjRwQVVBNW04Tkx1c3RvT3hjNUR0VjhobkhoNTNSeTlJeFhiSmZFcHJ6VmN1NmpXUTYzY2gzMG0xSldrb1ZWdHhVVWZRcjdXd0ZFNHktdDhaVFpDbGloOXp0V2EtRVBBTmhzbGdfZW03ZWhNeWE1TDJtWlk2RWc?oc=5",
-      "pubDate": "2026-12-22T10:28:00Z",
-      "date": "2026-12-22T10:28:00Z",
-      "summary": "Ντουμπάι – Παναθηναϊκός: Η αμυνά μου η ζωή μου Novasports Ντουμπάι – Παναθηναϊκός: Η αμυνά μου η ζωή μου Novasports",
+      "title": "Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWpSRDBJeFVqcUE5SG1qU2RVdExiNk5PRjEtUkJ1bHh4akVQVm5ZdzdiU0ZUcjA5VVN5TFNmX0xSRy1xcnQ0ZlgwUWRFNnNWQ0pJWjNOQ2hFeWNyM3B3Q3lBRmdhTWxyQ2FSbTlhNDVvSjZMcEpua0ZldkdlTllEcjdsYzZwTHkxS2hQSXlJdk1HZFNjbjFwU0p0eDAxSG85N25YdFFvcEExWVpiS3U1VkVXVGI5Y2FLbm83VUwwUdIBxAFBVV95cUxPSDhTbUQyV1p1Y0NlNlpCVE8xZ3llZC1KOFRETUk4b2FGdHUyV1Jma3hyeWM4d0NRSS1GeU9ULWwyclBmNnNON3FlYTFEazBVS2JpelExVUNVNEluOGo4SXRrVkdCUHc1OFQxemRVTVVfZHBYZ1BhdmFHZVhTVF9FS3ZjOC1WbkVSX2FZVFF6MkdUMlZVNzFXUHRac3hxR3F5c1pqQkwwZlVOUHZqVDJIWU1pbUVUc3Y5OG1QMk5MOUVWZDV6?oc=5",
+      "pubDate": "2026-12-21T11:38:00Z",
+      "date": "2026-12-21T11:38:00Z",
+      "summary": "Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι SPORT24 Αυτές είναι οι απουσίες του Παναθηναϊκού για το ματς με την Ντουμπάι SPORT24",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUhrZkV3OHVZdDJDSW81VC1uSTYyeTdSRE81YWlEQm9rN09Da2RTWElMWk45ejQ2OXdQSkg3UnpDNnZiZl94Q1VYeUhzZ25RVnRmZzFtMGY5STlpdERQWTMxc05SYURvdjFhb3poYmcxcnVkSVJsbFlTcDFPOVlZbk5HN1REbE40cFZIR3ZkdFZpOUhreEd0TzZFYndmV2NYOHVQcHVnNThkTG5pS3VUanh4RUI3UzNUSi0tTW5wajNkdXFNVVczUjRKd0ZoUUFqdDlrX2NONm4tTnczRzJxMDhMSVh6Z2dsNWNhbVRuWWFjbGZZenNmaGhMbTI?oc=5",
+      "pubDate": "2026-12-21T16:17:21Z",
+      "date": "2026-12-21T16:17:21Z",
+      "summary": "NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα Novasports NBA Europe: Οι ομάδες της πρώτης γραμμής – «Στο κάδρο ο Παναθηναϊκός, μπορεί να αποτελέσει βασικό πυλώνα Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1490,22 +1447,11 @@
       "image": ""
     },
     {
-      "title": "EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZU5Pa1RfV3I4RmFhQjdKUnJPY3Mtb3JLcHZ2ZDhhakR3MUlPWGlSdTlHeUVXUlZNclhvSk1sZzk2a0VoMFprdnp3d0x4dC1qXzRZR3pUeGlKejBONExSWXcwV1ZCbHNmcXpGSmhjeXRXdFZLaWhtS1hGMWJoTS16OHZYdTdNMDZHQXk5TmR1c00ydkZZTWFxdTJvTC1WQ1NxcmxIeW9tMFh6bllYLV96Y0tJVy1TVXBWUFdtYnNVeEFDa1Y2WGk5YW02MnBuRklkLUZlZW1MTzM3cXQtSGxWQklnVG7SAeoBQVVfeXFMUEdIcEhGTjZyWUpaRXdTYkxXcUdmd2VYNTJLRHBvVHhtbFN4NG95alNMV1pERkJlei1CSkRyV2RqYnVYcU5Va3dPc3dVVU1EekNhOFBTT1hsdnllTkJYNlVfMDlLejVGY01jWGw4NXFGdnFySFdzdmEydnExSVZ2bVdXLUgxa04yOWRoRzh0YU41d3YxSXFZVlZXUHFTX0dkYl8zbUlwd1J5dDV1dWgycnZaUzR4OVJPMHpTUHRkTk9mWkl1VVJqY2pGZS1pYXZENDFobmZyWWxlY1RuTnBuVDVsbDRqVWFyREhR?oc=5",
-      "pubDate": "2026-12-22T10:36:00Z",
-      "date": "2026-12-22T10:36:00Z",
-      "summary": "EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι SPORT24 EuroLeague: Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι SPORT24",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Η διαιτητική τριάδα του αγώνα - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmduNXoxUnFCV1VaQl9JWEJSenRVX0pWZjNwWUVsUGV0d19ETWJsdjJNRUU4dTgxY1FYUHJrYTVwdlc1NnEtWnJNemhaZ0ZSSlNlb3VKQVlRZjYwZWREa24tZEVORExWSnlIaWhrbExsZlRMbVJrblFveVV1MXJkMnFFT3lJWG1CbWFIaXpPcjBqTlItMFBqQjJBTE1UWW8wWDQwZVYxaDA0UmpZUGfSAbMBQVVfeXFMUFJSV0lFZ1AzS0ZkVUpKRl9fUFE2bllTaWlBQ2lTRmgySnhqV0pQbUc2QVp4dkVaNVNrejNQaUNzeTBzaThkaWh1M0NpVEp3N212Nm1aNjVnajFhYXQ4TkQ4LV85cnhTQWZuM3RTLUVGTjc2al9zOTJIdWR0c2hFaEdJbm94VjdjZXo5NWZkNkdtQ0VocGRJMHlCblpxeHB6UlZ0ZDAzWVd6TDlKS29ZNGZFcUU?oc=5",
-      "pubDate": "2026-12-22T08:25:00Z",
-      "date": "2026-12-22T08:25:00Z",
-      "summary": "Ντουμπάι BC - Παναθηναϊκός: Η διαιτητική τριάδα του αγώνα Gazzetta.gr Ντουμπάι BC - Παναθηναϊκός: Η διαιτητική τριάδα του αγώνα Gazzetta.gr",
+      "title": "Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd09IdXhyeXRndjRrZ2dLaWowV3lvYmlSZnlXMkQtM0ZVZklfeGtrczA0QkZHd0ZvYjJKbDJMZjlOMDQ1elpBaHlEVUhPVnNPVmp6dTc4M0tPLTcyR3I5eEZ3SXdkUm5MVWVCWWR5cnhVVGh6UF9yaWtrVXM5c0E3MUdPcTVBMGxKSXFoZzkza1RlVWJCX183eVlZM1JKV2RNWnBZTXZCMHlkNDJVZFVWb29kTmUwMk82R0E?oc=5",
+      "pubDate": "2026-12-22T08:39:00Z",
+      "date": "2026-12-22T08:39:00Z",
+      "summary": "Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός Novasports Οι «σφυρίχτρες» στο Ντουμπάι BC – Παναθηναϊκός Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1534,6 +1480,17 @@
       "image": ""
     },
     {
+      "title": "Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc1FxbWFpckZWc20xRXJwY05qZ01yQTAzeFhOLTV2LUdsUHY5OUtJUHVDN1I2aTl1Zl9ybzR4TFVWQUs3czI3NHI1TmNKQlpFUHZSYmJWelJxZjZtNE4xekYtcnVaUTREMnFrMU1kRzFPWTgtNEJzN1B2aGdrZXRzcmFqUDRfN2dUZ2pHZ2tMbWR6YkpnblM0M29fRGJLV0NhX2g3LXIxVjMtVUJxRlFwSzlyWnF4dDlaMUpz?oc=5",
+      "pubDate": "2026-12-22T11:09:00Z",
+      "date": "2026-12-22T11:09:00Z",
+      "summary": "Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό Novasports Αμφίβολος ο Μπέικον κόντρα στον Παναθηναϊκό Novasports",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
       "title": "Τελευταία στιγμή θα κριθεί η συμμετοχή του Μπέικον κόντρα στον Παναθηναϊκό - bwinΣΠΟΡ FM 94.6",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTnJXVWhNSDFHRzJrX1UtQ2llSjlUeUhtQmxfQldUSkdLUklOT3ZFNEJ0M05yTExiV0ZEMU1ZdnowNDhrbHJhQThOc3VVNmZ1LU9mSHVqTmJiay1jNVowVk1VZHhtU0NFazdQSV9KaVZZV2Rxd3MyWDdkN2tkZlZWaGV0YmxPMEFKU3M2dGZiM1pGUDB2YzR5ZzRLLWtWT2lrOXJ0Yk14OXJxaW4xMWlPTXp6WTFGSTdKdU5rbFFxTzF4eWJGam1HRnBVTDlmVUZZSVAzbmEzbU0yd9IBzAFBVV95cUxQQ0ZrTDNZS2FjS0pKcmFoRHF2akJ6WUIxQl9jVlp3LWtzRkZtQ1FDVVE2NTRwMzNTMXN0aXhoTWZMeGR5ZkJSaktra1MwVkpzWTJkbC0wVm9veEE1a20zeFczVGw3dHBHSm9sZGt0bkpUVUhtVmd5QUx6SFBhUnAxWjVCam4wSnN4bjFlTFp5LVVOdDFCRjM0Sk5xR3QzYzhRVWtFZmlYbWFGaUVXQmpmR2JfQzRHVlhqQ0RzSEJLNFMtOVdSNXAtZDFwRnY?oc=5",
       "pubDate": "2026-12-22T10:26:38Z",
@@ -1545,11 +1502,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeTJXQ0dSZnlPV2hLN24xTzRBb2pDbW5BWS1RZDJaZWhibVZqRjBwM2lOWGhIWkdldHpVaEUxelY3Tm9XeXlNb1lCS0l5LXpiN3p4bk1lRDZnV0hmWWRhYjAxVF94ME1Ob2RRWjVPODk4ZjBIV2dWeEdXaG9TUUloUEh4WGFPZVFZTXlIcGtIWGJTcVJKdld5dG5rb0UzRDVUMU1WRGJOMnRhaGxUcGwxc0NIbHlWaGdodDNYMDBkWVdYOUdidXZrTzB2WG1JOFpoMGc?oc=5",
-      "pubDate": "2026-12-21T14:45:14Z",
-      "date": "2026-12-21T14:45:14Z",
-      "summary": "Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! Novasports Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! Novasports",
+      "title": "Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmZMSHJSVDcyZDlfZWZvYUlrMUhYWmRiVkNXUjVyMUZvNS1ZVl9rQW9GVVVpTnVaYzlrNVdfRTYwRnJDc1J5aUpIRE5JbmdMTjdvdk8zVVNLOXVLRWhWMDdaVjZJZ01wNEp2cTFXbDZsWE5uN1VkM0hEODFYMDBwdjlnd3VSV1hkWWZENUd4dTM4NXFIOXo0Z1VGN05ab090b2RLa2h1SGNrX2F4Y3hHY2NmQjNLVmFwYjhCNVVGZ2dlX1FJTndsWnd0RGw3UklFN3ZVUEN3eDAzRFdwZzVjQXV30gHnAUFVX3lxTFB0QkdzeWR6REpzLTg1TzJQMTB6VWFOQWVYTnZiX0l1QmpTWEtVamVIV1ZrWmhudVhPdHJQc3ZRWndQdEs1TXBzMUtiOV9EbmlMLXdxOWQzdUR3RHFTUVlXZHo4bDVHa3l1djJkSmNxaDN3V29LZ0doZDJpVXZFMzF5NXVqMzlqNTNPNmhjZ0ZZckR0ZEhfVDNKTkJoMWV5ZW1GY0NHeTAzZGkxdUhQVFBVMEwzZWh0YWpuOE1pbjdRWk9ueGJsQUgyRFBraEFmVmt2QnJPdGpoYndhSFlZa3d4SzVuM0RpSQ?oc=5",
+      "pubDate": "2026-12-20T19:46:00Z",
+      "date": "2026-12-20T19:46:00Z",
+      "summary": "Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο SPORT24 Παναθηναϊκός AKTOR – Δόξα Λευκάδας 86-68: Σβηστοί οι πράσινοι καθάρισαν τους Λευκαδίτες με ορεξάτους Ναν και Φρανσίσκο SPORT24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1589,11 +1546,11 @@
       "image": ""
     },
     {
-      "title": "H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmMtdWZ6d0JneDd3QXV5T2xMZ3NNbzZGLUZaRE5odUJZS0FpRXRfYTdPcXR0Y2k4MHk0c0tfRXlUbzZzSWcxVGN3Zm0zZEpneVdhNUFZUXd4Y1VNcmdaTTVJdUNNLTYwamliTzYyZ25BVDhzVGtHSnJnNVg5R0k4Y2NPYVNFZ3lvdGlWUFV6QklKcVFVVEhYRFV6bFhORWpvdHdwbE03Y0JrUdIBrwFBVV95cUxOVmZCclFHZ3hudlJZTEdXd1libGVKQWZEM3FMa19MekZpX1hCYmJpcHo0cTRYYklXemRJUDRuUmptREYtTFh3SnhDQzBsVVdQQ0dsd3pDYUdpRHJwWUNWLTVLWGx6RnlBQ3o4MFM2NVNVNHMzMUNHMWNQWU1ENkdTMUlrVlZmaElOZ0xtcUlORXBzMlZkeFA3Y1E4VFMtWG9RRE5YNWlROEN0VDZGS2ZJ?oc=5",
-      "pubDate": "2026-12-21T20:36:00Z",
-      "date": "2026-12-21T20:36:00Z",
-      "summary": "H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική SPORT24 H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική SPORT24",
+      "title": "Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeTJXQ0dSZnlPV2hLN24xTzRBb2pDbW5BWS1RZDJaZWhibVZqRjBwM2lOWGhIWkdldHpVaEUxelY3Tm9XeXlNb1lCS0l5LXpiN3p4bk1lRDZnV0hmWWRhYjAxVF94ME1Ob2RRWjVPODk4ZjBIV2dWeEdXaG9TUUloUEh4WGFPZVFZTXlIcGtIWGJTcVJKdld5dG5rb0UzRDVUMU1WRGJOMnRhaGxUcGwxc0NIbHlWaGdodDNYMDBkWVdYOUdidXZrTzB2WG1JOFpoMGc?oc=5",
+      "pubDate": "2026-12-21T14:45:14Z",
+      "date": "2026-12-21T14:45:14Z",
+      "summary": "Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! Novasports Παναθηναϊκός: Εκτός παρκέ για καλό σκοπό Χουάντσο και Μωραΐτης! Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1608,17 +1565,6 @@
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός - bwinΣΠΟΡ FM 94.6",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREFSMkt0VjdyckdQMkEyRW10alY5TGlnMURFbmcxd0llUENPd1pnVkdYOVc3QS1OVWxvcXBfSUtfVlRrQzJfeWxLbXVNNlByMVRlaWtWZlZLYzF3QVFOb1NjaHJ1ZDRNTTNFblJucmJaRkdzaHNHRk1tVW04MDFBTVRqWG9wS3FwVGViV1dFbmZuTnE5VXYyemphMU91QUJDcXJVUlJaeHl1blJTcEJ3WUYtTzY0Snc0dFdQVWxsWdIBtwFBVV95cUxONW1JelNVVkpqRnNSU0E0R3ZqRVNyS296QVp2Zks0NlFaTWVKbEpUeGcwcTc3QmpYeHBNSDdJd0s4Y3BpdjZFWlBsVl9JdnJWTnNKNVFRU3dPQ01wN1lMenBFUjNpUnpySG53bEVGcnJndTdvNGg5SzhrWDhMeEYydzE5Z2VLMkJyeHBfRkpIWk1udUtjUERYb2ktdWRxbW9FTXpWeXpJMEpVNWhSY1B3c3dscUU4Nms?oc=5",
-      "pubDate": "2026-12-22T06:30:00Z",
-      "date": "2026-12-22T06:30:00Z",
-      "summary": "Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Novibet League Cup «Νίκος Σαμαράς»: Για την ανατροπή ο Ολυμπιακός για την στέψη στο Ρέντη ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6",
-      "source": "Google News Βόλεϊ",
-      "color": "#4285f4",
-      "sport": "other",
       "image": ""
     },
     {
@@ -1697,6 +1643,61 @@
       "color": "#4285f4",
       "sport": "other",
       "image": ""
+    },
+    {
+      "title": "Πού θα δείτε τον 2ο τελικό του Novibet League Cup \"Νίκος Σαμαράς\" ανάμεσα σε Ολυμπιακό και Παναθηναίκό, ο οποίος θα κρίνει και τον τίτλο Πού θα δείτε τον 2ο τελικό του Novibet League Cup \"Νίκος Σαμαράς\" ανάμεσα σε Ολυμπιακό και Παναθηναίκό, ο οποίος θα κρίνει και τον τίτλο",
+      "link": "https://www.sport24.gr/volley/olimpiakos-panathinaikos-pou-tha-deite-ton-2o-teliko-tou-novibet-league-cup-nikos-samaras-o-opoios-tha-krinei-kai-ton-titlo/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Πού θα δείτε τον 2ο τελικό του Novibet League Cup \"Νίκος Σαμαράς\" ανάμεσα σε Ολυμπιακό και Παναθηναίκό, ο οποίος θα κρίνει και τον τίτλο Πού θα δείτε τον 2ο τελικό του Novibet League Cup \"Νίκος Σαμαράς\" ανάμεσα σε Ολυμπιακό και Παναθηναίκό, ο οποίος θα κρίνει και τον τίτλο LEAGUE CUP ΝΙΚΟΣ ΣΑΜΑΡΑΣ Ο Ολυμπιακός φιλοξενεί τον Παναθηναϊκό στο “Μελίνα Μερκούρη” του Ρέντη (22/12) στο πλαίσιο του δεύτερου τελικού του Novibet League Cup “Νίκος Σαμαράς”. Η ώρα και το κανάλι της σπουδαίας αυτής αναμέτρησ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/Untitled-1-175-430x286.jpg"
+    },
+    {
+      "title": "Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι",
+      "link": "https://www.sport24.gr/basket/euroleague-basketball/euroleague-ti-isxiei-me-ti-simmetoxi-tou-beikon-stin-anametrisi-tou-panathinaikou-me-tin-ntoumpai/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι Tι ισχύει με τη συμμετοχή του Μπέικον στην αναμέτρηση του Παναθηναϊκού με την Ντουμπάι ΝΤΟΥΜΠΑΪ Ο Ντουέιν Μπέικον αποχώρησε με πρόβλημα στον αστράγαλο στο τελευταίο παιχνίδι της Ντουμπάι με τη Βιλερμπάν. Τι ισχύει για τη συμμετοχή του στην αναμέτρηση με τον Παναθηναϊκό. 1 ΩΡΑ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/10/baC-720x480.jpg"
+    },
+    {
+      "title": "Ο Αλί Άβιλα της Κερέταρο στο... πιάτο του Παναθηναϊκού Ο Αλί Άβιλα της Κερέταρο στο... πιάτο του Παναθηναϊκού",
+      "link": "https://www.sport24.gr/football/panathinaikos-metagrafes-o-ali-avila-tis-keretaro-sto-piato-tou-trifilliou/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Αλί Άβιλα της Κερέταρο στο... πιάτο του Παναθηναϊκού Ο Αλί Άβιλα της Κερέταρο στο... πιάτο του Παναθηναϊκού ΠΑΝΑΘΗΝΑΪΚΟΣ Η μεξικανική Récord αναφέρει ότι μεσάζοντες πρότειναν τον 23χρονο επιθετικό σε Παναθηναϊκό και ΑΕΚ. 6 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/ALI_AVILA-720x480.jpg"
+    },
+    {
+      "title": "Τα τέσσερα προφίλ που ψάχνει ο Παναθηναϊκός για τον Ιανουάριο Τα τέσσερα προφίλ που ψάχνει ο Παναθηναϊκός για τον Ιανουάριο",
+      "link": "https://www.sport24.gr/football/panathinaikos-metagrafes-ta-tessera-profil-pou-psaxnei-to-trifilli-gia-ton-ianouario/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Τα τέσσερα προφίλ που ψάχνει ο Παναθηναϊκός για τον Ιανουάριο Τα τέσσερα προφίλ που ψάχνει ο Παναθηναϊκός για τον Ιανουάριο ΠΑΝΑΘΗΝΑΪΚΟΣ Στόπερ, αμυντικός μέσος και δύο εξτρέμ. Τι ζητά ο Τζέικομπ Νίστρουπ για κάθε θέση και ποια κενά πρέπει να καλύψουν οι νέοι παίκτες στον Παναθηναϊκό. 6 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/neestrup-5-720x480.jpg"
+    },
+    {
+      "title": "H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική",
+      "link": "https://www.sport24.gr/basket/h-anartisi-tou-panathinaikou-apo-to-taxidi-sto-ntoumpai-me-retro-aisthitiki/",
+      "pubDate": null,
+      "date": null,
+      "summary": "H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική H ανάρτηση του Παναθηναϊκού από το ταξίδι στο Ντουμπάι με retro αισθητική ΠΑΝΑΘΗΝΑΪΚΟΣ H KAE Παναθηναϊκός μοιράστηκε ένα ιδιαίτερο VIDEO στα social media, από το ταξίδι της ομάδας στο Ντουμπάι μέσα από τον φακό μίας vintage κάμερας σε retro αισθητική. 15 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/Untitled-7-5-720x480.jpg"
     }
   ]
 }
