@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:01:55Z",
+  "updated": "2026-12-24T16:36:22Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "NewsPao": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Trifilara": {
       "ok": true,
@@ -18,24 +18,28 @@
       "count": 30
     },
     "Google News PAO": {
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael: HTTP 503 from https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael"
     },
     "Novasports": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Google News Ποδόσφαιρο": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Μπάσκετ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -53,7 +57,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-etoimazei-xechoristi-vradia-gia-to-neo-toy-gipedo-i-ekdilosi-me-ti-symvoliki-ora-124638",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός ετοιμάζει ξεχωριστή βραδιά για το νέο του γήπεδο – Η εκδήλωση με τη συμβολική ώρα Ο Παναθηναϊκός ετοιμάζει μια ξεχωριστή εκδήλωση αφιερωμένη στο νέο του γήπεδο στον Βοτανικό, η οποία θα πραγματοποιηθεί στις 26 Ιανουαρίου, με συμβολική ώρα έναρξης τις 19:08. πριν 1 ώρα Κώστας Γουλής",
+      "summary": "Ο Παναθηναϊκός ετοιμάζει ξεχωριστή βραδιά για το νέο του γήπεδο – Η εκδήλωση με τη συμβολική ώρα Ο Παναθηναϊκός ετοιμάζει μια ξεχωριστή εκδήλωση αφιερωμένη στο νέο του γήπεδο στον Βοτανικό, η οποία θα πραγματοποιηθεί στις 26 Ιανουαρίου, με συμβολική ώρα έναρξης τις 19:08. πριν 6 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -64,7 +68,7 @@
       "link": "https://www.athletiko.gr/o-logos-poy-i-aek-echei-perissoteres-pithanotites-apo-ton-olympiako-124633",
       "pubDate": null,
       "date": null,
-      "summary": "Ο λόγος που η ΑΕΚ έχει περισσότερες πιθανότητες από τον Ολυμπιακό Η ισοπαλία της ΑΕΚ με τον Ολυμπιακό δημιούργησε την αίσθηση οτι αυτή είναι ο βασικός αντίπαλος του Παναθηναϊκού για τον τίτλο. πριν 2 ώρες Newsroom",
+      "summary": "Ο λόγος που η ΑΕΚ έχει περισσότερες πιθανότητες από τον Ολυμπιακό Η ισοπαλία της ΑΕΚ με τον Ολυμπιακό δημιούργησε την αίσθηση οτι αυτή είναι ο βασικός αντίπαλος του Παναθηναϊκού για τον τίτλο. πριν 7 ώρες Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -75,7 +79,7 @@
       "link": "https://www.athletiko.gr/apokalypsi-atsermpi-eicha-protasi-apo-ton-panathinaiko-to-skeftomoyn-gia-deka-imeres-124632",
       "pubDate": null,
       "date": null,
-      "summary": "Αποκάλυψη Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκεφτόμουν για δέκα ημέρες» Ο άλλοτε στόπερ της Ίντερ, Φραντσέσκο Ατσέρμπι αποκάλυψε πως τον περασμένο Νοέμβριο δέχθηκε πρόταση από τον Παναθηναϊκό πριν 2 ώρες Κώστας Τόπας",
+      "summary": "Αποκάλυψη Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκεφτόμουν για δέκα ημέρες» Ο άλλοτε στόπερ της Ίντερ, Φραντσέσκο Ατσέρμπι αποκάλυψε πως τον περασμένο Νοέμβριο δέχθηκε πρόταση από τον Παναθηναϊκό πριν 7 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +90,7 @@
       "link": "https://www.athletiko.gr/mporei-o-panathinaikos-na-chasei-to-protathlima-oi-pente-anatropes-kai-to-rekor-tis-aek-124630",
       "pubDate": null,
       "date": null,
-      "summary": "Μπορεί ο Παναθηναϊκός να χάσει το πρωτάθλημα; Οι πέντε ανατροπές και το ρεκόρ της ΑΕΚ Ο Παναθηναϊκός κάνει Χριστούγεννα στο +6 από τον Ολυμπιακό, στο +8 από την ΑΕΚ και στο +14 από τον ΠΑΟΚ. Πόσο συχνά, ο πρωτοπόρος των Χριστουγέννων κατακτά το πρωτάθλημα. πριν 2 ώρες Κώστας Τόπας",
+      "summary": "Μπορεί ο Παναθηναϊκός να χάσει το πρωτάθλημα; Οι πέντε ανατροπές και το ρεκόρ της ΑΕΚ Ο Παναθηναϊκός κάνει Χριστούγεννα στο +6 από τον Ολυμπιακό, στο +8 από την ΑΕΚ και στο +14 από τον ΠΑΟΚ. Πόσο συχνά, ο πρωτοπόρος των Χριστουγέννων κατακτά το πρωτάθλημα. πριν 7 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +101,7 @@
       "link": "https://www.athletiko.gr/o-nistroyp-apokalypse-to-mathima-poy-pire-sti-dania-kai-to-efarmozei-ston-panathinaiko-124626",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Νίστρουπ αποκάλυψε το μάθημα που πήρε στη Δανία και το εφαρμόζει στον Παναθηναϊκό Ο Τζέικομπ Νίστρουπ αποκάλυψε την πιο δύσκολη στιγμή της προπονητικής του διαδρομής, την απόφαση που του άλλαξε την καριέρα και το ιδιαίτερο στοιχείο που συνδέει τον Παναθηναϊκό με τη Βίμποργκ. πριν 2 ώρες Κώστας Τόπας",
+      "summary": "Ο Νίστρουπ αποκάλυψε το μάθημα που πήρε στη Δανία και το εφαρμόζει στον Παναθηναϊκό Ο Τζέικομπ Νίστρουπ αποκάλυψε την πιο δύσκολη στιγμή της προπονητικής του διαδρομής, την απόφαση που του άλλαξε την καριέρα και το ιδιαίτερο στοιχείο που συνδέει τον Παναθηναϊκό με τη Βίμποργκ. πριν 8 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -108,7 +112,7 @@
       "link": "https://www.athletiko.gr/o-froyk-espase-ti-siopi-toy-gia-ton-panathinaiko-kai-to-mellon-toy-sti-rieka-124619",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Φρουκ έσπασε τη σιωπή του για τον Παναθηναϊκό και το μέλλον του στη Ριέκα Ο Τόνι Φρουκ έσπασε τη σιωπή του, αποκάλυψε τι ακριβώς συνέβη με το ενδιαφέρον του Παναθηναϊκού. πριν 3 ώρες Κώστας Τόπας",
+      "summary": "Ο Φρουκ έσπασε τη σιωπή του για τον Παναθηναϊκό και το μέλλον του στη Ριέκα Ο Τόνι Φρουκ έσπασε τη σιωπή του, αποκάλυψε τι ακριβώς συνέβη με το ενδιαφέρον του Παναθηναϊκού. πριν 8 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -119,7 +123,7 @@
       "link": "https://www.athletiko.gr/oi-treis-metagrafes-poy-thelei-na-kanei-o-panathinaikos-ton-ianoyario-ti-ischyei-me-vargkas-kai-kristensen-124616",
       "pubDate": null,
       "date": null,
-      "summary": "Οι τρεις μεταγραφές που θέλει να κάνει ο Παναθηναϊκός τον Ιανουάριο - Τι ισχύει με Βάργκας και Κρίστενσεν Ο Παναθηναϊκός έχει θέσει ως προτεραιότητα την ενίσχυσή του σε τρεις θέσεις στη χειμερινή μεταγραφική περίοδο. Τα δεδομένα για Ρούμπεν Βάργκας και Αντρέας Κρίστενσεν. πριν 3 ώρες Newsroom",
+      "summary": "Οι τρεις μεταγραφές που θέλει να κάνει ο Παναθηναϊκός τον Ιανουάριο - Τι ισχύει με Βάργκας και Κρίστενσεν Ο Παναθηναϊκός έχει θέσει ως προτεραιότητα την ενίσχυσή του σε τρεις θέσεις στη χειμερινή μεταγραφική περίοδο. Τα δεδομένα για Ρούμπεν Βάργκας και Αντρέας Κρίστενσεν. πριν 9 ώρες Newsroom",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -130,7 +134,7 @@
       "link": "https://www.athletiko.gr/erik-palmer-mpraoyn-o-antikatastatis-toy-fan-ntrongkelen-pairnei-arista-124262",
       "pubDate": null,
       "date": null,
-      "summary": "Eρικ Πάλμερ-Μπράουν: Ο αντικαταστάτης του Φαν Ντρόνγκελεν παίρνει άριστα Ο τραυματισμός του Φαν Ντρόνγκελεν έφερε τον Πάλμερ-Μπράουν στο πλευρό του Ντε Φράι στο κέντρο της άμυνας του Παναθηναϊκού, με τον Αμερικανό να καλύπτει ιδανικά το κενό. πριν 23 ώρες Σπύρος Τζάνης",
+      "summary": "Eρικ Πάλμερ-Μπράουν: Ο αντικαταστάτης του Φαν Ντρόνγκελεν παίρνει άριστα Ο τραυματισμός του Φαν Ντρόνγκελεν έφερε τον Πάλμερ-Μπράουν στο πλευρό του Ντε Φράι στο κέντρο της άμυνας του Παναθηναϊκού, με τον Αμερικανό να καλύπτει ιδανικά το κενό. 23.12.2026 Σπύρος Τζάνης",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -141,7 +145,7 @@
       "link": "https://www.athletiko.gr/istoriki-stigmi-gia-ton-panathinaiko-sikothike-to-proto-kommati-sto-stegastro-toy-neoy-gipedoy-video-124475",
       "pubDate": null,
       "date": null,
-      "summary": "Ιστορική στιγμή για τον Παναθηναϊκό: Σηκώθηκε το πρώτο κομμάτι στο στέγαστρο του νέου γηπέδου (video) Ξεκίνησε η τοποθέτηση του στεγάστρου στο νέο γήπεδο του Παναθηναϊκού στον Βοτανικό. πριν 23 ώρες Νίκος Ρόλλας",
+      "summary": "Ιστορική στιγμή για τον Παναθηναϊκό: Σηκώθηκε το πρώτο κομμάτι στο στέγαστρο του νέου γηπέδου (video) Ξεκίνησε η τοποθέτηση του στεγάστρου στο νέο γήπεδο του Παναθηναϊκού στον Βοτανικό. 23.12.2026 Νίκος Ρόλλας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -159,22 +163,44 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/48/imago1068885696h.jpg"
     },
     {
-      "title": "Επιμένουν οι Μεξικανοί για Αβιλα, ΑΕΚ και Παναθηναϊκό – Στο «κόλπο» και η Τσίβας",
-      "link": "https://www.athletiko.gr/epimenoyn-oi-mexikanoi-gia-avila-aek-kai-panathinaiko-sto-kolpo-kai-i-tsivas-124379",
+      "title": "Sold out το Φενέρμπαχτσε - Παναθηναϊκός",
+      "link": "https://www.athletiko.gr/sold-out-to-fenermpachtse-panathinaikos-124668",
       "pubDate": null,
       "date": null,
-      "summary": "Επιμένουν οι Μεξικανοί για Αβιλα, ΑΕΚ και Παναθηναϊκό – Στο «κόλπο» και η Τσίβας Νέο δημοσίευμα από το Μεξικό συνδέει την ΑΕΚ και τον Παναθηναϊκό με τον 23χρονο επιθετικό της Κερέταρο, Αλί Άβιλα, για τον οποίο ενδιαφέρεται και η Τσίβας. 22.12.2026 Ανδρέας Πατίτσας",
+      "summary": "Sold out το Φενέρμπαχτσε - Παναθηναϊκός Η Φενέρμπαχτσε γνωστοποίησε ότι εξαντλήθηκαν τα εισιτήρια για το παιχνίδι της Ulker Sports Arena, απέναντι στον Παναθηναϊκό (29/12, 19.45). πριν 3 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/imago1080969761h.jpg"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/4949647.jpg"
+    },
+    {
+      "title": "Σορτς για το πέρασμα του από τον Παναθηναϊκό: «Εμαθα να θυμάμαι τι παίκτης αλλά και τι άνθρωπος είμαι»",
+      "link": "https://www.athletiko.gr/sorts-gia-to-perasma-toy-apo-ton-panathinaiko-na-thymamai-panta-ti-paiktis-alla-kai-ti-anthropos-eimai-124656",
+      "pubDate": null,
+      "date": null,
+      "summary": "Σορτς για το πέρασμα του από τον Παναθηναϊκό: «Εμαθα να θυμάμαι τι παίκτης αλλά και τι άνθρωπος είμαι» Ο Τι Τζέι Σορτς αναφέρθηκε στις εμπειρίες που αποκόμισε κατά τη διάρκεια της παρουσίας του στον Παναθηναϊκό, μιλώντας σε συνέντευξη που παραχώρησε στο BasketNews πριν 4 ώρες Κωνσταντίνος Μπελιώκας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/48/imago1084500642h.jpg"
+    },
+    {
+      "title": "Παναθηναϊκός και Ολυμπιακός οι μεγάλοι κερδισμένοι της συμφωνίας EuroLeague-Αλαφούζου: Τα τρελά ποσά που θα πάρουν",
+      "link": "https://www.athletiko.gr/panathinaikos-kai-olympiakos-oi-megaloi-kerdismenoi-tis-symfonias-euroleague-alafoyzoy-ta-trela-posa-poy-tha-paroyn-124652",
+      "pubDate": null,
+      "date": null,
+      "summary": "Παναθηναϊκός και Ολυμπιακός οι μεγάλοι κερδισμένοι της συμφωνίας EuroLeague-Αλαφούζου: Τα τρελά ποσά που θα πάρουν Τα τηλεοπτικά δικαιώματα της EuroLeague στην Ελλάδα αλλάζουν χέρια από το 2028, κάτι που θα επηρεάσει άμεσα τα ταμεία των δύο «αιωνίων». πριν 5 ώρες Κωνσταντίνος Μπελιώκας",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7201523.JPG"
     },
     {
       "title": "Το 14-7 που έκανε τη διαφορά στην ήττα του Παναθηναϊκού στο Ντουμπάι",
       "link": "https://www.athletiko.gr/to-14-7-poy-ekane-ti-diafora-stin-itta-toy-panathinaikoy-sto-ntoympai-124601",
       "pubDate": null,
       "date": null,
-      "summary": "Το 14-7 που έκανε τη διαφορά στην ήττα του Παναθηναϊκού στο Ντουμπάι Το στατιστικό που έδειξε πολλά για την ήττα του Παναθηναϊκού, ο οποίος «τιμωρήθηκε» ξανά για τα λάθη του. πριν 1 ώρα Χρήστος Τσάλτας",
+      "summary": "Το 14-7 που έκανε τη διαφορά στην ήττα του Παναθηναϊκού στο Ντουμπάι Το στατιστικό που έδειξε πολλά για την ήττα του Παναθηναϊκού, ο οποίος «τιμωρήθηκε» ξανά για τα λάθη του. πριν 6 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -185,7 +211,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-sto-ntoympai-egrapse-ti-deyteri-pio-chamili-paragogiki-vradia-toy-sti-euroleague-124602",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός στο Ντουμπάι «έγραψε» τη δεύτερη πιο χαμηλή παραγωγική βραδιά του στη Euroleague Οι 70 πόντοι που πέτυχε απέναντι στη Ντουμπάι ήταν η δεύτερη πιο χαμηλή συγκομιδή του Παναθηναϊκού επιθετικά στη φετινή Euroleague. πριν 2 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός στο Ντουμπάι «έγραψε» τη δεύτερη πιο χαμηλή παραγωγική βραδιά του στη Euroleague Οι 70 πόντοι που πέτυχε απέναντι στη Ντουμπάι ήταν η δεύτερη πιο χαμηλή συγκομιδή του Παναθηναϊκού επιθετικά στη φετινή Euroleague. πριν 8 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -196,7 +222,7 @@
       "link": "https://www.athletiko.gr/o-kosmos-toy-panathinaikoy-perimene-tin-apostoli-exo-apo-to-gipedo-para-tin-itta-sto-ntoympai-124566",
       "pubDate": null,
       "date": null,
-      "summary": "Ο κόσμος του Παναθηναϊκού περίμενε την αποστολή έξω από το γήπεδο παρά την ήττα στο Ντουμπάι Οι φίλοι του Παναθηναϊκού, περίμεναν έξω από την Coca-Cola Arena την αποστολή της ομάδας, παρά το γεγονός πως οι «πράσινοι» ηττήθηκαν. πριν 15 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο κόσμος του Παναθηναϊκού περίμενε την αποστολή έξω από το γήπεδο παρά την ήττα στο Ντουμπάι Οι φίλοι του Παναθηναϊκού, περίμεναν έξω από την Coca-Cola Arena την αποστολή της ομάδας, παρά το γεγονός πως οι «πράσινοι» ηττήθηκαν. πριν 21 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +233,7 @@
       "link": "https://www.athletiko.gr/omprantovits-prepei-na-katalavoyme-oti-yparchoyn-pragmata-poy-prepei-na-allaxoyme-124565",
       "pubDate": null,
       "date": null,
-      "summary": "Ομπράντοβιτς: «Πρέπει να καταλάβουμε ότι υπάρχουν πράγματα που πρέπει να αλλάξουμε» Οι δηλώσεις του Ζέλικο Ομπράντοβιτς στη Συνέντευξη Τύπου της αναμέτρησης του Παναθηναϊκού με την Dubai Basketball (23/12, 73-70). πριν 16 ώρες Μιχάλης Ντόκος",
+      "summary": "Ομπράντοβιτς: «Πρέπει να καταλάβουμε ότι υπάρχουν πράγματα που πρέπει να αλλάξουμε» Οι δηλώσεις του Ζέλικο Ομπράντοβιτς στη Συνέντευξη Τύπου της αναμέτρησης του Παναθηναϊκού με την Dubai Basketball (23/12, 73-70). πριν 21 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +244,7 @@
       "link": "https://www.athletiko.gr/paskoyal-den-itan-to-kalytero-mas-mats-alla-einai-simantiki-niki-logo-tis-poiotitas-toy-panathinaikoy-124557",
       "pubDate": null,
       "date": null,
-      "summary": "Πασκουάλ: «Δεν ήταν το καλύτερό μας ματς, αλλά είναι σημαντική νίκη λόγω της ποιότητας του Παναθηναϊκού» Ο Τσάβι Πασκουάλ τόνισε πως η Dubai BC βρίσκεται στον σωστό δρόμο, έπειτα από τη νίκη κόντρα στον Παναθηναϊκό για τη 19η αγωνιστική της EuroLeague. πριν 16 ώρες Γιάννης Γιαννικόπουλος",
+      "summary": "Πασκουάλ: «Δεν ήταν το καλύτερό μας ματς, αλλά είναι σημαντική νίκη λόγω της ποιότητας του Παναθηναϊκού» Ο Τσάβι Πασκουάλ τόνισε πως η Dubai BC βρίσκεται στον σωστό δρόμο, έπειτα από τη νίκη κόντρα στον Παναθηναϊκό για τη 19η αγωνιστική της EuroLeague. πριν 21 ώρες Γιάννης Γιαννικόπουλος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -229,7 +255,7 @@
       "link": "https://www.athletiko.gr/omprantovits-124546",
       "pubDate": null,
       "date": null,
-      "summary": "Λακωνικός ο Ομπράντοβιτς: «Κάναμε λάθη και πήραμε κακές αποφάσεις» Ο Ζέλικο Ομπράντοβιτς χρησιμοποίησε μόλις μία πρόταση για να περιγράψει την ήττα του Παναθηναϊκού στο Ντουμπάι (70-73, 23/12). πριν 16 ώρες Γιάννης Γιαννικόπουλος",
+      "summary": "Λακωνικός ο Ομπράντοβιτς: «Κάναμε λάθη και πήραμε κακές αποφάσεις» Ο Ζέλικο Ομπράντοβιτς χρησιμοποίησε μόλις μία πρόταση για να περιγράψει την ήττα του Παναθηναϊκού στο Ντουμπάι (70-73, 23/12). πριν 22 ώρες Γιάννης Γιαννικόπουλος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -240,7 +266,7 @@
       "link": "https://www.athletiko.gr/pote-einai-to-epomeno-mats-toy-panathinaikoy-stin-euroleague-124504",
       "pubDate": null,
       "date": null,
-      "summary": "Πότε είναι το επόμενο ματς του Παναθηναϊκού στην EuroLeague Ο αντίπαλος και η ώρα έναρξης της επόμενης αναμέτρησης του Παναθηναϊκού στην EuroLeague. πριν 16 ώρες Μιχάλης Ντόκος",
+      "summary": "Πότε είναι το επόμενο ματς του Παναθηναϊκού στην EuroLeague Ο αντίπαλος και η ώρα έναρξης της επόμενης αναμέτρησης του Παναθηναϊκού στην EuroLeague. πριν 22 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -251,132 +277,143 @@
       "link": "https://www.athletiko.gr/i-vathmologia-tis-euroleague-meta-to-paichnidi-toy-panathinaikoy-me-tin-dubai-bc-124509",
       "pubDate": null,
       "date": null,
-      "summary": "Η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού από την Dubai BC Δείτε πώς διαμορφώνεται ο βαθμολογικός πίνακας της EuroLeague μετά την αναμέτρηση του Παναθηναϊκού στα ΗΑΕ, απέναντι στην Dubai Basketball. πριν 16 ώρες Μιχάλης Ντόκος",
+      "summary": "Η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού από την Dubai BC Δείτε πώς διαμορφώνεται ο βαθμολογικός πίνακας της EuroLeague μετά την αναμέτρηση του Παναθηναϊκού στα ΗΑΕ, απέναντι στην Dubai Basketball. πριν 22 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
       "image": "https://cdn.athletiko.gr/portal-img/default/49/7219821.JPG"
     },
     {
-      "title": "Ένας Ναν δεν αρκούσε για τον Παναθηναϊκό, λάθη και αστοχία των υποχρέωσαν σε ήττα στο Ντουμπάι",
-      "link": "https://www.athletiko.gr/enas-nan-den-arkoyse-gia-ton-panathinaiko-lathi-kai-astochia-ton-ypochreosan-se-itta-sto-ntoympai-124515",
-      "pubDate": null,
-      "date": null,
-      "summary": "Ένας Ναν δεν αρκούσε για τον Παναθηναϊκό, λάθη και αστοχία των υποχρέωσαν σε ήττα στο Ντουμπάι Ο Κέντρικ Ναν ήταν σημείο αναφοράς στην επίθεση, αλλά δεν ήταν αρκετός για τον Παναθηναϊκό, που γνώρισε την ήττα από τη Ντουμπάι με 73-70. πριν 16 ώρες Χρήστος Τσάλτας",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/5518571.jpg"
-    },
-    {
-      "title": "Ο Κέντρικ Ναν «πυροβόλησε» από το κέντρο κόντρα στην Dubai BC με τη λήξη του ημιχρόνου (video)",
-      "link": "https://www.athletiko.gr/o-kentrik-nan-pyrovolise-apo-to-kentro-kontra-stin-dubai-bc-video-124532",
-      "pubDate": null,
-      "date": null,
-      "summary": "Ο Κέντρικ Ναν «πυροβόλησε» από το κέντρο κόντρα στην Dubai BC με τη λήξη του ημιχρόνου (video) Ο Αμερικανός σουτέρ έβαλε καλαθάρα μισού γηπέδου στα ΗΑΕ και μείωσε για τον Παναθηναϊκό απέναντι στην Dubai Basketball, λίγο πριν εκπνεύσει το πρώτο μέρος. πριν 18 ώρες Μιχάλης Ντόκος",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/nan.jpg"
-    },
-    {
-      "title": "Παναθηναϊκός, Transfermarkt: Άλλαξαν οι τιμές 20 παικτών – Οι μεγάλοι κερδισμένοι και χαμένοι",
-      "link": "https://newspao.gr/podosfairo/801279_panathinaikos-transfermarkt-allaxan-oi-times-20-paikton-oi-megaloi-kerdismenoi-kai-chamenoi.html",
-      "pubDate": "2026-12-24T10:43:44Z",
-      "date": "2026-12-24T10:43:44Z",
-      "summary": "Νέα δεδομένα στις χρηματιστηριακές αξίες των ποδοσφαιριστών του Παναθηναϊκού, με τέσσερις παίκτες να καταγράφουν άνοδο δύο εκατομμυρίων ευρώ έκαστος. The post Παναθηναϊκός, Transfermarkt: Άλλαξαν οι τιμές 20 παικτών – Οι μεγάλοι κερδισμένοι και χαμένοι appeared first on Newspao.gr . Νέα δεδομένα στις χρηματιστηριακές αξίες των ποδοσφαιριστών του Παναθηναϊκού, με τέσσερις παίκτες να καταγράφουν άνοδο δύο εκατομμυρίων ευρώ έκαστος. The post Παναθηναϊκός, Transfermarkt: Άλλαξαν οι τιμές 20 παικτών ",
+      "title": "Παναθηναϊκός: Στην Αθήνα και πάλι ο Αχμέντ Τουμπά (pic)",
+      "link": "https://newspao.gr/podosfairo/801327_panathinaikos-stin-athina-kai-pali-o-achment-toympa-pic.html",
+      "pubDate": "2026-12-24T16:08:30Z",
+      "date": "2026-12-24T16:08:30Z",
+      "summary": "Στην Αθήνα βρίσκεται για τις ημέρες των Χριστουγέννων ο στόπερ του Παναθηναϊκού, Αχμέντ Τουμπά που αγωνίζεται με τη μορφή δανεισμού στη Χάβρη. The post Παναθηναϊκός: Στην Αθήνα και πάλι ο Αχμέντ Τουμπά (pic) appeared first on Newspao.gr . Στην Αθήνα βρίσκεται για τις ημέρες των Χριστουγέννων ο στόπερ του Παναθηναϊκού, Αχμέντ Τουμπά που αγωνίζεται με τη μορφή δανεισμού στη Χάβρη. The post Παναθηναϊκός: Στην Αθήνα και πάλι ο Αχμέντ Τουμπά (pic) appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/01/omadiki-panathinaikos-5-scaled.webp"
+      "image": "https://newspao.gr/wp-content/uploads/2026/08/29/touba-7.jpg"
     },
     {
-      "title": "Ανακοινώθηκε το μεγάλο deal: Η EuroLeague σε ΣΚΑΪ και ΣΠΟΡ FM TV – Η επίσημη ανακοίνωση",
-      "link": "https://newspao.gr/basket/801273_anakoinothike-to-megalo-deal-i-euroleague-se-skai-kai-spor-fm-tv-i-episimi-anakoinosi.html",
-      "pubDate": "2026-12-24T10:15:09Z",
-      "date": "2026-12-24T10:15:09Z",
-      "summary": "Επισημοποιήθηκε η συμφωνία για τα τηλεοπτικά δικαιώματα της EuroLeague, με τους αγώνες του Παναθηναϊκού να αποκτούν νέα τηλεοπτική στέγη από το 2028. The post Ανακοινώθηκε το μεγάλο deal: Η EuroLeague σε ΣΚΑΪ και ΣΠΟΡ FM TV – Η επίσημη ανακοίνωση appeared first on Newspao.gr . Επισημοποιήθηκε η συμφωνία για τα τηλεοπτικά δικαιώματα της EuroLeague, με τους αγώνες του Παναθηναϊκού να αποκτούν νέα τηλεοπτική στέγη από το 2028. The post Ανακοινώθηκε το μεγάλο deal: Η EuroLeague σε ΣΚΑΪ και ΣΠΟΡ FM T",
+      "title": "Παναθηναϊκός: Το σενάριο για να «ρεφάρει» την ήττα στο Ντουμπάι",
+      "link": "https://newspao.gr/basket/801315_panathinaikos-to-senario-gia-na-refarei-tin-itta-sto-ntoympai.html",
+      "pubDate": "2026-12-24T15:03:32Z",
+      "date": "2026-12-24T15:03:32Z",
+      "summary": "Η αναμέτρηση με τη Φενέρμπαχτσε αποκτά ακόμη μεγαλύτερη βαθμολογική σημασία για τον Παναθηναϊκό μετά την ήττα στα Ηνωμένα Αραβικά Εμιράτα. The post Παναθηναϊκός: Το σενάριο για να «ρεφάρει» την ήττα στο Ντουμπάι appeared first on Newspao.gr . Η αναμέτρηση με τη Φενέρμπαχτσε αποκτά ακόμη μεγαλύτερη βαθμολογική σημασία για τον Παναθηναϊκό μετά την ήττα στα Ηνωμένα Αραβικά Εμιράτα. The post Παναθηναϊκός: Το σενάριο για να «ρεφάρει» την ήττα στο Ντουμπάι appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/1_184901.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/23/nunn-scaled.webp"
     },
     {
-      "title": "Ο αλγόριθμος «υποτιμά» τον πρώτο και καλύτερο Παναθηναϊκό – Τα ποσοστά για το Κύπελλο!",
-      "link": "https://newspao.gr/podosfairo/801267_o-algorithmos-ypotima-ton-proto-kai-kalytero-panathinaiko-ta-pososta-gia-to-kypello.html",
-      "pubDate": "2026-12-24T09:46:36Z",
-      "date": "2026-12-24T09:46:36Z",
-      "summary": "Μόλις τρίτο φαβορί για την κατάκτηση του Κυπέλλου Ελλάδας εμφανίζει ο αλγόριθμος τον πρωτοπόρο και εντυπωσιακό φέτος Παναθηναϊκό. The post Ο αλγόριθμος «υποτιμά» τον πρώτο και καλύτερο Παναθηναϊκό – Τα ποσοστά για το Κύπελλο! appeared first on Newspao.gr . Μόλις τρίτο φαβορί για την κατάκτηση του Κυπέλλου Ελλάδας εμφανίζει ο αλγόριθμος τον πρωτοπόρο και εντυπωσιακό φέτος Παναθηναϊκό. The post Ο αλγόριθμος «υποτιμά» τον πρώτο και καλύτερο Παναθηναϊκό – Τα ποσοστά για το Κύπελλο! appeared first on",
+      "title": "Παρασκήνιο με ΣΠΟΡ FM TV-EuroLeague: Η καθοριστική παρέμβαση του Αλαφούζου",
+      "link": "https://newspao.gr/basket/801309_euroleague-to-paraskinio-tis-symfonias-kai-i-kathoristiki-paremvasi-toy-alafoyzoy.html",
+      "pubDate": "2026-12-24T14:32:45Z",
+      "date": "2026-12-24T14:32:45Z",
+      "summary": "Το ταξίδι του Γιάννη Αλαφούζου στη Βαρκελώνη, η ανταγωνιστική προσφορά και η κίνηση που αλλάζει το τηλεοπτικό τοπίο του μπάσκετ του Παναθηναϊκού. The post Παρασκήνιο με ΣΠΟΡ FM TV-EuroLeague: Η καθοριστική παρέμβαση του Αλαφούζου appeared first on Newspao.gr . Το ταξίδι του Γιάννη Αλαφούζου στη Βαρκελώνη, η ανταγωνιστική προσφορά και η κίνηση που αλλάζει το τηλεοπτικό τοπίο του μπάσκετ του Παναθηναϊκού. The post Παρασκήνιο με ΣΠΟΡ FM TV-EuroLeague: Η καθοριστική παρέμβαση του Αλαφούζου appeared ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/omadiki-panathinaikos-scaled.webp"
+      "image": "https://newspao.gr/wp-content/uploads/2026/09/24/alafouzos.jpg"
     },
     {
-      "title": "Παναθηναϊκός: Κρατήστε την ημερομηνία – Η μεγάλη αποκάλυψη για τον Βοτανικό!",
-      "link": "https://newspao.gr/podosfairo/801264_panathinaikos-kratiste-tin-imerominia-i-megali-apokalypsi-gia-ton-votaniko.html",
-      "pubDate": "2026-12-24T09:31:16Z",
-      "date": "2026-12-24T09:31:16Z",
-      "summary": "Η ΠΑΕ Παναθηναϊκός ανακοίνωσε τη διεξαγωγή ειδικής εκδήλωσης για το νέο γήπεδο, με φόντο την αποκάλυψη της ονομασίας του. The post Παναθηναϊκός: Κρατήστε την ημερομηνία – Η μεγάλη αποκάλυψη για τον Βοτανικό! appeared first on Newspao.gr . Η ΠΑΕ Παναθηναϊκός ανακοίνωσε τη διεξαγωγή ειδικής εκδήλωσης για το νέο γήπεδο, με φόντο την αποκάλυψη της ονομασίας του. The post Παναθηναϊκός: Κρατήστε την ημερομηνία – Η μεγάλη αποκάλυψη για τον Βοτανικό! appeared first on Newspao.gr .",
+      "title": "Όλο το παρασκήνιο της μεταγραφής που δεν έγινε στον Παναθηναϊκό",
+      "link": "https://newspao.gr/podosfairo/801308_olo-to-paraskinio-tis-metagrafis-poy-den-egine-ston-panathinaiko.html",
+      "pubDate": "2026-12-24T14:26:26Z",
+      "date": "2026-12-24T14:26:26Z",
+      "summary": "Ο Φραντσέσκο Ατσέρμπι είχε φτάσει μια ανάσα από το Τριφύλλι, πριν ανατρέψει τον μεταγραφικό σχεδιασμό με την απόφασή του να αποσυρθεί. The post Όλο το παρασκήνιο της μεταγραφής που δεν έγινε στον Παναθηναϊκό appeared first on Newspao.gr . Ο Φραντσέσκο Ατσέρμπι είχε φτάσει μια ανάσα από το Τριφύλλι, πριν ανατρέψει τον μεταγραφικό σχεδιασμό με την απόφασή του να αποσυρθεί. The post Όλο το παρασκήνιο της μεταγραφής που δεν έγινε στον Παναθηναϊκό appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/11/24/votanikos-8.jpg"
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/profile_player-960x540-6-16.jpg"
     },
     {
-      "title": "ΠΑΟΚ – Παναθηναϊκός: Με Πιτσίλκα οι διαιτητές του ντέρμπι κορυφής",
-      "link": "https://newspao.gr/basket/801261_paok-panathinaikos-me-pitsilka-oi-diaitites-toy-ntermpi-koryfis.html",
-      "pubDate": "2026-12-24T09:11:52Z",
-      "date": "2026-12-24T09:11:52Z",
-      "summary": "Η ΚΕΔ ανακοίνωσε τη διαιτητική τριάδα της αναμέτρησης του Παναθηναϊκού με τον ΠΑΟΚ για τη 12η αγωνιστική της Stoiximan GBL. The post ΠΑΟΚ – Παναθηναϊκός: Με Πιτσίλκα οι διαιτητές του ντέρμπι κορυφής appeared first on Newspao.gr . Η ΚΕΔ ανακοίνωσε τη διαιτητική τριάδα της αναμέτρησης του Παναθηναϊκού με τον ΠΑΟΚ για τη 12η αγωνιστική της Stoiximan GBL. The post ΠΑΟΚ – Παναθηναϊκός: Με Πιτσίλκα οι διαιτητές του ντέρμπι κορυφής appeared first on Newspao.gr .",
+      "title": "Με διπλή τηλεοπτική μετάδοση το ΠΑΟΚ – Παναθηναϊκός!",
+      "link": "https://newspao.gr/basket/801306_me-dipli-tileoptiki-metadosi-to-paok-panathinaikos.html",
+      "pubDate": "2026-12-24T14:15:04Z",
+      "date": "2026-12-24T14:15:04Z",
+      "summary": "Από δύο τηλεοπτικά κανάλια θα μεταδοθεί το ντέρμπι κορυφής του Παναθηναϊκού με τον ΠΑΟΚ για τη 12η αγωνιστική της Stoiximan GBL. The post Με διπλή τηλεοπτική μετάδοση το ΠΑΟΚ – Παναθηναϊκός! appeared first on Newspao.gr . Από δύο τηλεοπτικά κανάλια θα μεταδοθεί το ντέρμπι κορυφής του Παναθηναϊκού με τον ΠΑΟΚ για τη 12η αγωνιστική της Stoiximan GBL. The post Με διπλή τηλεοπτική μετάδοση το ΠΑΟΚ – Παναθηναϊκός! appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/pitsilkas.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/15/omadiki-panathinaikos-scaled.jpg"
     },
     {
-      "title": "Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα για δέκα ημέρες»",
-      "link": "https://newspao.gr/podosfairo/801258_atsermpi-eicha-protasi-apo-ton-panathinaiko-to-skeftika-gia-deka-imeres.html",
-      "pubDate": "2026-12-24T08:53:53Z",
-      "date": "2026-12-24T08:53:53Z",
-      "summary": "Ο Φραντσέσκο Ατσέρμπι αποκάλυψε ότι βρέθηκε μπροστά στην προοπτική να συνεχίσει την καριέρα του στον Παναθηναϊκό, πριν αποφασίσει να αποσυρθεί. The post Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα για δέκα ημέρες» appeared first on Newspao.gr . Ο Φραντσέσκο Ατσέρμπι αποκάλυψε ότι βρέθηκε μπροστά στην προοπτική να συνεχίσει την καριέρα του στον Παναθηναϊκό, πριν αποφασίσει να αποσυρθεί. The post Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα για δέκα ημέρες» appeared first ",
+      "title": "Παναθηναϊκός: Sold out ανακοίνωσε η Φενέρμπαχτσε!",
+      "link": "https://newspao.gr/basket/801303_panathinaikos-sold-out-anakoinose-i-fenermpachtse.html",
+      "pubDate": "2026-12-24T13:22:02Z",
+      "date": "2026-12-24T13:22:02Z",
+      "summary": "Σε κατάμεστη έδρα θα αγωνιστεί ο Παναθηναϊκός στην Κωνσταντινούπολη, καθώς η Φενέρμπαχτσε ανακοίνωσε την εξάντληση των εισιτηρίων της αναμέτρησης. The post Παναθηναϊκός: Sold out ανακοίνωσε η Φενέρμπαχτσε! appeared first on Newspao.gr . Σε κατάμεστη έδρα θα αγωνιστεί ο Παναθηναϊκός στην Κωνσταντινούπολη, καθώς η Φενέρμπαχτσε ανακοίνωσε την εξάντληση των εισιτηρίων της αναμέτρησης. The post Παναθηναϊκός: Sold out ανακοίνωσε η Φενέρμπαχτσε! appeared first on Newspao.gr .",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/screenshot_1.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/screenshot_3-1.png"
     },
     {
-      "title": "Νίστρουπ: Η εξομολόγηση για την καλύτερη απόφαση της καριέρας του και τον Παναθηναϊκό",
-      "link": "https://newspao.gr/podosfairo/801256_nistroyp-i-exomologisi-gia-tin-kalyteri-apofasi-tis-karieras-toy-kai-ton-panathinaiko.html",
-      "pubDate": "2026-12-24T08:38:16Z",
-      "date": "2026-12-24T08:38:16Z",
-      "summary": "Ο Τζέικομπ Νίστρουπ γύρισε πίσω στον χρόνο, εξηγώντας πώς η θητεία του στη Βίμποργκ επηρεάζει τη σημερινή του δουλειά στον Παναθηναϊκό. The post Νίστρουπ: Η εξομολόγηση για την καλύτερη απόφαση της καριέρας του και τον Παναθηναϊκό appeared first on Newspao.gr . Ο Τζέικομπ Νίστρουπ γύρισε πίσω στον χρόνο, εξηγώντας πώς η θητεία του στη Βίμποργκ επηρεάζει τη σημερινή του δουλειά στον Παναθηναϊκό. The post Νίστρουπ: Η εξομολόγηση για την καλύτερη απόφαση της καριέρας του και τον Παναθηναϊκό appeare",
+      "title": "Παναθηναϊκός: Έχει «λοκάρει» και δεύτερο χαφ εκτός του Τσερνίκοφ",
+      "link": "https://newspao.gr/podosfairo/801003_panathinaikos-echei-lokarei-kai-deytero-chaf-ektos-toy-tsernikof.html",
+      "pubDate": "2026-12-24T13:20:40Z",
+      "date": "2026-12-24T13:20:40Z",
+      "summary": "Ο Παναθηναϊκός έχει ξεχωρίσει ακόμη μία περίπτωση μέσου με αντίστοιχα χαρακτηριστικά του Τσερνίκοφ, αναζητώντας διαφορετικές αγωνιστικές λύσεις για τον Τζέικομπ Νίστρουπ. The post Παναθηναϊκός: Έχει «λοκάρει» και δεύτερο χαφ εκτός του Τσερνίκοφ appeared first on Newspao.gr . Ο Παναθηναϊκός έχει ξεχωρίσει ακόμη μία περίπτωση μέσου με αντίστοιχα χαρακτηριστικά του Τσερνίκοφ, αναζητώντας διαφορετικές αγωνιστικές λύσεις για τον Τζέικομπ Νίστρουπ. The post Παναθηναϊκός: Έχει «λοκάρει» και δεύτερο χαφ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/17/neestrup-scaled.webp"
+      "image": "https://newspao.gr/wp-content/uploads/2026/10/15/7123656-scaled.jpg"
     },
     {
-      "title": "Παναθηναϊκός: «Κλειδωμένες» οι τρεις μεταγραφές – Πώς ανοίγει ο δρόμος για τέταρτη",
-      "link": "https://newspao.gr/podosfairo/801080_panathinaikos-kleidomenes-oi-treis-metagrafes-pos-anoigei-o-dromos-gia-tetarti.html",
-      "pubDate": "2026-12-24T08:22:27Z",
-      "date": "2026-12-24T08:22:27Z",
-      "summary": "Συγκεκριμένες είναι οι προτεραιότητες του Παναθηναϊκού για τον Ιανουάριο, με τις πιθανές αποχωρήσεις και τους τραυματισμούς να επηρεάζουν τον συνολικό σχεδιασμό. The post Παναθηναϊκός: «Κλειδωμένες» οι τρεις μεταγραφές – Πώς ανοίγει ο δρόμος για τέταρτη appeared first on Newspao.gr . Συγκεκριμένες είναι οι προτεραιότητες του Παναθηναϊκού για τον Ιανουάριο, με τις πιθανές αποχωρήσεις και τους τραυματισμούς να επηρεάζουν τον συνολικό σχεδιασμό. The post Παναθηναϊκός: «Κλειδωμένες» οι τρεις μεταγρα",
+      "title": "Σορτς για το πέρασμα του από τον Παναθηναϊκό: «Πήρα μάθημα στο να θυμάμαι πάντα ποιος παίκτης είμαι»",
+      "link": "https://newspao.gr/basket/801299_sorts-gia-panathinaiko-pira-mathima-sto-na-thymamai-panta-poios-paiktis-eimai.html",
+      "pubDate": "2026-12-24T11:47:53Z",
+      "date": "2026-12-24T11:47:53Z",
+      "summary": "Ο Τι Τζέι Σορτς μίλησε για την εμπειρία του στον Παναθηναϊκό και την εμπιστοσύνη που απολαμβάνει πλέον στη Βαλένθια. The post Σορτς για το πέρασμα του από τον Παναθηναϊκό: «Πήρα μάθημα στο να θυμάμαι πάντα ποιος παίκτης είμαι» appeared first on Newspao.gr . Ο Τι Τζέι Σορτς μίλησε για την εμπειρία του στον Παναθηναϊκό και την εμπιστοσύνη που απολαμβάνει πλέον στη Βαλένθια. The post Σορτς για το πέρασμα του από τον Παναθηναϊκό: «Πήρα μάθημα στο να θυμάμαι πάντα ποιος παίκτης είμαι» appeared first ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/20/omadiki-panathinaikos-scaled.webp"
+      "image": "https://newspao.gr/wp-content/uploads/2026/09/29/shorts.png"
     },
     {
-      "title": "Φρουκ: «Δεν ήθελα να το πω δημόσια, αλλά επαναλαμβάνονται ψέματα» – Τι αποκάλυψε για Παναθηναϊκό",
-      "link": "https://newspao.gr/podosfairo/801195_froyk-den-ithela-na-to-po-dimosia-alla-epanalamvanontai-psemata-ti-apokalypse-gia-panathinaiko.html",
-      "pubDate": "2026-12-24T07:56:21Z",
-      "date": "2026-12-24T07:56:21Z",
-      "summary": "Ο Τόνι Φρουκ έδωσε τη δική του εκδοχή για το ενδιαφέρον του Παναθηναϊκού, το συμβόλαιό του και την επιθυμία του να πάρει μεταγραφή. The post Φρουκ: «Δεν ήθελα να το πω δημόσια, αλλά επαναλαμβάνονται ψέματα» – Τι αποκάλυψε για Παναθηναϊκό appeared first on Newspao.gr . Ο Τόνι Φρουκ έδωσε τη δική του εκδοχή για το ενδιαφέρον του Παναθηναϊκού, το συμβόλαιό του και την επιθυμία του να πάρει μεταγραφή. The post Φρουκ: «Δεν ήθελα να το πω δημόσια, αλλά επαναλαμβάνονται ψέματα» – Τι αποκάλυψε για Παναθ",
+      "title": "Ρούμπεν Βάργκας: Υπό ποιες συνθήκες θα μπορούσε να απασχολήσει τον Παναθηναϊκό",
+      "link": "https://newspao.gr/podosfairo/801234_roympen-vargkas-ypo-poies-synthikes-tha-mporoyse-na-apascholisei-ton-panathinaiko.html",
+      "pubDate": "2026-12-24T11:41:14Z",
+      "date": "2026-12-24T11:41:14Z",
+      "summary": "Η περίπτωση του Ελβετού εξτρέμ της Σεβίλλης, η αποτίμησή του και τα δεδομένα που θα μπορούσαν να αλλάξουν τις μεταγραφικές προτεραιότητες του Παναθηναϊκού. The post Ρούμπεν Βάργκας: Υπό ποιες συνθήκες θα μπορούσε να απασχολήσει τον Παναθηναϊκό appeared first on Newspao.gr . Η περίπτωση του Ελβετού εξτρέμ της Σεβίλλης, η αποτίμησή του και τα δεδομένα που θα μπορούσαν να αλλάξουν τις μεταγραφικές προτεραιότητες του Παναθηναϊκού. The post Ρούμπεν Βάργκας: Υπό ποιες συνθήκες θα μπορούσε να απασχολήσ",
       "source": "NewsPao",
       "color": "#0a7d2e",
       "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/02/04/fruk.png"
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/24/maxresdefault.jpg"
+    },
+    {
+      "title": "Παναθηναϊκός, βαθμολογία: Τα δύο παιχνίδια που μπορούν να «κόψουν τα πόδια» των διωκτών του",
+      "link": "https://newspao.gr/podosfairo/801277_panathinaikos-vathmologia-ta-dyo-paichnidia-poy-mporoyn-na-kopsoyn-ta-podia-ton-diokton-toy.html",
+      "pubDate": "2026-12-24T11:17:15Z",
+      "date": "2026-12-24T11:17:15Z",
+      "summary": "Δύο απαιτητικές εκτός έδρας αναμετρήσεις περιμένουν τον Παναθηναϊκό με την είσοδο του 2027, οι οποίες μπορούν να αποδειχθούν καθοριστικές στη μάχη του πρωταθλήματος. The post Παναθηναϊκός, βαθμολογία: Τα δύο παιχνίδια που μπορούν να «κόψουν τα πόδια» των διωκτών του appeared first on Newspao.gr . Δύο απαιτητικές εκτός έδρας αναμετρήσεις περιμένουν τον Παναθηναϊκό με την είσοδο του 2027, οι οποίες μπορούν να αποδειχθούν καθοριστικές στη μάχη του πρωταθλήματος. The post Παναθηναϊκός, βαθμολογία: Τ",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/12/paofc-2026-11-12t212427.369.jpg"
+    },
+    {
+      "title": "Αποκάλυψη Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»!",
+      "link": "https://trifilara.gr/apokalypsi-atserbi-eicha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres/?utm_source=rss&utm_medium=rss&utm_campaign=apokalypsi-atserbi-eicha-protasi-apo-ton-panathinaiko-to-skeftika-deka-meres",
+      "pubDate": "2026-12-24T14:55:28Z",
+      "date": "2026-12-24T14:55:28Z",
+      "summary": "Ο πολύπειρος Ιταλός κεντρικός αμυντικός αποκάλυψε την πρόταση που δέχθηκε από το «Τριφύλλι» τον περασμένο Νοέμβριο. The post Αποκάλυψη Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»! appeared first on Trifilara.gr . Ο πολύπειρος Ιταλός κεντρικός αμυντικός αποκάλυψε την πρόταση που δέχθηκε από το «Τριφύλλι» τον περασμένο Νοέμβριο. The post Αποκάλυψη Ατσέρμπι: «Είχα πρόταση από τον Παναθηναϊκό, το σκέφτηκα δέκα μέρες»! appeared first on Trifilara.gr .",
+      "source": "Trifilara",
+      "color": "#2d8a2d",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: «Κλείδωσε» η μεγάλη βραδιά για το νέο γήπεδο στον Βοτανικό!",
+      "link": "https://trifilara.gr/panathinaikos-kleidose-i-megali-vradia-gia-to-neo-gipedo-ston-votaniko/?utm_source=rss&utm_medium=rss&utm_campaign=panathinaikos-kleidose-i-megali-vradia-gia-to-neo-gipedo-ston-votaniko",
+      "pubDate": "2026-12-24T14:42:54Z",
+      "date": "2026-12-24T14:42:54Z",
+      "summary": "Η «πράσινη» ΠΑΕ ανακοίνωσε την ημερομηνία της εκδήλωσης για τη νέα έδρα του «Τριφυλλιού», στην οποία αναμένεται να αποκαλυφθεί και η ονομασία της. The post Παναθηναϊκός: «Κλείδωσε» η μεγάλη βραδιά για το νέο γήπεδο στον Βοτανικό! appeared first on Trifilara.gr . Η «πράσινη» ΠΑΕ ανακοίνωσε την ημερομηνία της εκδήλωσης για τη νέα έδρα του «Τριφυλλιού», στην οποία αναμένεται να αποκαλυφθεί και η ονομασία της. The post Παναθηναϊκός: «Κλείδωσε» η μεγάλη βραδιά για το νέο γήπεδο στον Βοτανικό! appeare",
+      "source": "Trifilara",
+      "color": "#2d8a2d",
+      "sport": "football",
+      "image": ""
     },
     {
       "title": "Βαθμολογία Super League: Ιδανικό «δώρο» στο του 2026 για τον Παναθηναϊκό! – Η διαφορά μετά το Ολυμπιακός – ΑΕΚ",
@@ -434,48 +471,26 @@
       "image": ""
     },
     {
-      "title": "Τα πρώτα λόγια του Ομπράντοβιτς μετά το Ντουμπάι – Παναθηναϊκός",
-      "link": "https://trifilara.gr/ta-prota-logia-tou-obrantovits-meta-to-ntoubai-panathinaikos/?utm_source=rss&utm_medium=rss&utm_campaign=ta-prota-logia-tou-obrantovits-meta-to-ntoubai-panathinaikos",
-      "pubDate": "2026-12-23T18:17:41Z",
-      "date": "2026-12-23T18:17:41Z",
-      "summary": "Ο Ζέλικο Ομπράντοβιτς μίλησε μετά το τέλος της αναμέτρησης, σχολιάζοντας την εικόνα του «Τριφυλλιού» και τα γεγονότα που σημάδεψαν το παιχνίδι. The post Τα πρώτα λόγια του Ομπράντοβιτς μετά το Ντουμπάι – Παναθηναϊκός appeared first on Trifilara.gr . Ο Ζέλικο Ομπράντοβιτς μίλησε μετά το τέλος της αναμέτρησης, σχολιάζοντας την εικόνα του «Τριφυλλιού» και τα γεγονότα που σημάδεψαν το παιχνίδι. The post Τα πρώτα λόγια του Ομπράντοβιτς μετά το Ντουμπάι – Παναθηναϊκός appeared first on Trifilara.gr .",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
+      "title": "Φενέρμπαχτσε: Sold out το παιχνίδι με τον Παναθηναϊκό!",
+      "link": "https://www.gazzetta.gr/basketball/euroleague/2597986/fenermpahtse-sold-out-paihnidi-me-ton-panathinaiko",
+      "pubDate": "2026-12-24T13:10:18Z",
+      "date": "2026-12-24T13:10:18Z",
+      "summary": "Δεν θα πέφτει καρφίτσα στην αναμέτρηση μεταξύ Φενέρμπαχτσε-Παναθηναϊκού όπως ανακοίνωσε σχετικά η τουρκική ομάδα. Δεν θα πέφτει καρφίτσα στην αναμέτρηση μεταξύ Φενέρμπαχτσε-Παναθηναϊκού όπως ανακοίνωσε σχετικά η τουρκική ομάδα.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_fenerbahce_intime.jpg?itok=R0cBx6c3"
     },
     {
-      "title": "Η βαθμολογία της EuroLeague μετά το Ντουμπάι – Παναθηναϊκός",
-      "link": "https://trifilara.gr/i-vathmologia-tis-euroleague-meta-to-ntoubai-panathinaikos/?utm_source=rss&utm_medium=rss&utm_campaign=i-vathmologia-tis-euroleague-meta-to-ntoubai-panathinaikos",
-      "pubDate": "2026-12-23T18:07:58Z",
-      "date": "2026-12-23T18:07:58Z",
-      "summary": "Οι «πράσινοι» παρουσιάστηκαν κατώτεροι των περιστάσεων στα Ηνωμένα Αραβικά Εμιράτα, ολοκληρώνοντας τον πρώτο γύρο της διοργάνωσης με ρεκόρ 13-6. The post Η βαθμολογία της EuroLeague μετά το Ντουμπάι – Παναθηναϊκός appeared first on Trifilara.gr . Οι «πράσινοι» παρουσιάστηκαν κατώτεροι των περιστάσεων στα Ηνωμένα Αραβικά Εμιράτα, ολοκληρώνοντας τον πρώτο γύρο της διοργάνωσης με ρεκόρ 13-6. The post Η βαθμολογία της EuroLeague μετά το Ντουμπάι – Παναθηναϊκός appeared first on Trifilara.gr .",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Ντουμπάι – Παναθηναϊκός: Αδίκησε τον εαυτό του και πέταξε την ευκαιρία για ένα μεγάλο διπλό!",
-      "link": "https://trifilara.gr/ntoubai-panathinaikos-adikise-ton-eafto-tou-kai-petaxe-tin-efkairia-gia-ena-megalo-diplo/?utm_source=rss&utm_medium=rss&utm_campaign=ntoubai-panathinaikos-adikise-ton-eafto-tou-kai-petaxe-tin-efkairia-gia-ena-megalo-diplo",
-      "pubDate": "2026-12-23T18:07:44Z",
-      "date": "2026-12-23T18:07:44Z",
-      "summary": "Το «Τριφύλλι» πλήρωσε τα λάθη, την αστοχία και τις χαμένες ευκαιρίες του, με αποτέλεσμα να φύγει με σκυμμένο το κεφάλι από τα Ηνωμένα Αραβικά Εμιράτα. The post Ντουμπάι – Παναθηναϊκός: Αδίκησε τον εαυτό του και πέταξε την ευκαιρία για ένα μεγάλο διπλό! appeared first on Trifilara.gr . Το «Τριφύλλι» πλήρωσε τα λάθη, την αστοχία και τις χαμένες ευκαιρίες του, με αποτέλεσμα να φύγει με σκυμμένο το κεφάλι από τα Ηνωμένα Αραβικά Εμιράτα. The post Ντουμπάι – Παναθηναϊκός: Αδίκησε τον εαυτό του και πέτ",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός: «Μαγικό» buzzer beater του Ναν από το κέντρο! (vid)",
-      "link": "https://trifilara.gr/panathinaikos-magiko-buzzer-beater-tou-nan-apo-to-kentro-vid/?utm_source=rss&utm_medium=rss&utm_campaign=panathinaikos-magiko-buzzer-beater-tou-nan-apo-to-kentro-vid",
-      "pubDate": "2026-12-23T17:05:54Z",
-      "date": "2026-12-23T17:05:54Z",
-      "summary": "Ο Αμερικανός γκαρντ ευστόχησε σε ένα απίθανο τρίποντο με την εκπνοή του πρώτου ημιχρόνου απέναντι στην Ντουμπάι. The post Παναθηναϊκός: «Μαγικό» buzzer beater του Ναν από το κέντρο! (vid) appeared first on Trifilara.gr . Ο Αμερικανός γκαρντ ευστόχησε σε ένα απίθανο τρίποντο με την εκπνοή του πρώτου ημιχρόνου απέναντι στην Ντουμπάι. The post Παναθηναϊκός: «Μαγικό» buzzer beater του Ναν από το κέντρο! (vid) appeared first on Trifilara.gr .",
-      "source": "Trifilara",
-      "color": "#2d8a2d",
-      "sport": "football",
-      "image": ""
+      "title": "Σορτς: «Δύσκολη η περσινή σεζόν στον Παναθηναϊκό, αλλά και ένα μεγάλο μάθημα»",
+      "link": "https://www.gazzetta.gr/basketball/euroleague/2597979/sorts-dyskoli-i-sezon-ston-panathinaiko-alla-kai-ena-megalo-mathima",
+      "pubDate": "2026-12-24T12:44:24Z",
+      "date": "2026-12-24T12:44:24Z",
+      "summary": "Ο Τι Τζέι Σορτς μίλησε μεταξύ άλλων και για την περσινή σεζόν του στον Παναθηναϊκό, εξηγώντας ότι ήταν ένα πολύ μεγάλο μάθημα για εκείνον. Ο Τι Τζέι Σορτς μίλησε μεταξύ άλλων και για την περσινή σεζόν του στον Παναθηναϊκό, εξηγώντας ότι ήταν ένα πολύ μεγάλο μάθημα για εκείνον.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/shorts-eurokinissi.jpg?itok=Pt9O_z9x"
     },
     {
       "title": "Ακόμη ψάχνει τον εαυτό του!",
@@ -709,50 +724,6 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/rogkavopoulos_eurokinisi_1.jpg?itok=nBqRX7we"
     },
     {
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Ο Ναν ευστόχησε σε τρίποντο από το κέντρο",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597758/ntoympai-bc-panathinaikos-o-nan-eystohise-se-triponto-apo-kentro",
-      "pubDate": "2026-12-23T16:59:11Z",
-      "date": "2026-12-23T16:59:11Z",
-      "summary": "Ο Κέντρικ Ναν ευστόχησε σε τρελό τρίποντο από το κέντρο στην αναμέτρηση της Ντουμπάι BC κόντρα στον Παναθηναϊκό. Ο Κέντρικ Ναν ευστόχησε σε τρελό τρίποντο από το κέντρο στην αναμέτρηση της Ντουμπάι BC κόντρα στον Παναθηναϊκό.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_x_euroleague.jpg?itok=x1RCryq9"
-    },
-    {
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Το ασύλληπτο πρώτο δεκάλεπτο του Καμπενγκέλε (vid)",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597749/ntoympai-bc-panathinaikos-asyllipto-proto-dekalepto-toy-kampengkele",
-      "pubDate": "2026-12-23T16:33:03Z",
-      "date": "2026-12-23T16:33:03Z",
-      "summary": "Ο Καμπενγκέλε ήταν ασύλληπτος στο πρώτο δεκάλεπτο του αγώνα της Ντουμπάι BC με τον Παναθηναϊκό και στις δύο πλευρές του παρκέ. Ο Καμπενγκέλε ήταν ασύλληπτος στο πρώτο δεκάλεπτο του αγώνα της Ντουμπάι BC με τον Παναθηναϊκό και στις δύο πλευρές του παρκέ.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307608742_1.jpg?itok=v9ifLm82"
-    },
-    {
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Ο Καμπενγκέλε Κάρφωσε μπροστά στον Λεσόρ!",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597745/ntoympai-bc-panathinaikos-o-kampengkele-karfose-mprosta-ston-lesor",
-      "pubDate": "2026-12-23T16:15:06Z",
-      "date": "2026-12-23T16:15:06Z",
-      "summary": "Ο Μφιόντου Καμπενγκέλε ξεκίνησε... κεφάτος την αναμέτρηση της Ντουμπάι BC κόντρα στον Παναθηναϊκό, κάνοντας poster τον Ματίας Λεσόρ. Ο Μφιόντου Καμπενγκέλε ξεκίνησε... κεφάτος την αναμέτρηση της Ντουμπάι BC κόντρα στον Παναθηναϊκό, κάνοντας poster τον Ματίας Λεσόρ.",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/kabengele_x_euroleague.jpg?itok=BIRxY3tZ"
-    },
-    {
-      "title": "Ντουμπάι BC - Παναθηναϊκός: Sold out η αναμέτρηση",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597742/ntoympai-bc-panathinaikos-sold-out-i-anametrisi",
-      "pubDate": "2026-12-23T16:04:56Z",
-      "date": "2026-12-23T16:04:56Z",
-      "summary": "Η Ντουμπάι BC ανακοίνωσε sold out για την αναμέτρηση με τον Παναθηναϊκό (23/12, 18:00, LIVE στο Gazzetta). Η Ντουμπάι BC ανακοίνωσε sold out για την αναμέτρηση με τον Παναθηναϊκό (23/12, 18:00, LIVE στο Gazzetta).",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/dubai_bc_1.jpg?itok=FeJmp6At"
-    },
-    {
       "title": "Ντουμπάι – Παναθηναϊκός 73-70: Κόλλησε στην άμμο για την έκτη ήττα - Eurohoops",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1ljTXhqOU90WTNwWU9QLWVGU3RsZVFFSV9ZUnNuQ1ZmWjhJOUdlZ3VyMjlQbWN6VHYyZWZ3T1R1S0ZjQ3FJV2pLTm5BSGpRVGlfNWFXT2pBQno5ckNjUWs4STU1dklmVlVyOGViTjJSLWViM0dwYlhWY1RWQUZXV2FpdFhueklDTkhKZWliNkxXelJGbFJCbDFQcEpMRkhtZnRpaFg3c21Edzk5MjYxZDA5T0hwdzdLeFE?oc=5",
       "pubDate": "2026-12-23T18:07:00Z",
@@ -907,6 +878,39 @@
       "image": ""
     },
     {
+      "title": "Παναθηναϊκός: Τσερνίκοφ, Πόμπο και εξτρέμ στο προσκήνιο",
+      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15308495/panathinaikos-tsernikof-pompo-kai-ekstrem-sto-proskinio/",
+      "pubDate": "2026-12-24T16:11:00Z",
+      "date": "2026-12-24T16:11:00Z",
+      "summary": "Σε πολλαπλά μέτωπα κινείται ο Παναθηναϊκός ενόψει της χειμερινής μεταγραφικής περιόδου. Ο Αλεξάντρ Τσερνίκοφ, ο Χόρχε Πόμπο και ορισμένες ακόμα ενδιαφέρουσες περιπτώσεις εξτρέμ, εξετάζονται από τους ανθρώπους που κινούν τις μεταγραφικές υποθέσεις. Στο πλάνο και η απόκτηση κεντρικού αμυντικού, με τις προσθήκες να υπολογίζονται στις τρεις, με τέσσερις συνολικά. . Το «τριφύλλι» θέλει να εκμεταλλευτεί τη χειμερινή περίοδο για να προσθέσει στο ρόστερ ποδοσφαιριστές που θα μπορέσουν να βοηθήσουν ουσια",
+      "source": "Novasports",
+      "color": "#7b2d8b",
+      "sport": "other",
+      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/chernikov-1.jpg"
+    },
+    {
+      "title": "Παναθηναϊκός: Επιστρέφει το Globalsat VIP Lounge για το εκτός έδρα ματς με Φενέρμπαχτσε",
+      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308411/panathinaikos-epistrefei-to-globalsat-vip-lounge-gia-to-ektos-edra-mats-me-fenermpaxtse/",
+      "pubDate": "2026-12-24T14:41:46Z",
+      "date": "2026-12-24T14:41:46Z",
+      "summary": "Aναλυτικά η ανακοίνωση: «Η ΚΑΕ Παναθηναϊκός AKTOR προσφέρει, για ακόμα μία χρονιά, στους φιλάθλους της τη δυνατότητα να παρακολουθήσουν τους εκτός έδρας αγώνες στο εντυπωσιακό Globalsat VIP Lounge του Telekom Center Athens. H δράση της EuroLeague μοιράζεται σε Κωνσταντινούπολη και Αθήνα για την αναμέτρηση της ομάδας μας με την Fenerbahce Tarfin Istanbul (29/12, 19:45). Εσείς θα έχετε την ευκαιρία να παραμείνετε στο «σπίτι» μας και να παρακολουθήσετε το πρώτο εκτός έδρας παιχνίδι της σεζόν μέσα α",
+      "source": "Novasports",
+      "color": "#7b2d8b",
+      "sport": "other",
+      "image": "https://www.novasports.gr/wp-content/uploads/2026/02/oaka-panathinaikos.png"
+    },
+    {
+      "title": "Σορτς: «Πήρα ένα μεγάλο μάθημα στον Παναθηναϊκό»",
+      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308128/sorts-pira-ena-megalo-mathima-ston-panathinaiko/",
+      "pubDate": "2026-12-24T13:00:00Z",
+      "date": "2026-12-24T13:00:00Z",
+      "summary": "Ο Αμερικανός παίκτης εμφανίστηκε χαρούμενος για τη νέα σελίδα της καριέρα του στη Βαλένθια , ενώ αναφέρθηκε και στο περάσμά του από την Παρί . Αναλυτικά, ο Σορτς δήλωσε: Για τη θητεία του στον Παναθηναϊκό : «Νομίζω πως τα μαθήματα που πήρα, αν μπορώ να το θέσω έτσι, είναι να θυμάσαι πάντα ποιος είσαι, να μην ξεχνάς, ας πούμε, τον παίκτη μπάσκετ ή τον άνθρωπο που έχεις γίνει. Και αυτό είναι, κατά κάποιον τρόπο, κάτι που έχω κρατήσει και για τη φετινή χρονιά. Να θυμάμαι τον παίκτη που ήμουν, να θυ",
+      "source": "Novasports",
+      "color": "#7b2d8b",
+      "sport": "other",
+      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/shorts.jpg"
+    },
+    {
       "title": "Παναθηναϊκός: «Ένα νέο κεφάλαιο για τον σύλλογο» (video)",
       "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15308020/panathinaikos-ena-neo-kefalaio-gia-ton-syllogo-video/",
       "pubDate": "2026-12-24T09:47:00Z",
@@ -927,50 +931,6 @@
       "color": "#7b2d8b",
       "sport": "other",
       "image": "https://www.novasports.gr/wp-content/uploads/2026/12/acerbi.jpg"
-    },
-    {
-      "title": "Παναθηναϊκός: Αυξήθηκαν οι πιθανότητες τίτλου (pic)",
-      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307905/panathinaikos-ayksithikan-oi-pithanotites-titlou-pic-2/",
-      "pubDate": "2026-12-24T07:51:00Z",
-      "date": "2026-12-24T07:51:00Z",
-      "summary": "Οι « πράσινοι » είδαν τους δυο διώκτες τους να αναδεικνύονται ισόπαλοι 1-1 και να χάνουν έδαφος στην προσπάθεια για τη μείωση της διαφοράς από την κορυφή. Πλέον, το « τριφύλλι » απέχει έξι βαθμούς από τον «αιώνιο» αντίπαλο, ο οποίος βρίσκεται στη δεύτερη θέση. Η « Football Meets Data » αναφέρει σε νέο ποστάρισμα, πως αυξήθηκαν οι πιθανότητες του « τριφυλλιού » για την κατάκτηση του τίτλου και συγκεκριμένα έφτασαν το 64%. Ο Ολυμπιακός έχε 24%, ενώ η ΑΕΚ έχει πλέον 11% πιθανότητες για τον τίτλο. Ο",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/panathinaikos-24.jpg"
-    },
-    {
-      "title": "Φρουκ: Μίλησε για Παναθηναϊκό – Τι είπε!",
-      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307530/frouk-milise-gia-panathinaiko-ti-eipe/",
-      "pubDate": "2026-12-23T22:44:17Z",
-      "date": "2026-12-23T22:44:17Z",
-      "summary": "Στο ενδιαφέρον του Παναθηναϊκού για την απόκτησή του αναφέρθηκε ο Τόνι Φρουκ , σε συνέντευξή του στην κροατική Sportske Novosti , ξεκαθαρίζοντας πως η υπόθεση δεν έφτασε ποτέ στο επίπεδο επίσημης προσφοράς. Μόρο, Ντομίνγκες και Φρουκ για Παναθηναϊκό – «Τα εκατομμύρια που κοστίζουν!» Ο ποδοσφαιρικός διευθυντής της Ριέκα είχε αναφέρει πως η μοναδική πρόταση που έφτασε για τον ποδοσφαιριστή ήταν από τον Παναθηναϊκό , προσθέτοντας ότι ο παίκτης και ο εκπρόσωπός του δεν απάντησαν για τρεις ημέρες. «Μ",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/01/toni-fruk-1.jpg"
-    },
-    {
-      "title": "EuroLeague: Οι ευχές Ολυμπιακού και Παναθηναϊκού στον Μπολμάρο μετά τον τραυματισμό",
-      "link": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15307392/euroleague-oi-eyxes-olympiakou-kai-panathinaikou-ston-mpolmaro-meta-ton-traymatismo/",
-      "pubDate": "2026-12-23T21:54:33Z",
-      "date": "2026-12-23T21:54:33Z",
-      "summary": "Σοβαρό τραυματισμό υπέστη ο Λεάντρο Μπολμάρο κατά τη διάρκεια της αναμέτρησης της Αρμάνι Μιλάνο απέναντι στην Παρί , με αποτέλεσμα να αποχωρήσει με φορείο με κατεύθυνση το νοσοκομείο. Σοκ με Μπολμάρο: Έπεσε αναίσθητος στο παρκέ και αποχώρησε με φορείο (video) Τόσο ο Παναθηναϊκός όσο και ο Ολυμπιακός στάθηκαν στο πλευρό του παίκτη, ευχόμενοι ταχεία ανάρρωση και γρήγορη επιστροφή στα παρκέ. «Ευχόμαστε στον Λεάντρο γρήγορη ανάρρωση. Ελπίζουμε να τον δούμε σύντομα ξανά στο γήπεδο!», ανέφερε ο Παναθη",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/bolmaro.jpg"
-    },
-    {
-      "title": "Ανέβηκε κι άλλο ο Παναθηναϊκός, έπεσαν Ολυμπιακός και ΑΕΚ!",
-      "link": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307251/anevike-ki-allo-o-panathinaikos-epesan-olympiakos-kai-aek/",
-      "pubDate": "2026-12-23T20:49:03Z",
-      "date": "2026-12-23T20:49:03Z",
-      "summary": "Η ισοπαλία στο «Γεώργιος Καραϊσκάκης» ανάμεσα στον Ολυμπιακό και την ΑΕΚ είχε ως ευνοημένο τον Παναθηναϊκό. Οι «πράσινοι» διατηρήθηκαν στην πρώτη θέση της Stoiximan Super League και θα ολοκληρώσουν το 2026 στην κορυφή, με διαφορά έξι βαθμών από τους «ερυθρόλευκους» και οκτώ από την Ένωση. Ολυμπιακός – ΑΕΚ 1-1: Ρόκα και Ρότα έκριναν το ντέρμπι! (highlights) Η ισοπαλία του ντέρμπι αποτυπώθηκε και στις νέες εκτιμήσεις για την κατάκτηση του τίτλου. Σύμφωνα με τα ποσοστά του FMD, οι πιθανότητες του Π",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/retsos-kai-rota.jpg"
     },
     {
       "title": "Αποκαλυπτικός Ατσέρμπι: “Είχα πρόταση από τον Παναθηναϊκό, αλλά δεν ένιωθα έτοιμος να την αποδεχτώ” - SPORT24",
@@ -1697,6 +1657,50 @@
       "color": "#4285f4",
       "sport": "other",
       "image": ""
+    },
+    {
+      "title": "Η μονομαχία Ομπράντοβιτς - Πασκουάλ και η μοναξιά του Ναν Η μονομαχία Ομπράντοβιτς - Πασκουάλ και η μοναξιά του Ναν",
+      "link": "https://www.sport24.gr/basket/euroleague-basketball/opinions/panathinaikos-i-monomaxia-omprantovits-paskoual-kai-i-monaxia-tou-nan/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Η μονομαχία Ομπράντοβιτς - Πασκουάλ και η μοναξιά του Ναν Η μονομαχία Ομπράντοβιτς - Πασκουάλ και η μοναξιά του Ναν ΠΑΝΑΘΗΝΑΪΚΟΣ Ο Παναθηναϊκός βρέθηκε σε κακό βράδυ στο Ντουμπάι. Οι ισορροπίες που πρέπει να βρει ο Ομπράντοβιτς και η μοναξιά του Ναν στην επίθεση. Αναλύει ο Γιώργος Λιμνιάτης. 3 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/nunn-7-430x286.jpg"
+    },
+    {
+      "title": "H Φενέρμπαχτσε ανακοίνωσε sold out την αναμέτρηση με τον Παναθηναϊκό στη EuroLeague H Φενέρμπαχτσε ανακοίνωσε sold out την αναμέτρηση με τον Παναθηναϊκό στη EuroLeague",
+      "link": "https://www.sport24.gr/basket/euroleague-basketball/fenermpaxtse-anakoinose-sold-out-tin-anametrisi-me-ton-panathinaiko-sti-euroleague/",
+      "pubDate": null,
+      "date": null,
+      "summary": "H Φενέρμπαχτσε ανακοίνωσε sold out την αναμέτρηση με τον Παναθηναϊκό στη EuroLeague H Φενέρμπαχτσε ανακοίνωσε sold out την αναμέτρηση με τον Παναθηναϊκό στη EuroLeague ΦΕΝΕΡΜΠΑΧΤΣΕ H Φενέρμπαχτσε ανακοίνωσε sold out την αναμέτρηση με τον Παναθηναϊκό (29/12, 19:45) για την 20η αγωνιστική της EuroLeague. 4 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/10/baldwin-1-720x480.jpg"
+    },
+    {
+      "title": "Ο Παναθηναϊκός ανακοίνωσε πακέτο εισιτηρίων για τους εντός έδρας αγώνες στο Champions League βόλεϊ ανδρών Ο Παναθηναϊκός ανακοίνωσε πακέτο εισιτηρίων για τους εντός έδρας αγώνες στο Champions League βόλεϊ ανδρών",
+      "link": "https://www.sport24.gr/volley/panathinaikos-volei-andron-se-kikloforia-paketo-eisitirion-gia-tous-entos-edras-agones-ton-prasinon-sto-champions-league/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Παναθηναϊκός ανακοίνωσε πακέτο εισιτηρίων για τους εντός έδρας αγώνες στο Champions League βόλεϊ ανδρών Ο Παναθηναϊκός ανακοίνωσε πακέτο εισιτηρίων για τους εντός έδρας αγώνες στο Champions League βόλεϊ ανδρών ΠΑΝΑΘΗΝΑΪΚΟΣ Ο Παναθηναϊκός έθεσε σε κυκλοφορία πακέτο εισιτηρίων για τους εντός έδρας αγώνες του στο Champions League βόλεϊ ανδρών, με τους πράσινους να αντιμετωπίζουν κατά σειρά τις Μπερλίν (06/01), Γαλατασαράι (10/02) και Λιουμπλιάνα (17/02). 4 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/Untitled-1-200-720x480.jpg"
+    },
+    {
+      "title": "Αποκαλυπτικός Ατσέρμπι: \"Είχα πρόταση από τον Παναθηναϊκό, αλλά δεν ένιωθα έτοιμος να την αποδεχτώ\" Αποκαλυπτικός Ατσέρμπι: \"Είχα πρόταση από τον Παναθηναϊκό, αλλά δεν ένιωθα έτοιμος να την αποδεχτώ\"",
+      "link": "https://www.sport24.gr/football/apokaliptikos-atsermpi-eixa-protasi-apo-ton-panathinaiko-alla-den-eniotha-etoimos-na-tin-apodexto/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Αποκαλυπτικός Ατσέρμπι: \"Είχα πρόταση από τον Παναθηναϊκό, αλλά δεν ένιωθα έτοιμος να την αποδεχτώ\" Αποκαλυπτικός Ατσέρμπι: \"Είχα πρόταση από τον Παναθηναϊκό, αλλά δεν ένιωθα έτοιμος να την αποδεχτώ\" ΠΑΝΑΘΗΝΑΪΚΟΣ Ο Φραντσέσκο Ατσέρμπι μίλησε στην εφημερίδα “La Repubblica” όπου ανέφερε μεταξύ άλλων την πρόταση που είχε από τον Παναθηναϊκό όταν έμεινε ελεύθερος από την Ίντερ, πριν ο 38χρονος στόπερ κρεμάσει τα παπούτσια του. 6 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/Untitled-1-199-720x480.jpg"
     }
   ]
 }
