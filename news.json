@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27T01:36:00Z",
+  "updated": "2026-12-27T07:45:33Z",
   "sources": {
     "Athletiko": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "NewsPao": {
       "ok": true,
@@ -18,24 +18,28 @@
       "count": 30
     },
     "Google News PAO": {
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael: HTTP 503 from https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael"
     },
     "Novasports": {
       "ok": true,
-      "count": 3
+      "count": 1
     },
     "Google News Ποδόσφαιρο": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Μπάσκετ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -49,11 +53,22 @@
   },
   "items": [
     {
+      "title": "Πόσους βαθμούς είχαν οι τελευταίοι 20 πρωταθλητές μετά από 15 ματς και η σύγκριση με τον φετινό Παναθηναϊκό",
+      "link": "https://www.athletiko.gr/posoys-vathmoys-eichan-oi-teleytaioi-20-protathlites-meta-apo-15-mats-kai-i-sygkrisi-me-ton-fetino-panathinaiko-124889",
+      "pubDate": null,
+      "date": null,
+      "summary": "Πόσους βαθμούς είχαν οι τελευταίοι 20 πρωταθλητές μετά από 15 ματς και η σύγκριση με τον φετινό Παναθηναϊκό Η εντυπωσιακή βαθμολογική συγκομιδή του Παναθηναϊκού του Τζέικομπ Νίστρουπ και η σύγκριση με τις ομάδες που κατέκτησαν το ελληνικό πρωτάθλημα την τελευταία εικοσαετία. πριν 1 ώρα Βασίλης Γιαννούτσος",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "football",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7215807.JPG"
+    },
+    {
       "title": "Ο Σίριλ Ντέσερς γύρισε απ’ το «σκοτάδι» για να φωτίσει με γκολ τον δρόμο του Παναθηναϊκού",
       "link": "https://www.athletiko.gr/o-siril-ntesers-ghyrise-ap-to-skotadi-ghia-na-fotisei-me-ghkol-to-dromo-toy-panathinaikou-124606",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Σίριλ Ντέσερς γύρισε απ’ το «σκοτάδι» για να φωτίσει με γκολ τον δρόμο του Παναθηναϊκού Η εφετινή πλήρης «επιστροφή» του Σίριλ Ντέσερς σαν ακόμη μία «μεταγραφή» και η διαδρομή της δικαίωσης για τον ίδιο και τον Παναθηναϊκό. πριν 3 ώρες Κώστας Γουλής",
+      "summary": "Ο Σίριλ Ντέσερς γύρισε απ’ το «σκοτάδι» για να φωτίσει με γκολ τον δρόμο του Παναθηναϊκού Η εφετινή πλήρης «επιστροφή» του Σίριλ Ντέσερς σαν ακόμη μία «μεταγραφή» και η διαδρομή της δικαίωσης για τον ίδιο και τον Παναθηναϊκό. πριν 9 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -64,7 +79,7 @@
       "link": "https://www.athletiko.gr/i-thea-apo-mesa-entyposiako-vinteo-toy-panathinaikoy-apo-ton-votaniko-me-atheata-simeia-kai-akropoli-124919",
       "pubDate": null,
       "date": null,
-      "summary": "«Η θέα από μέσα»: Εντυπωσιακό βίντεο του Παναθηναϊκού από τον Βοτανικό με... αθέατα σημεία και Ακρόπολη! Η ΠΑΕ Παναθηναϊκός δημοσιοποίησε ένα βίντεο με τη πορεία των εργασιών στο νέο γήπεδο στον Βοτανικό, με τρομερά πλάνα από το εσωτερικό του υπό κατασκευή γηπέδου. πριν 8 ώρες Βασίλης Γιαννούτσος",
+      "summary": "«Η θέα από μέσα»: Εντυπωσιακό βίντεο του Παναθηναϊκού από τον Βοτανικό με... αθέατα σημεία και Ακρόπολη! Η ΠΑΕ Παναθηναϊκός δημοσιοποίησε ένα βίντεο με τη πορεία των εργασιών στο νέο γήπεδο στον Βοτανικό, με τρομερά πλάνα από το εσωτερικό του υπό κατασκευή γηπέδου. πριν 14 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -75,7 +90,7 @@
       "link": "https://www.athletiko.gr/o-kangkoya-kanei-diakopes-5-880-chlm-makria-apo-tin-athina-me-aroma-panathinaikoy-124911",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Κάνγκουα κάνει διακοπές 5.880 χλμ μακριά από την Αθήνα με... άρωμα Παναθηναϊκού! Ο Κινγκς Κάνγκουα απολαμβάνει τις διακοπές του στο Μαλάουι μαζί με την οικογένειά του, έχοντας πάρει τον Παναθηναϊκό... μαζί του! πριν 8 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Ο Κάνγκουα κάνει διακοπές 5.880 χλμ μακριά από την Αθήνα με... άρωμα Παναθηναϊκού! Ο Κινγκς Κάνγκουα απολαμβάνει τις διακοπές του στο Μαλάουι μαζί με την οικογένειά του, έχοντας πάρει τον Παναθηναϊκό... μαζί του! πριν 15 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +101,7 @@
       "link": "https://www.athletiko.gr/giati-to-strasvourgho-kaighetai-na-poylisei-paiktes-kai-i-syndesi-me-panathinaiko-kai-nanasi-124884",
       "pubDate": null,
       "date": null,
-      "summary": "Γιατί το Στρασβούργο «καίγεται» για πωλήσεις - Το ντόμινο που μπορεί να ευνοήσει τον Παναθηναϊκό για Νάνασι Πώς το ντόμινο εξελίξεων στο Στρασβούργο μπορεί να δημιουργήσει ευνοϊκότερες συνθήκες για τον Παναθηναϊκό στην υπόθεση του Νάνασι. πριν 10 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Γιατί το Στρασβούργο «καίγεται» για πωλήσεις - Το ντόμινο που μπορεί να ευνοήσει τον Παναθηναϊκό για Νάνασι Πώς το ντόμινο εξελίξεων στο Στρασβούργο μπορεί να δημιουργήσει ευνοϊκότερες συνθήκες για τον Παναθηναϊκό στην υπόθεση του Νάνασι. πριν 16 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +112,7 @@
       "link": "https://www.athletiko.gr/i-vathmologia-tis-stoiximan-super-league-an-to-podosfairo-itan-mathimatika-i-prosperasi-tis-aek-kai-o-megalos-adikimenos-124848",
       "pubDate": null,
       "date": null,
-      "summary": "Η βαθμολογία της Stoiximan Super League αν το ποδόσφαιρο ήταν... μαθηματικά: Η προσπέραση της ΑΕΚ και ο μεγάλος «αδικημένος» Η διαφορετική βαθμολογία της Stoiximan Super League βάσει των αναμενόμενων βαθμών. Η πρωτιά του Παναθηναϊκού, η προσπέραση της ΑΕΚ στον Ολυμπιακό και ο μεγάλος «αδικημένος». πριν 16 ώρες Κώστας Τόπας",
+      "summary": "Η βαθμολογία της Stoiximan Super League αν το ποδόσφαιρο ήταν... μαθηματικά: Η προσπέραση της ΑΕΚ και ο μεγάλος «αδικημένος» Η διαφορετική βαθμολογία της Stoiximan Super League βάσει των αναμενόμενων βαθμών. Η πρωτιά του Παναθηναϊκού, η προσπέραση της ΑΕΚ στον Ολυμπιακό και ο μεγάλος «αδικημένος». πριν 22 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -108,7 +123,7 @@
       "link": "https://www.athletiko.gr/ston-aera-to-mellon-toy-gensen-stin-mprentfornt-poy-eiche-syndethei-me-ton-panathinaiko-124844",
       "pubDate": null,
       "date": null,
-      "summary": "Στον «αέρα» το μέλλον του Γένσεν στην Μπρέντφορντ - Eίχε συνδεθεί με τον Παναθηναϊκό o παίκτης Το συμβόλαιο του Ματίας Γένσεν με την Μπρέντφορντ εκπνέει το καλοκαίρι, με το BBC να αναφέρει ότι η υπόθεση του Δανού μέσου μπορεί να αλλάξει τον μεταγραφικό σχεδιασμό της αγγλικής ομάδας. πριν 17 ώρες Κώστας Τόπας",
+      "summary": "Στον «αέρα» το μέλλον του Γένσεν στην Μπρέντφορντ - Eίχε συνδεθεί με τον Παναθηναϊκό o παίκτης Το συμβόλαιο του Ματίας Γένσεν με την Μπρέντφορντ εκπνέει το καλοκαίρι, με το BBC να αναφέρει ότι η υπόθεση του Δανού μέσου μπορεί να αλλάξει τον μεταγραφικό σχεδιασμό της αγγλικής ομάδας. πριν 23 ώρες Κώστας Τόπας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -119,7 +134,7 @@
       "link": "https://www.athletiko.gr/i-asfaleia-tis-sinerghasias-kotsoli-kai-nistroyp-sta-metaghrafika-toy-panathinaikou-124441",
       "pubDate": null,
       "date": null,
-      "summary": "Η ασφάλεια της συνεργασίας Κοτσόλη και Νίστρουπ στα μεταγραφικά του Παναθηναϊκού Η ανοικτή γραμμή του Στέφανου Κοτσόλη με τον Τζέικομπ Νίστρουπ για τις μεταγραφές του Παναθηναϊκού και η σχέση απόλυτης εμπιστοσύνης. πριν 19 ώρες Κώστας Γουλής",
+      "summary": "Η ασφάλεια της συνεργασίας Κοτσόλη και Νίστρουπ στα μεταγραφικά του Παναθηναϊκού Η ανοικτή γραμμή του Στέφανου Κοτσόλη με τον Τζέικομπ Νίστρουπ για τις μεταγραφές του Παναθηναϊκού και η σχέση απόλυτης εμπιστοσύνης. 26.12.2026 Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -170,22 +185,33 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/gettyimages-1190080900.jpg"
     },
     {
-      "title": "«Ο Παναθηναϊκός μπορεί να δώσει 7-8 εκατομμύρια ευρώ για Ντομίνγκες»",
-      "link": "https://www.athletiko.gr/o-panathinaikos-mporei-na-dosei-7-8-ekatommyria-eyro-gia-ntomingkes-124761",
+      "title": "Το καταιγιστικό πρόγραμμα του Παναθηναϊκού: Από Θεσσαλονίκη απευθείας Κωνσταντινούπολη",
+      "link": "https://www.athletiko.gr/to-kataigistiko-programma-toy-panathinaikoy-apo-thessaloniki-apeytheias-konstantinoypoli-124945",
       "pubDate": null,
       "date": null,
-      "summary": "«Ο Παναθηναϊκός μπορεί να δώσει 7-8 εκατομμύρια ευρώ για Ντομίνγκες» Δημοσιεύματα σε Ισπανία και Κροατία επαναφέρουν το ενδιαφέρον του Παναθηναϊκού για τον 21χρονο κεντρικό αμυντικό, Σέρχι Ντομίνγκες. 25.12.2026 Newsroom",
+      "summary": "Το καταιγιστικό πρόγραμμα του Παναθηναϊκού: Από Θεσσαλονίκη απευθείας Κωνσταντινούπολη Ο Παναθηναϊκός έχει διαδοχικές υποχρεώσεις σε Ελλάδα και Ευρώπη, οι οποίες έχουν διαμορφώσει ανάλογα και το πρόγραμμα της ομάδας. πριν 49 λεπτά Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
-      "sport": "football",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/stighmiotipo-othonis-2026-12-25-134236.png"
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/49/7219893-UsqR8.JPG"
+    },
+    {
+      "title": "ΠΑΟΚ - Παναθηναϊκός:  Η ώρα και το κανάλι του μεγάλου ντέρμπι",
+      "link": "https://www.athletiko.gr/paok-panathinaikos-i-ora-kai-to-kanali-toy-megaloy-ntermpi-124928",
+      "pubDate": null,
+      "date": null,
+      "summary": "ΠΑΟΚ - Παναθηναϊκός:  Η ώρα και το κανάλι του μεγάλου ντέρμπι Η ώρα και το κανάλι μετάδοσης του αγώνα ντέρμπι της «PAOK Sports Arena», στο πλαίσιο της 12ης αγωνιστικής της Stoiximan GBL. πριν 2 ώρες Newsroom",
+      "source": "Athletiko",
+      "color": "#00a651",
+      "sport": "basket",
+      "image": "https://cdn.athletiko.gr/portal-img/default/47/7174107.jpg"
     },
     {
       "title": "Τρινκιέρι ενόψει Παναθηναϊκού: «Να διαχειριστούμε έξυπνα την ενέργεια του κόσμου»",
       "link": "https://www.athletiko.gr/trinkieri-enopsei-panathinaikoy-na-diacheiristoyme-exypna-tin-energeia-toy-kosmoy-124900",
       "pubDate": null,
       "date": null,
-      "summary": "Τρινκιέρι ενόψει Παναθηναϊκού: «Να διαχειριστούμε έξυπνα την ενέργεια του κόσμου» Ο Αντρέα Τρινκιέρι μίλησε για την αναμέτρηση του ΠΑΟΚ με τον Παναθηναϊκό (27/12, 17:30), στέλνοντας το δικό του μήνυμα ενόψει του ντέρμπι στο κατάμεστο «Παλατάκι». πριν 11 ώρες Κωνσταντίνος Μπελιώκας",
+      "summary": "Τρινκιέρι ενόψει Παναθηναϊκού: «Να διαχειριστούμε έξυπνα την ενέργεια του κόσμου» Ο Αντρέα Τρινκιέρι μίλησε για την αναμέτρηση του ΠΑΟΚ με τον Παναθηναϊκό (27/12, 17:30), στέλνοντας το δικό του μήνυμα ενόψει του ντέρμπι στο κατάμεστο «Παλατάκι». πριν 17 ώρες Κωνσταντίνος Μπελιώκας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -196,7 +222,7 @@
       "link": "https://www.athletiko.gr/choris-mpazina-kai-persidi-o-paok-kontra-ston-panathinaiko-124899",
       "pubDate": null,
       "date": null,
-      "summary": "Χωρίς Μπαζίνα και Περσίδη ο ΠΑΟΚ κόντρα στον Παναθηναϊκό Δίχως τους Νάσο Μπαζίνα και Νίκο Περσίδη θα παραταχθεί ο ΠΑΟΚ απέναντι στον Παναθηναϊκό, στο πλαίσιο της 12ης αγωνιστικής της Stoiximan GBL (27/12, 17:30). πριν 11 ώρες Κωνσταντίνος Μπελιώκας",
+      "summary": "Χωρίς Μπαζίνα και Περσίδη ο ΠΑΟΚ κόντρα στον Παναθηναϊκό Δίχως τους Νάσο Μπαζίνα και Νίκο Περσίδη θα παραταχθεί ο ΠΑΟΚ απέναντι στον Παναθηναϊκό, στο πλαίσιο της 12ης αγωνιστικής της Stoiximan GBL (27/12, 17:30). πριν 17 ώρες Κωνσταντίνος Μπελιώκας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +233,7 @@
       "link": "https://www.athletiko.gr/choris-cheiz-nteivis-kai-giampoysele-o-panathinaikos-sto-paichnidi-me-ton-paok-124893",
       "pubDate": null,
       "date": null,
-      "summary": "Χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε ο Παναθηναϊκός στο παιχνίδι με τον ΠΑΟΚ Οι «πράσινοι» θα παραταχθούν στο Παλατάκι (27/12, 17.30), δίχως να υπολογίζουν στις υπηρεσίες των Νάιτζελ Χέιζ-Ντέιβις και Γκέρσον Γιαμπουσέλε. πριν 12 ώρες Χρήστος Τσάλτας",
+      "summary": "Χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε ο Παναθηναϊκός στο παιχνίδι με τον ΠΑΟΚ Οι «πράσινοι» θα παραταχθούν στο Παλατάκι (27/12, 17.30), δίχως να υπολογίζουν στις υπηρεσίες των Νάιτζελ Χέιζ-Ντέιβις και Γκέρσον Γιαμπουσέλε. πριν 18 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +244,7 @@
       "link": "https://www.athletiko.gr/aneti-niki-tis-fener-stin-toyrkiki-ligka-prin-to-mats-me-ton-panathinaiko-124891",
       "pubDate": null,
       "date": null,
-      "summary": "Ανετη νίκη της Φενέρ στην τουρκική Λίγκα πριν το ματς με τον Παναθηναϊκό Τρεις μέρες πριν υποδεχθεί τον Παναθηναϊκό για την 20η αγωνιστική της EuroLeague (29/12, 19.45), η Φενέρμπαχτσε κέρδισε την Μαρκεζεφέντι με 98-74 στο τουρκικό πρωτάθλημα. πριν 13 ώρες Μιχάλης Ντόκος",
+      "summary": "Ανετη νίκη της Φενέρ στην τουρκική Λίγκα πριν το ματς με τον Παναθηναϊκό Τρεις μέρες πριν υποδεχθεί τον Παναθηναϊκό για την 20η αγωνιστική της EuroLeague (29/12, 19.45), η Φενέρμπαχτσε κέρδισε την Μαρκεζεφέντι με 98-74 στο τουρκικό πρωτάθλημα. πριν 19 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -324,15 +350,59 @@
       "image": "https://cdn.athletiko.gr/portal-img/default/49/7201523.JPG"
     },
     {
-      "title": "Το 14-7 που έκανε τη διαφορά στην ήττα του Παναθηναϊκού στο Ντουμπάι",
-      "link": "https://www.athletiko.gr/to-14-7-poy-ekane-ti-diafora-stin-itta-toy-panathinaikoy-sto-ntoympai-124601",
-      "pubDate": null,
-      "date": null,
-      "summary": "Το 14-7 που έκανε τη διαφορά στην ήττα του Παναθηναϊκού στο Ντουμπάι Το στατιστικό που έδειξε πολλά για την ήττα του Παναθηναϊκού, ο οποίος «τιμωρήθηκε» ξανά για τα λάθη του. 24.12.2026 Χρήστος Τσάλτας",
-      "source": "Athletiko",
-      "color": "#00a651",
-      "sport": "basket",
-      "image": "https://cdn.athletiko.gr/portal-img/default/49/7219852.JPG"
+      "title": "Παναθηναϊκός: Το σενάριο για +9 από τον Ολυμπιακό και τουλάχιστον +8 από την ΑΕΚ",
+      "link": "https://newspao.gr/podosfairo/801278_panathinaikos-to-senario-gia-9-apo-ton-olympiako-kai-toylachiston-8-apo-tin-aek.html",
+      "pubDate": "2026-12-27T07:43:13Z",
+      "date": "2026-12-27T07:43:13Z",
+      "summary": "Ο Παναθηναϊκός έχει μπροστά του μια μεγάλη ευκαιρία να δημιουργήσει ακόμη μεγαλύτερη βαθμολογική απόσταση από τους διώκτες του μέσα στον Ιανουάριο. The post Παναθηναϊκός: Το σενάριο για +9 από τον Ολυμπιακό και τουλάχιστον +8 από την ΑΕΚ appeared first on Newspao.gr . Ο Παναθηναϊκός έχει μπροστά του μια μεγάλη ευκαιρία να δημιουργήσει ακόμη μεγαλύτερη βαθμολογική απόσταση από τους διώκτες του μέσα στον Ιανουάριο. The post Παναθηναϊκός: Το σενάριο για +9 από τον Ολυμπιακό και τουλάχιστον +8 από τ",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/02/omadiki-olympiakos-panathinaikos-scaled.webp"
+    },
+    {
+      "title": "Παναθηναϊκός: Γιατί Γκραντ και Φαλ ταξίδεψαν στη Θεσσαλονίκη ενώ δεν μπορούν να παίξουν με τον ΠΑΟΚ",
+      "link": "https://newspao.gr/basket/801588_panathinaikos-giati-gkrant-kai-fal-taxidepsan-sti-thessaloniki-eno-den-mporoyn-na-paixoyn-me-ton-paok.html",
+      "pubDate": "2026-12-27T07:19:41Z",
+      "date": "2026-12-27T07:19:41Z",
+      "summary": "Ο Τζέριαν Γκραντ και ο Μουσταφά Φαλ βρίσκονται στην αποστολή του Παναθηναϊκού στη Θεσσαλονίκη, παρά το γεγονός ότι δεν έχουν δικαίωμα συμμετοχής. The post Παναθηναϊκός: Γιατί Γκραντ και Φαλ ταξίδεψαν στη Θεσσαλονίκη ενώ δεν μπορούν να παίξουν με τον ΠΑΟΚ appeared first on Newspao.gr . Ο Τζέριαν Γκραντ και ο Μουσταφά Φαλ βρίσκονται στην αποστολή του Παναθηναϊκού στη Θεσσαλονίκη, παρά το γεγονός ότι δεν έχουν δικαίωμα συμμετοχής. The post Παναθηναϊκός: Γιατί Γκραντ και Φαλ ταξίδεψαν στη Θεσσαλονίκ",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/18/fall-9.jpg"
+    },
+    {
+      "title": "Παναθηναϊκός: Επιστροφή που μπορεί να ισοδυναμεί με μεγάλη ανοιξιάτικη μεταγραφή",
+      "link": "https://newspao.gr/podosfairo/801485_panathinaikos-epistrofi-poy-isodynamei-me-megali-anoixiatiki-metagrafi.html",
+      "pubDate": "2026-12-27T06:49:07Z",
+      "date": "2026-12-27T06:49:07Z",
+      "summary": "Ο Αζεντίν Ουναΐ συνεχίζει την αποκατάστασή του, με τον Παναθηναϊκό να προσδοκά την επιστροφή του στην πιο κρίσιμη περίοδο της σεζόν. The post Παναθηναϊκός: Επιστροφή που μπορεί να ισοδυναμεί με μεγάλη ανοιξιάτικη μεταγραφή appeared first on Newspao.gr . Ο Αζεντίν Ουναΐ συνεχίζει την αποκατάστασή του, με τον Παναθηναϊκό να προσδοκά την επιστροφή του στην πιο κρίσιμη περίοδο της σεζόν. The post Παναθηναϊκός: Επιστροφή που μπορεί να ισοδυναμεί με μεγάλη ανοιξιάτικη μεταγραφή appeared first on Newsp",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/25/ounahi-35.jpg"
+    },
+    {
+      "title": "Παναθηναϊκός: Στη λίστα και το καλοκαίρι για τον πιθανό αντικαταστάτη του Πάλμερ-Μπράουν",
+      "link": "https://newspao.gr/podosfairo/801489_panathinaikos-sti-lista-kai-to-kalokairi-gia-ton-pithano-antikatastati-toy-palmer-mpraoyn.html",
+      "pubDate": "2026-12-27T06:30:06Z",
+      "date": "2026-12-27T06:30:06Z",
+      "summary": "Η αναζήτηση κεντρικού αμυντικού από τον Παναθηναϊκό μπορεί να αποδειχθεί χρήσιμη και για τον μεταγραφικό σχεδιασμό του προσεχούς καλοκαιριού. The post Παναθηναϊκός: Στη λίστα και το καλοκαίρι για τον πιθανό αντικαταστάτη του Πάλμερ-Μπράουν appeared first on Newspao.gr . Η αναζήτηση κεντρικού αμυντικού από τον Παναθηναϊκό μπορεί να αποδειχθεί χρήσιμη και για τον μεταγραφικό σχεδιασμό του προσεχούς καλοκαιριού. The post Παναθηναϊκός: Στη λίστα και το καλοκαίρι για τον πιθανό αντικαταστάτη του Πάλμ",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/11/18/palmer-brown-3.jpg"
+    },
+    {
+      "title": "ΠΑΟΚ-Παναθηναϊκός σήμερα: Η ώρα και το κανάλι 27/12",
+      "link": "https://newspao.gr/panathinaikos-simera/801454_paok-panathinaikos-simera-i-ora-kai-to-kanali-27-12.html",
+      "pubDate": "2026-12-27T05:30:51Z",
+      "date": "2026-12-27T05:30:51Z",
+      "summary": "Ο Παναθηναϊκός δοκιμάζεται στη Θεσσαλονίκη απέναντι στον ΠΑΟΚ σε ένα παιχνίδι που μπορεί να καθορίσει την κορυφή της Stoiximan GBL. The post ΠΑΟΚ-Παναθηναϊκός σήμερα: Η ώρα και το κανάλι 27/12 appeared first on Newspao.gr . Ο Παναθηναϊκός δοκιμάζεται στη Θεσσαλονίκη απέναντι στον ΠΑΟΚ σε ένα παιχνίδι που μπορεί να καθορίσει την κορυφή της Stoiximan GBL. The post ΠΑΟΚ-Παναθηναϊκός σήμερα: Η ώρα και το κανάλι 27/12 appeared first on Newspao.gr .",
+      "source": "NewsPao",
+      "color": "#0a7d2e",
+      "sport": "football",
+      "image": "https://newspao.gr/wp-content/uploads/2026/12/26/paok_panathinaikos_gbl_03.png"
     },
     {
       "title": "Τι ώρα παίζει ο Παναθηναϊκός με τον ΠΑΟΚ σήμερα και σε ποιο κανάλι θα δούμε το παιχνίδι",
@@ -388,61 +458,6 @@
       "color": "#0a7d2e",
       "sport": "football",
       "image": "https://newspao.gr/wp-content/uploads/2026/10/28/omadiki-panathinaikos-1-scaled.webp"
-    },
-    {
-      "title": "Κάποιοι μιλούν για διαιτησία, οι αριθμοί για κυριαρχία: Πρώτος σε έξι βασικές στατιστικές κατηγορίες ο Παναθηναϊκός!",
-      "link": "https://newspao.gr/podosfairo/801567_kapoioi-miloyn-gia-diaitisia-oi-arithmoi-gia-kyriarchia-protos-se-exi-vasikes-statistikes-katigories-o-panathinaikos.html",
-      "pubDate": "2026-12-26T20:48:04Z",
-      "date": "2026-12-26T20:48:04Z",
-      "summary": "Ο Παναθηναϊκός δίνει τις απαντήσεις του στον αγωνιστικό χώρο, έχοντας τις κορυφαίες επιδόσεις σε έξι σημαντικές στατιστικές κατηγορίες της Super League. The post Κάποιοι μιλούν για διαιτησία, οι αριθμοί για κυριαρχία: Πρώτος σε έξι βασικές στατιστικές κατηγορίες ο Παναθηναϊκός! appeared first on Newspao.gr . Ο Παναθηναϊκός δίνει τις απαντήσεις του στον αγωνιστικό χώρο, έχοντας τις κορυφαίες επιδόσεις σε έξι σημαντικές στατιστικές κατηγορίες της Super League. The post Κάποιοι μιλούν για διαιτησία",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/13/omadiki-panathinaikos-4-scaled.webp"
-    },
-    {
-      "title": "Ο Αλαφούζος αλλάζει τα πάντα: Προς «διαζύγιο» Magenta TV και Nova λόγω ΣΠΟΡ FM TV",
-      "link": "https://newspao.gr/basket/801557_o-alafoyzos-allazei-ta-panta-pros-diazygio-magenta-tv-kai-nova-logo-spor-fm-tv.html",
-      "pubDate": "2026-12-26T20:26:44Z",
-      "date": "2026-12-26T20:26:44Z",
-      "summary": "Οι συμφωνίες των 560 εκατ. ευρώ για τις ευρωπαϊκές διοργανώσεις ανατρέπουν τις ισορροπίες στη συνδρομητική τηλεόραση και δημιουργούν νέα δεδομένα για τους φιλάθλους του Παναθηναϊκού. The post Ο Αλαφούζος αλλάζει τα πάντα: Προς «διαζύγιο» Magenta TV και Nova λόγω ΣΠΟΡ FM TV appeared first on Newspao.gr . Οι συμφωνίες των 560 εκατ. ευρώ για τις ευρωπαϊκές διοργανώσεις ανατρέπουν τις ισορροπίες στη συνδρομητική τηλεόραση και δημιουργούν νέα δεδομένα για τους φιλάθλους του Παναθηναϊκού. The post Ο Α",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/26/spor-fm-tv-1024x576-1.jpg"
-    },
-    {
-      "title": "Παναθηναϊκός: Η αποκάλυψη για Λάιλς και τα 4 εκατ. ευρώ",
-      "link": "https://newspao.gr/basket/801482_panathinaikos-i-apokalypsi-gia-lails-kai-ta-4-ekat-eyro.html",
-      "pubDate": "2026-12-26T20:23:32Z",
-      "date": "2026-12-26T20:23:32Z",
-      "summary": "Ο Τρέι Λάιλς βρέθηκε κοντά στον Παναθηναϊκό το περασμένο καλοκαίρι, ενώ πιθανή επιστροφή του στην Ευρώπη θα απαιτούσε μεγάλο συμβόλαιο. The post Παναθηναϊκός: Η αποκάλυψη για Λάιλς και τα 4 εκατ. ευρώ appeared first on Newspao.gr . Ο Τρέι Λάιλς βρέθηκε κοντά στον Παναθηναϊκό το περασμένο καλοκαίρι, ενώ πιθανή επιστροφή του στην Ευρώπη θα απαιτούσε μεγάλο συμβόλαιο. The post Παναθηναϊκός: Η αποκάλυψη για Λάιλς και τα 4 εκατ. ευρώ appeared first on Newspao.gr .",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/26/lyles-1200x800-1.webp"
-    },
-    {
-      "title": "Βοτανικός: Νέα εντυπωσιακά πλάνα από το εσωτερικό του νέου «σπιτιού» του Παναθηναϊκού (vid)",
-      "link": "https://newspao.gr/podosfairo/801551_votanikos-nea-entyposiaka-plana-apo-to-neo-spiti-toy-panathinaikoy-vid.html",
-      "pubDate": "2026-12-26T17:26:09Z",
-      "date": "2026-12-26T17:26:09Z",
-      "summary": "Το νέο γήπεδο του Παναθηναϊκού στον Βοτανικό παίρνει σταδιακά την τελική του μορφή, με την ΠΑΕ να δημοσιεύει φρέσκο βίντεο από την πρόοδο των εργασιών, που αποτυπώνει την εξέλιξη στις εξέδρες, τους εσωτερικούς χώρους και το στέγαστρο. The post Βοτανικός: Νέα εντυπωσιακά πλάνα από το εσωτερικό του νέου «σπιτιού» του Παναθηναϊκού (vid) appeared first on Newspao.gr . Το νέο γήπεδο του Παναθηναϊκού στον Βοτανικό παίρνει σταδιακά την τελική του μορφή, με την ΠΑΕ να δημοσιεύει φρέσκο βίντεο από την πρ",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/26/votanikos.png"
-    },
-    {
-      "title": "Παναθηναϊκός: Οι εξωτικές διακοπές του Κάνγκουα στο Μαλάουι",
-      "link": "https://newspao.gr/podosfairo/801546_panathinaikos-oi-exotikes-diakopes-toy-kangkoya-sto-malaoyi.html",
-      "pubDate": "2026-12-26T16:34:56Z",
-      "date": "2026-12-26T16:34:56Z",
-      "summary": "Ο Κινκς Κάνγκουα εκμεταλλεύτηκε τη χριστουγεννιάτικη άδεια του Παναθηναϊκού για να γεμίσει τις μπαταρίες του στο Μαλάουι, απολαμβάνοντας στιγμές χαλάρωσης, χωρίς να αποχωρίζεται το Τριφύλλι! The post Παναθηναϊκός: Οι εξωτικές διακοπές του Κάνγκουα στο Μαλάουι appeared first on Newspao.gr . Ο Κινκς Κάνγκουα εκμεταλλεύτηκε τη χριστουγεννιάτικη άδεια του Παναθηναϊκού για να γεμίσει τις μπαταρίες του στο Μαλάουι, απολαμβάνοντας στιγμές χαλάρωσης, χωρίς να αποχωρίζεται το Τριφύλλι! The post Παναθηναϊ",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/26/kangwa.png"
     },
     {
       "title": "Παναθηναϊκός: Με δύο σημαντικές απουσίες στο ντέρμπι με τον ΠΑΟΚ – Οι έξι ξένοι",
@@ -542,6 +557,17 @@
       "color": "#2d8a2d",
       "sport": "football",
       "image": ""
+    },
+    {
+      "title": "Stoiximan GBL: Ντέρμπι κορυφής ανάμεσα σε ΠΑΟΚ - Παναθηναϊκό, μεγάλη μάχη στο Περιστέρι",
+      "link": "https://www.gazzetta.gr/basketball/basket-league/2598348/stoiximan-gbl-ntermpi-koryfis-anamesa-se-paok-panathinaiko-megali",
+      "pubDate": "2026-12-27T06:27:25Z",
+      "date": "2026-12-27T06:27:25Z",
+      "summary": "Ο ΠΑΟΚ υποδέχεται τον Παναθηναϊκό στο μεγάλο ντέρμπι της 12ης αγωνιστικής της Stoiximan GBL, με φόντο την κορυφή, ενώ το πρόγραμμα της Κυριακής (27/12) περιλαμβάνει ακόμη έξι αναμετρήσεις. Ο ΠΑΟΚ υποδέχεται τον Παναθηναϊκό στο μεγάλο ντέρμπι της 12ης αγωνιστικής της Stoiximan GBL, με φόντο την κορυφή, ενώ το πρόγραμμα της Κυριακής (27/12) περιλαμβάνει ακόμη έξι αναμετρήσεις.",
+      "source": "Gazzetta PAO",
+      "color": "#ff6b00",
+      "sport": "basket",
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5352112_1.jpg?itok=s1G4en8S"
     },
     {
       "title": "Ολυμπιακός, Παναθηναϊκός: Σε τροχιά “back to back” και ο «Ζοτς» που κρατάει χαμηλά τα… ντεσιμπέλ της κριτικής!",
@@ -786,17 +812,6 @@
       "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/shorts-eurokinissi.jpg?itok=Pt9O_z9x"
     },
     {
-      "title": "Ακόμη ψάχνει τον εαυτό του!",
-      "link": "https://www.gazzetta.gr/basketball/euroleague/2597878/akomi-psahnei-ton-eayto-toy",
-      "pubDate": "2026-12-24T10:05:20Z",
-      "date": "2026-12-24T10:05:20Z",
-      "summary": "Ο Παναθηναϊκός AKTOR έκλεισε τον πρώτο γύρο της EuroLeague με ήττα από την Ντουμπάι (73-70) και ρεκόρ 13-6. Οι επιθετικές δυσλειτουργίες, η περιορισμένη συνεισφορά των Ελλήνων και το απαιτητικό πρόγραμμα που ακολουθεί δημιουργούν προβληματισμό για τη συνέχεια. Γράφει ο Γιάννης Πάλλας. Ο Παναθηναϊκός AKTOR έκλεισε τον πρώτο γύρο της EuroLeague με ήττα από την Ντουμπάι (73-70) και ρεκόρ 13-6. Οι επιθετικές δυσλειτουργίες, η περιορισμένη συνεισφορά των Ελλήνων και το απαιτητικό πρόγραμμα που ακολου",
-      "source": "Gazzetta PAO",
-      "color": "#ff6b00",
-      "sport": "basket",
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5518558.jpg?itok=zVPecuQE"
-    },
-    {
       "title": "Το γήπεδο του Παναθηναϊκού παίρνει σάρκα και οστά: Στη δημοσιότητα νέες εικόνες από το εσωτερικό του - CNN.gr",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa0ZTeHd5Z3I4V3Y2MUdpaDM3R3dfc2tNLUhha1JjOTktVzV0aHBsQXZtM3ZmLTZUZU1VOXA5d0VLaklKaUxaV05mYzBKUnVhb2lnVWhjTzM3a1N6b1JkTXhWSmZjZVV0VU5NS0s3RTUxVHdKWU5NRHJEOHpsU0tYRmxBV3E3bTNhRVNjbTBTRVBnblYxby1tMzZmeWI0MXpkMVYxMnJldlVWY1JjQmNNWUxzaG04MXNHZDdMZ1JqQXA2MnVBYWRCTjAwOVZ1Wl9pZUZLRVVR?oc=5",
       "pubDate": "2026-12-26T19:18:00Z",
@@ -905,28 +920,6 @@
       "color": "#7b2d8b",
       "sport": "other",
       "image": "https://www.novasports.gr/wp-content/uploads/2026/12/votanikos-1.jpg"
-    },
-    {
-      "title": "Οι απουσίες του ΠΑΟΚ ενόψει του ματς με τον Παναθηναϊκό",
-      "link": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15310450/oi-apousies-tou-paok-enopsei-tou-mats-me-ton-panathinaiko/",
-      "pubDate": "2026-12-26T14:45:06Z",
-      "date": "2026-12-26T14:45:06Z",
-      "summary": "Οι «μελανόλευκοι» υποδέχονται τους «πράσινους» σε ένα κατάμεστο γήπεδο, αναζητώντας τη νίκη που θα τους φέρει ξανά μόνους στην πρώτη θέση της βαθμολογίας της Stoiximan GBL . Το τελευταίο μέρος της προετοιμασίας πραγματοποιήθηκε το μεσημέρι (26/12) στο PAOK BC Training Centre και περιλάμβανε ανάλυση του αντιπάλου μέσω βίντεο, καθώς και δουλειά πάνω στην τακτική. Από το πρόγραμμα έμειναν εκτός οι Νάσος Μπαζίνας και Νίκος Περσίδης , οι οποίοι δεν θα δώσουν το «παρών» στο κυριακάτικο (27/12) παιχνίδ",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/bazinas.jpg"
-    },
-    {
-      "title": "Παναθηναϊκός: Οι βιονικοί Πένια και Ντε Φράι, η άμυνα από μπετόν και οι 31 που πήραν χρόνο",
-      "link": "https://www.novasports.gr/category/the-experts/article/15309734/panathinaikos-oi-vionikoi-penia-kai-nte-frai-i-amyna-apo-mpeton-kai-oi-31-pou-piran-xrono/",
-      "pubDate": "2026-12-26T14:31:00Z",
-      "date": "2026-12-26T14:31:00Z",
-      "summary": "Το πρώτο κομμάτι της σεζόν ολοκληρώθηκε και οι αριθμοί των συμμετοχών και του χρόνου παρουσίας των ποδοσφαιριστών του Παναθηναϊκού έχουν τη δική τους ξεχωριστή ιστορία. Σε 31 επίσημες αναμετρήσεις ο Τζέικομπ Νίστρουπ έχει χρησιμοποιήσει 31 διαφορετικούς παίκτες, σε μια προσπάθεια να διαχειριστεί τις αυξημένες απαιτήσεις, να διατηρήσει την ομάδα ανταγωνιστική σε όλες τις διοργανώσεις και να αξιοποιήσει όσο το δυνατόν μεγαλύτερο μέρος του ρόστερ του. Στην κορυφή της σχετικής λίστας βρίσκονται δύο ",
-      "source": "Novasports",
-      "color": "#7b2d8b",
-      "sport": "other",
-      "image": "https://www.novasports.gr/wp-content/uploads/2026/12/pena-devrij.jpg"
     },
     {
       "title": "Παναθηναϊκός: Ο Βοτανικός από μέσα – Το VIDEO του τριφυλλιού από τους εσωτερικούς χώρους του νέου γηπέδου - SPORT24",
@@ -1697,6 +1690,17 @@
       "color": "#4285f4",
       "sport": "other",
       "image": ""
+    },
+    {
+      "title": "Ο Βοτανικός από μέσα - Το VIDEO του Παναθηναϊκού από τους εσωτερικούς χώρους του νέου γηπέδου Ο Βοτανικός από μέσα - Το VIDEO του Παναθηναϊκού από τους εσωτερικούς χώρους του νέου γηπέδου",
+      "link": "https://www.sport24.gr/football/panathinaikos-o-votanikos-apo-mesa-to-video-tou-trifilliou-apo-tous-esoterikous-xorous-tou-neou-gipedou/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Βοτανικός από μέσα - Το VIDEO του Παναθηναϊκού από τους εσωτερικούς χώρους του νέου γηπέδου Ο Βοτανικός από μέσα - Το VIDEO του Παναθηναϊκού από τους εσωτερικούς χώρους του νέου γηπέδου ΓΗΠΕΔΟ ΠΑΝΑΘΗΝΑΪΚΟΥ Δείτε το VIDEO που ανάρτησε η ΠΑΕ Παναθηναϊκός στο Instagram, από τους εσωτερικούς χώρους του νέου γηπέδου της ομάδας στον Βοτανικό. 14 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/Screenshot-2026-12-26-194630-430x286.jpg"
     }
   ]
 }
