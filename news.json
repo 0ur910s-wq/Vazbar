@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:10:17Z",
+  "updated": "2026-12-31T22:55:01Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "Google News PAO": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "Novasports": {
       "ok": true,
@@ -34,8 +34,9 @@
       "count": 30
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 429 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -53,7 +54,7 @@
       "link": "https://www.athletiko.gr/apo-to-14-sto-6-i-agonistiki-metamorfosi-toy-panathinaikoy-mesa-sto-2026-125662",
       "pubDate": null,
       "date": null,
-      "summary": "Το έτος της εξέλιξης: Η αγωνιστική μεταμόρφωση του Παναθηναϊκού Δύο διαφορετικές ομάδες μέσα σε ένα ημερολογιακό έτος. Οι 17 περισσότεροι βαθμοί σε ίδιο αριθμό αγώνων, η αναδόμηση του ρόστερ κι αλλαγή αγωνιστικής ταυτότητας στον Παναθηναϊκό. πριν 58 λεπτά Βασίλης Γιαννούτσος",
+      "summary": "Το έτος της εξέλιξης: Η αγωνιστική μεταμόρφωση του Παναθηναϊκού Δύο διαφορετικές ομάδες μέσα σε ένα ημερολογιακό έτος. Οι 17 περισσότεροι βαθμοί σε ίδιο αριθμό αγώνων, η αναδόμηση του ρόστερ κι αλλαγή αγωνιστικής ταυτότητας στον Παναθηναϊκό. πριν 1 ώρα Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -64,7 +65,7 @@
       "link": "https://www.athletiko.gr/to-big-5-espase-to-fragma-ton-200-ekatommyrion-eyro-gia-metagrafes-mesa-sto-2026-125637",
       "pubDate": null,
       "date": null,
-      "summary": "Το Big 5 έσπασε το φράγμα των 200 εκατομμυρίων ευρώ για μεταγραφές μέσα στο 2026 Ολυμπιακός, Παναθηναϊκός, ΑΕΚ, ΠΑΟΚ και Άρης διέθεσαν περισσότερα από 200 εκατ. ευρώ για την ενίσχυσή τους μέσα στο 2026 – Οι δαπάνες ανά ομάδα και οι ακριβότερες μεταγραφές της χρονιάς. πριν 2 ώρες Ανδρέας Πατίτσας",
+      "summary": "Το Big 5 έσπασε το φράγμα των 200 εκατομμυρίων ευρώ για μεταγραφές μέσα στο 2026 Ολυμπιακός, Παναθηναϊκός, ΑΕΚ, ΠΑΟΚ και Άρης διέθεσαν περισσότερα από 200 εκατ. ευρώ για την ενίσχυσή τους μέσα στο 2026 – Οι δαπάνες ανά ομάδα και οι ακριβότερες μεταγραφές της χρονιάς. πριν 3 ώρες Ανδρέας Πατίτσας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -75,7 +76,7 @@
       "link": "https://www.athletiko.gr/i-koyrdiki-omada-poy-trelainei-tin-toyrkia-me-proin-proponiti-toy-olympiakoy-kai-proin-paikti-toy-panathinaikoy-125710",
       "pubDate": null,
       "date": null,
-      "summary": "Η κουρδική ομάδα που «τρελαίνει» την Τουρκία κι η σύνδεση με Παναθηναϊκό και Ολυμπιακό Λίγους μόλις μήνες μετά την ιστορική της άνοδο στη μεγάλη κατηγορία του τουρκικού ποδοσφαίρου, η Αμεντσπόρ διεκδικεί την ευρωπαϊκή της έξοδο, έχοντας στον πάγκο της τον Μπέσνικ Χάσι και κάτω από τα δοκάρια τον Αλμπάν Λαφόν. πριν 5 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Η κουρδική ομάδα που «τρελαίνει» την Τουρκία κι η σύνδεση με Παναθηναϊκό και Ολυμπιακό Λίγους μόλις μήνες μετά την ιστορική της άνοδο στη μεγάλη κατηγορία του τουρκικού ποδοσφαίρου, η Αμεντσπόρ διεκδικεί την ευρωπαϊκή της έξοδο, έχοντας στον πάγκο της τον Μπέσνικ Χάσι και κάτω από τα δοκάρια τον Αλμπάν Λαφόν. πριν 6 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +87,7 @@
       "link": "https://www.athletiko.gr/o-nistroyp-den-psithike-me-ton-tsernikof-ki-o-panathinaikos-estiazei-se-alloys-kentrikoys-chaf-125677",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Νίστρουπ δεν «ψήθηκε» με τον Τσερνίκοφ κι ο Παναθηναϊκός εστιάζει σε άλλους κεντρικούς χαφ Γιατί δεν θα προχωρήσει για τον Παναθηναϊκό η υπόθεση του Τσερνίκοφ της Κράσνονταρ και τι ψάχνει ο Νίστρουπ στο θέμα του κεντρικού χαφ. πριν 6 ώρες Κώστας Γουλής",
+      "summary": "Ο Νίστρουπ δεν «ψήθηκε» με τον Τσερνίκοφ κι ο Παναθηναϊκός εστιάζει σε άλλους κεντρικούς χαφ Γιατί δεν θα προχωρήσει για τον Παναθηναϊκό η υπόθεση του Τσερνίκοφ της Κράσνονταρ και τι ψάχνει ο Νίστρουπ στο θέμα του κεντρικού χαφ. πριν 7 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +98,7 @@
       "link": "https://www.athletiko.gr/kleinei-o-empempa-ston-panathinaiko-mesa-sto-savvatokyriako-me-6-1-ekatommyria-eyro-kai-pososto-125656",
       "pubDate": null,
       "date": null,
-      "summary": "«Κλείνει» ο Εμπεμπά στον Παναθηναϊκό μέσα στο Σαββατοκύριακο με 6+1 εκατομμύρια ευρώ και ποσοστό Τελειώνει μέσα στα επόμενα 24ωρα η μεταγραφή του Εμπεμπά στον Παναθηναϊκό - Το ύψος του deal και η άμεση ενσωμάτωσή του. πριν 11 ώρες Κώστας Γουλής",
+      "summary": "«Κλείνει» ο Εμπεμπά στον Παναθηναϊκό μέσα στο Σαββατοκύριακο με 6+1 εκατομμύρια ευρώ και ποσοστό Τελειώνει μέσα στα επόμενα 24ωρα η μεταγραφή του Εμπεμπά στον Παναθηναϊκό - Το ύψος του deal και η άμεση ενσωμάτωσή του. πριν 12 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -108,7 +109,7 @@
       "link": "https://www.athletiko.gr/i-alli-vathmologia-tis-super-league-protos-sto-2026-o-panathinaikos-me-molis-mia-itta-i-aek-125624",
       "pubDate": null,
       "date": null,
-      "summary": "Η άλλη βαθμολογία της Super League: Πρώτος στο 2026 ο Παναθηναϊκός, με μόλις μία ήττα η ΑΕΚ Το Athletiko καταγράφει τη βαθμολογία της Super League για το ημερολογιακό 2026, μέσα από 237 αναμετρήσεις. πριν 13 ώρες Ανδρέας Πατίτσας",
+      "summary": "Η άλλη βαθμολογία της Super League: Πρώτος στο 2026 ο Παναθηναϊκός, με μόλις μία ήττα η ΑΕΚ Το Athletiko καταγράφει τη βαθμολογία της Super League για το ημερολογιακό 2026, μέσα από 237 αναμετρήσεις. πριν 14 ώρες Ανδρέας Πατίτσας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -196,7 +197,7 @@
       "link": "https://www.athletiko.gr/poy-vriskei-olympiako-kai-panathinaiko-to-finale-toy-2026-i-aktinografia-tis-kyriarchias-toys-125721",
       "pubDate": null,
       "date": null,
-      "summary": "Πού βρήκε τον Ολυμπιακό και τον Παναθηναϊκό το φινάλε του 2026: Η «ακτινογραφία» της κυριαρχίας τους Οι αριθμοί αποτυπώνουν την υπεροχή του Ολυμπιακού και του Παναθηναϊκού στο φινάλε του έτους, με τις δύο ελληνικές ομάδες να βρίσκονται στην κορυφή της ελίτ. πριν 1 ώρα Tάσος Μπαλγκάς",
+      "summary": "Πού βρήκε τον Ολυμπιακό και τον Παναθηναϊκό το φινάλε του 2026: Η «ακτινογραφία» της κυριαρχίας τους Οι αριθμοί αποτυπώνουν την υπεροχή του Ολυμπιακού και του Παναθηναϊκού στο φινάλε του έτους, με τις δύο ελληνικές ομάδες να βρίσκονται στην κορυφή της ελίτ. πριν 2 ώρες Tάσος Μπαλγκάς",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +208,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-ependyei-se-13chrono-panypsilo-roso-ton-ithele-kai-i-real-madritis-125723",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός επενδύει σε 13χρονο πανύψηλο Ρώσο - Τον ήθελε και η Ρεάλ Μαδρίτης Ο Παναθηναϊκός... κέρδισε τη μάχη από Ρεάλ Μαδρίτης και Μπασκόνια, προσθέτοντας στο δυναμικό των ακαδημιών του τον ύψους 2.07, Ματβέι Σελεκέτο. πριν 2 ώρες Χρήστος Τσάλτας",
+      "summary": "Ο Παναθηναϊκός επενδύει σε 13χρονο πανύψηλο Ρώσο - Τον ήθελε και η Ρεάλ Μαδρίτης Ο Παναθηναϊκός... κέρδισε τη μάχη από Ρεάλ Μαδρίτης και Μπασκόνια, προσθέτοντας στο δυναμικό των ακαδημιών του τον ύψους 2.07, Ματβέι Σελεκέτο. πριν 3 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +219,7 @@
       "link": "https://www.athletiko.gr/to-eycharisto-tis-kae-panathinaikos-pros-ton-kosmo-tis-gia-to-2026-125717",
       "pubDate": null,
       "date": null,
-      "summary": "Το «ευχαριστώ» της ΚΑΕ Παναθηναϊκός προς τον κόσμο της για το 2026 Η ΚΑΕ Παναθηναϊκός υποκλίθηκε στη στήριξη των οπαδών της καθ' όλη τη διάρκεια του 2026, αναδεικνύοντας την εντυπωσιακή παρουσία τους στη EuroLeague. πριν 4 ώρες Μιχάλης Ντόκος",
+      "summary": "Το «ευχαριστώ» της ΚΑΕ Παναθηναϊκός προς τον κόσμο της για το 2026 Η ΚΑΕ Παναθηναϊκός υποκλίθηκε στη στήριξη των οπαδών της καθ' όλη τη διάρκεια του 2026, αναδεικνύοντας την εντυπωσιακή παρουσία τους στη EuroLeague. πριν 5 ώρες Μιχάλης Ντόκος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -421,17 +422,6 @@
       "color": "#0a7d2e",
       "sport": "football",
       "image": "https://newspao.gr/wp-content/uploads/2026/12/02/nistroupp-1-scaled.webp"
-    },
-    {
-      "title": "Φρανσίσκο: «Εύχομαι το 2027 να κατακτήσουμε την Ευρωλίγκα!» (vid)",
-      "link": "https://newspao.gr/basket/802386_fransisko-eychomai-to-2027-na-kataktisoyme-tin-eyroligka-vid.html",
-      "pubDate": "2026-12-31T13:06:33Z",
-      "date": "2026-12-31T13:06:33Z",
-      "summary": "Ο Σιλβέν Φρανσίσκο έκανε τον απολογισμό του 2026 σε μία διαφορετική συνέντευξη στην Allwyn Hellas, μίλησε για όσα έμαθε μέσα στη χρονιά και αποκάλυψε τη μεγάλη του ευχή για το 2027: την κατάκτηση της EuroLeague από τον Παναθηναϊκό. The post Φρανσίσκο: «Εύχομαι το 2027 να κατακτήσουμε την Ευρωλίγκα!» (vid) appeared first on Newspao.gr . Ο Σιλβέν Φρανσίσκο έκανε τον απολογισμό του 2026 σε μία διαφορετική συνέντευξη στην Allwyn Hellas, μίλησε για όσα έμαθε μέσα στη χρονιά και αποκάλυψε τη μεγάλη το",
-      "source": "NewsPao",
-      "color": "#0a7d2e",
-      "sport": "football",
-      "image": "https://newspao.gr/wp-content/uploads/2026/12/31/francisco.png"
     },
     {
       "title": "Σενγκέλια: «Έφτασα πολύ κοντά στον Παναθηναϊκό και δεν είπα όχι!»",
@@ -830,11 +820,11 @@
       "image": ""
     },
     {
-      "title": "ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για το ντέρμπι με τον Παναθηναϊκό – Χρηματικές ποινές και στους Ταϊρί, Άντερσον και Δέδα - Sport24",
+      "title": "ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για το ντέρμπι με τον Παναθηναϊκό – Χρηματικές ποινές και στους Ταϊρί, Άντερσον και Δέδα - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc2hSck85NDVIZHlobnVGOFZyWHFibk5kZ01LTG9LMFdGbFFzNnFCTkxISUZFaEJJTGtyR291UTExYXRMcFdkc3hxT0JNMjUyaTNNb3AzY2F6VGl2S3N6Sno1WXRjRkJxbmJObjJPM3lhT3pmU0dWa2FTWExPemZuX1hKODQ2MDd3NFRsRlBHYXhmazRaVGdPZHB6QXU1VFktNkFLZVF3ZXNqXzZaREl2V1lTb2w0d3NNSE55aUx4MXN1dzZhQ1FmY25hU0h3YU1xVFJGdHVEV1hLTU52VlYwZHVQN3hTZFBPOFhPOEhR0gHzAUFVX3lxTE9scEtOMl9XU3ctWlE0aFM2SU9wamJ6Tk1KVktyQ2tUbkpQWHJNUlQzM0NwcmpXVThUbWRoRlhNZENXeV93ckphNkRiaW8xZlNpTlZPNkRzNlNTV1Noa0lGak9aOWZsc2JlQjJWQVZFUGlYZGVaXzFwWnhwUjFpbXk0Yk5uNzVHVEpDUGxoUExNOFhrcG83ejZveGtUdEJhNVNrOW5sQ090UnlNdWZoY3d4MVNIZ29fSlBtOTBEOEk3ZlFTOGJpRVIyRjNhRXJrVF9qc1NPVHk4YTdOZUtUdjBocFRveEtzOVp1YVBYV3lVajZCMA?oc=5",
       "pubDate": "2026-12-31T19:34:00Z",
       "date": "2026-12-31T19:34:00Z",
-      "summary": "ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για το ντέρμπι με τον Παναθηναϊκό – Χρηματικές ποινές και στους Ταϊρί, Άντερσον και Δέδα Sport24 Stoiximan Basket League: Πρόστιμα σε ΠΑΟΚ, Ταϊρί, Άντερσον, Δέδα για το ματς με τον Παναθηναϊκό Newsbeast Συναρπαστικό το φινάλε της χρονιάς | ΑΘΛΗΤΙΣΜΟΣ | ΡΙΖΟΣΠΑΣΤΗΣ Rizospastis Τρινκέρι: «Μας… πρόδωσε η κούραση» (video) Novasports Τρινκιέρι για διαιτησία με Παναθηναϊκό: “Ποιος είμαι εγώ να κρίνω, αλλά…” Eurohoops ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για τ",
+      "summary": "ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για το ντέρμπι με τον Παναθηναϊκό – Χρηματικές ποινές και στους Ταϊρί, Άντερσον και Δέδα SPORT24 Stoiximan Basket League: Πρόστιμα σε ΠΑΟΚ, Ταϊρί, Άντερσον, Δέδα για το ματς με τον Παναθηναϊκό Newsbeast Συναρπαστικό το φινάλε της χρονιάς | ΑΘΛΗΤΙΣΜΟΣ | ΡΙΖΟΣΠΑΣΤΗΣ Rizospastis Τρινκέρι: «Μας… πρόδωσε η κούραση» (video) Novasports Τρινκιέρι για διαιτησία με Παναθηναϊκό: “Ποιος είμαι εγώ να κρίνω, αλλά…” Eurohoops ΠΑΟΚ: Βαρύ πρόστιμο στους Θεσσαλονικείς για τ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -845,7 +835,7 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdDQwbVp1VjVISlRjeExPTXUyN2plOGJ4WkdELWQ1dGVxYm41TTJOVWpPRVNDWWREaVpsV3BvYkVjMzVWOWVpR1owOUJGenYtRlY0Z0gwdHpzNkFxN1VhMVVWSDgtOXEyWjRRcFM5blBTRFh1ZVA0Y2FOaFc0YlNmMHpZN29TanJUX29jN1hBLTBaV09nMzVkOWdIVVRxazNvWU9YQ0VhYkJDRHRyTmpTX3RfdWdwaTTSAbwBQVVfeXFMT1FvTW9wSmNIV3lrb3J6QXlsYWVGZ2dTU2tzdEw1TWMtbmJIUHVPTUpRN1JsTnpYYWhsN2Z6c1Q4Z3AycmRiM2p5TW9nVFBDU1dXT0JyQy1SWldNdWRtNkNsQ2ljdDdRSnNqaTVUU3BUWG5uemRHQmRlM2EtUnRnWGRYbldWS3BEUzNUdGstRnZGTExDWkpWeTVfUkFPWWpxVWc0XzV0UDM2cnVXVUJLRi1HVDNHRjZCY28zVC0?oc=5",
       "pubDate": "2026-12-31T17:52:00Z",
       "date": "2026-12-31T17:52:00Z",
-      "summary": "Παναθηναϊκός: Οι πράσινοι απέκτησαν 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει Sport24 Ο Παναθηναϊκός υπέγραψε 5ετές συμβόλαιο με 13χρονο ταλέντο από τη Ρωσία με ύψος 2,13: Δείτε βίντεο από τα δοκιμαστικά του στο ΟΑΚΑ ProtoThema Ματβέι Σεκελέτο: Ποιος είναι ο 13χρονος ταλαντούχος Ρώσος μπασκετμπολίστας που υπέγραψε στον Παναθηναϊκό NewsIT Επένδυση στο μέλλον από τον Παναθηναϊκό: Οι Πράσινοι απέκτησαν 13χρονο ταλέντο από τη Ρωσία με ύψος 2.13μ! Gazzetta.gr Παναθηναϊκός: Το «πράσινο φως» του",
+      "summary": "Παναθηναϊκός: Οι πράσινοι απέκτησαν 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει Sport24 Ο Παναθηναϊκός υπέγραψε 5ετές συμβόλαιο με 13χρονο ταλέντο από τη Ρωσία με ύψος 2,13: Δείτε βίντεο από τα δοκιμαστικά του στο ΟΑΚΑ ProtoThema Ματβέι Σεκελέτο: Ποιος είναι ο 13χρονος ταλαντούχος Ρώσος μπασκετμπολίστας που υπέγραψε στον Παναθηναϊκό NewsIT Με το μυαλό στο μέλλον ο Παναθηναϊκός: Απέκτησε 13χρονο ταλέντο από τη Ρωσία bwinΣΠΟΡ FM 94.6 Παναθηναϊκός: Το «πράσινο φως» του Μπατίστ για Σελεκέτο και",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -874,17 +864,6 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Η στάση του για Κουλιεράκη και η λογική πίσω από την απόκτηση στόπερ - Gazzetta.gr",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3JzMGF0YzJaUHJ3SEVubUotTlE3Y3VMSEpyYVhWZ1VsM0dvUHF4MFJFVnc1UGtGc0hoQ0V5YUlyR212QU0wY0hBdWc4Sm00Rng1MGFxYVp3V05Db1M3SVRsMm9SUGJWZ3N2TXVzY3o5UHhHUzFGczFwUng5MlVoXzJOYWVpZkNMbDZSRmZhQmw4cnp5VlJ5QmFqWWtSOXJDeTRSbks4U2xiWkFpcl9UTzdxVmJmcGt3SDRF0gHAAUFVX3lxTFBJbVJWb3c5eDZoTHFmT2VCZElxVkR6SmtfMkl3cEpib2hFSFRCc2dBOFRFZ2xoS3Z5YU1VczlMZTNqRlQxVFg4Umc4M2Y0N0FTUjNMcU5JUFhkaTZHZ1VxSUowZEpPMDNzcEhlenVEcjlfcVEtOGR4RnByOFNweE1Ra1I4Z1lleGt5eVVSVjVZNEd6LXdTZ0tGRnpqOTNfa1JZb2stZjhKdk91N25wYWhocVFDS0ZYNm5rWG9TOGU0OA?oc=5",
-      "pubDate": "2026-12-30T13:30:26Z",
-      "date": "2026-12-30T13:30:26Z",
-      "summary": "Παναθηναϊκός: Η στάση του για Κουλιεράκη και η λογική πίσω από την απόκτηση στόπερ Gazzetta.gr Δεν «ψήνεται» ο Κουλιεράκης για Ελλάδα και Παναθηναϊκό η ναυτεμπορικη Παναθηναϊκός, μεταγραφές: Διαψεύδει για Κουλιεράκη το τριφύλλι Sport24 Ο Κουλιεράκης απέρριψε πρόταση του Παναθηναϊκού, σύμφωνα με την Gazzetta dello Sport News 24/7 Κουλιεράκης: Κρούση Παναθηναϊκού βλέπει η Repubblica Newsbeast Παναθηναϊκός: Η στάση του για Κουλιεράκη και η λογική πίσω από την απόκτηση στόπερ Gazzetta.gr Δεν «ψήνετα",
-      "source": "Google News PAO",
-      "color": "#4285f4",
-      "sport": "other",
-      "image": ""
-    },
-    {
       "title": "Ο Νίστρουπ δεν «ψήθηκε» με τον Τσερνίκοφ κι ο Παναθηναϊκός εστιάζει σε άλλους κεντρικούς χαφ - Athletiko",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3RYMFpsWU9BVWF5ZVZiSk85ZU9BZU5MM01Eb3MtYnZzSTh5VWwyYVhtNVZyYjRHMHYtQXExMzdsdG9KclR2dlhySWRFcWk0ak1nV3ZNTGl1amxrTENBRXdmbkpfQUZOR0FwMnE1V09Eb2lMcWZvZFg4T3Jad0xkcENVZkRrMlNjblBRVkZ3NnduZ2dhVXFwVkF4YV9nVmM1TThyS1ViWXpTOEd3RHZNeGtmd3owMkZnQXJNakVIWUV4eXFK?oc=5",
       "pubDate": "2026-12-31T15:00:00Z",
@@ -907,11 +886,11 @@
       "image": ""
     },
     {
-      "title": "Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε - Sport24",
+      "title": "Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdDlGanhod0NzMmZjRUJ6bmNQcmJhdmFxZEh6RFQ1MHIzRlRGUTJFQkNUc3BRcU5CeVdDWHlaalJtd0NwMUt4SzI5NExCTTM3ejA4NU5Uc2pxc0Y3aU15NXJucEFYR2hza2ZnOXFHa0p0akgzc3U2eUhxaER4aVNUZlBvdzg4VTFKclBKMGhRNzlZR1E2cllFRmpVMjZwWGp0bXBfVzAyNmtrQVE3QmxrNk1xMEp1TTBoTlgwenlULVZYUkstd1ljNVJVaTFQM2VTdWlmc0RNUkdBY2fSAeABQVVfeXFMTThSVmVMaTFXc19KZXVGNUFSbUdJOEE0bm0walo1Sk53OHVKOXlXWFR6NlJNN05zdFhQNVNhLWZ6VnQ4cEpXbDFoUlNYQUVIOG12bWFVWHBTQy1oYVpfckxMQW5Ma0VJY2F1OGdjdjhHWW8tSVRQMDhZVi1OcTJfVjBOTDRKbjg4Rm4tcFJJTjhhM3V0dGRWZmMxQWwzM0QzZ1BQeXBVUXFQcG1mMEs0TFVBdkl3Ri1feC1pTjl1X0plampjcXlJQU00YUJTU1pXQW5uNE83TUM4NERPaDhpWUU?oc=5",
       "pubDate": "2026-12-31T08:28:00Z",
       "date": "2026-12-31T08:28:00Z",
-      "summary": "Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε Sport24 O AJ Σλότερ έγινε ο κορυφαίος σκόρερ όλων των εποχών στο Eurocup! bwinΣΠΟΡ FM 94.6 Σπουδαίο επίτευγμα για πρώην παίκτη του Παναθηναϊκού στα 39 του χρόνια! https://sport.news-24.gr/ Ο Έι Τζέι Σλότερ έγινε ο κορυφαίος σκόρερ όλων των εποχών στο EuroCup! AllStarBasket.gr Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε Sport24 O AJ Σλότερ έγινε ο κορυφαίος",
+      "summary": "Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε SPORT24 O AJ Σλότερ έγινε ο κορυφαίος σκόρερ όλων των εποχών στο Eurocup! bwinΣΠΟΡ FM 94.6 Σπουδαίο επίτευγμα για πρώην παίκτη του Παναθηναϊκού στα 39 του χρόνια! https://sport.news-24.gr/ Ο Έι Τζέι Σλότερ έγινε ο κορυφαίος σκόρερ όλων των εποχών στο EuroCup! AllStarBasket.gr Πρώην παίκτης του Παναθηναϊκού έγινε πρώτος σκόρερ στην ιστορία του EuroCup: Ποιον εκθρόνισε SPORT24 O AJ Σλότερ έγινε ο κορυφαίος",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -929,11 +908,11 @@
       "image": ""
     },
     {
-      "title": "Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου - Sport24",
+      "title": "Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXdZVUU1ay1uQUNPTzNiSnB0UnFabTgyQVZuelRPNTJqV1BWOVBVZGV1RGhmeERGVGc0Y3lMY1E1aTdudE9wbVBBb3FhOU1ISHdEbjhsa05jSjFZX05xVzRiUTQ0LTBla1ROVzRJY2U4TG1YWnlFVmlkOXV4U1ZrT1FGM1RtTm5KTFNV0gGQAUFVX3lxTFBUVnlYQjRqWUMtVkNsY1R5a3MtRkYtdlU3N1BLLXVseGE0R0pIMDFaandkVE94eHBMRVllVXJONWpTV0g5ZlFqaUM0Y0dRc1dfb2QwS3Bpa18wWnFxYmhJUEZiQlVQQ1lSZ3pWR3Z3SmR5cVMySzJqY3VMVWZvVnpwRUllMzhoaERvOXRzM1Nqbg?oc=5",
       "pubDate": "2026-12-31T14:34:00Z",
       "date": "2026-12-31T14:34:00Z",
-      "summary": "Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου Sport24 Παναθηναϊκός: Νέο βίντεο από τους χώρους του γηπέδου στο Βοτανικό ProtoThema Η χρονιά άρχισε στα θεμέλια, έκλεισε στα στηρίγματα της οροφής (pics) SDNA Παναθηναϊκός: Εντυπωσιακή «ξενάγηση» στο νέο γήπεδο στον Βοτανικό με θέα την Ακρόπολη Athens Voice Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου Sport24 Παναθηναϊκός: Νέο βίντεο από τους χώρους του γηπέδου στο Βοτανικό ProtoThema Η χρονιά άρχισε στα θεμέλια, έκλεισε στα στηρίγματα της ",
+      "summary": "Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου SPORT24 Παναθηναϊκός: Νέο βίντεο από τους χώρους του γηπέδου στο Βοτανικό ProtoThema Η χρονιά άρχισε στα θεμέλια, έκλεισε στα στηρίγματα της οροφής (pics) SDNA Παναθηναϊκός: Εντυπωσιακή «ξενάγηση» στο νέο γήπεδο στον Βοτανικό με θέα την Ακρόπολη Athens Voice Γήπεδο Παναθηναϊκού: Τι αναφέρει η έκθεση προόδου SPORT24 Παναθηναϊκός: Νέο βίντεο από τους χώρους του γηπέδου στο Βοτανικό ProtoThema Η χρονιά άρχισε στα θεμέλια, έκλεισε στα στηρίγματα της ",
       "source": "Google News PAO",
       "color": "#4285f4",
       "sport": "other",
@@ -1006,6 +985,17 @@
       "image": "https://www.novasports.gr/wp-content/uploads/2026/12/pao-flashback-2026.jpg"
     },
     {
+      "title": "Παναθηναϊκός, Τεττέη: Σκέψεις για επιβράβευση του διεθνούς φορ με νέο συμβόλαιο - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNGxWVlNJSUlYa1FTTzctMEpiOHg1RjBhUkxONGtwZ0djVmphOFhUWF9SRUozTFM5ODlSa3dPMnpuNFZkRW9CYTdWdW1UeURzS2hGQXZjT2hocEZ1bUYyYkl0TXNGOFc2RjFST0lsUzdyN1BJUlJ3YVdZQ05sVllyOWQwU29tNFR2M0tzZlRINHJ5UkRwY1NxNVZyanRDQmY5b3RzdEdoakY5bF9VQTZHctIBtgFBVV95cUxNOTJGTmp0Q2NvRXdRREsteWo0RzhkVkZfMGdOREV1VVBub3l0em9YdGRSOXVLWmVydi1sbHZTYUU0X3RZUDRST3dsQmJEamxkcWFRUWk3N1oyUm9yRUk4UlFYelNTVlRrSEpkdy1CU0JtV0ZTQmZpQjNsZ0daWDlyYkJzUk00LW1KU1JBdUhXZGpuZWFNZzY0MVhIZHE4eG5MblNIbjY2SE95cm05NDhqazc0c3hwQQ?oc=5",
+      "pubDate": "2026-12-29T16:24:00Z",
+      "date": "2026-12-29T16:24:00Z",
+      "summary": "Παναθηναϊκός, Τεττέη: Σκέψεις για επιβράβευση του διεθνούς φορ με νέο συμβόλαιο Sport24 Παναθηναϊκός, Τεττέη: Σκέψεις για επιβράβευση του διεθνούς φορ με νέο συμβόλαιο Sport24",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
       "title": "Παναθηναϊκός: Το 2026 της απόλυτης εκτόξευσης για τον Ανδρέα Τεττέη - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWp3QzNKWEJtUU5mRUhSSTRGcTF2NTRFYTlTVkR1dlU3MXk5MS1xdVlnME9Wc2pUMEJsdDNHVlZjLVIwY1ZIZm9ibWxJSExpYnRLX29BcHNFX1JxNlFBLU4xMkF1aXoxU0lteXVsWHZrb1dYVzg5VzFmcjl4NUVWeklXelF3S2Y0by1tV003WTJEUnNtak5Pd19qX2ZCTjdDZVE?oc=5",
       "pubDate": "2026-12-31T19:04:00Z",
@@ -1021,7 +1011,7 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFE5QXJURmhraEtGYjJzNDZvRjl5SkE2S0E0bGVlWC1paTdkbVNtYUMxRmdnR0prbHB6amdkc2ZNXzVyVlMzUXl0WVNLRXVvSk1DLXdtZHVlT1VyeU11bHlyRUg2UUdybXg0S1dJclhqY1B4MGYwamNWUG11elg2M2hfQTN6RS02U2RVRFhLQmthbDhqQkpZX2F4NHhJTWlRTjNNX1lrMkNSMzVw0gGyAUFVX3lxTE1tMUI0cDVGMXJhel9iVnJkNGc3cHJReXVqRzI2SHNwOVRaY29NeVpVUFdSclRMSHgwbXJfLU1IZS1USlJvaFgtZVlKZVlyVllBX3BRZEpBVzdYbUtPbGsxVXlsZmF1Q1Q4SWE1YU9yWk00TXpoTk1kOTUxbW9YWHVocTBoVTRRTlFfaG5rVElkQ3ZObWRESzVoeXF4c3h3clUyMzhaeUNmYjZ6M1BFSi1Kb1E?oc=5",
       "pubDate": "2026-12-31T11:49:53Z",
       "date": "2026-12-31T11:49:53Z",
-      "summary": "Παναθηναϊκός: Τελειώνει η μεταγραφή του Εμπεμπά Zougla Αθανασίου: «Έχει βάλει σε… ράγες την υπόθεση Εμπεμπά ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6 Ποια ελληνική ομάδα έχει τους περισσότερους βαθμούς από το 1992 που η νίκη άρχισε να δίνει 3 πόντους – Αναλυτικά η πρώτη 20αδα Sport24 Παναθηναϊκός: Τελειώνει η μεταγραφή του Εμπεμπά Zougla Αθανασίου: «Έχει βάλει σε… ράγες την υπόθεση Εμπεμπά ο Παναθηναϊκός» bwinΣΠΟΡ FM 94.6 Ποια ελληνική ομάδα έχει τους περισσότερους βαθμούς από το 1992 που η νίκη άρχισε ν",
+      "summary": "Παναθηναϊκός: Τελειώνει η μεταγραφή του Εμπεμπά Zougla Με προπόνηση στο Κορωπί αποχαιρέτησε το 2026 ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Ποια ελληνική ομάδα έχει τους περισσότερους βαθμούς από το 1992 που η νίκη άρχισε να δίνει 3 πόντους – Αναλυτικά η πρώτη 20αδα Sport24 Παναθηναϊκός: Τελειώνει η μεταγραφή του Εμπεμπά Zougla Με προπόνηση στο Κορωπί αποχαιρέτησε το 2026 ο Παναθηναϊκός bwinΣΠΟΡ FM 94.6 Ποια ελληνική ομάδα έχει τους περισσότερους βαθμούς από το 1992 που η νίκη άρχισε να δίνει 3 πόντους ",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1105,22 +1095,22 @@
       "image": ""
     },
     {
-      "title": "Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού - Athletiko",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VYMjFRYjN5Q29aamV0ZF9BMG80NWxpZ2Z0cFpPSnljOElHV2s4b0tVOGt2LTRyVXFndzAxN09Wc1NPNEZSNGdmQnF5aEI3QkRMTkZnb3NiN09iT0hLSVNJNDBWZzBlY1BvSmFEbEhlVUozYUo1UGgxMGVkY3ZzN2tZVl8xUVFlOVNRdzdJclUtVHdsQzFjOVFiTGtpc3N1RFdPNGYzT09YSE5WM0s0OW44ZFpCeVU?oc=5",
-      "pubDate": "2026-12-29T11:43:00Z",
-      "date": "2026-12-29T11:43:00Z",
-      "summary": "Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού Athletiko Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού Athletiko",
+      "title": "Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους - News 24/7",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTW40eVYtdzZMVUJHUUxkbGVxWEZwdVluaUJ6ZThnV1RmRDdjczRNSHJGWkdPLTBYUzI4SjlLUk1nX1JtbHhjbC1mdGJmSWNzZHltSThtX0lFZHZUWkw0bG1vVE0zdk9HWU42WXFTRVhiQ3ZQbk9UMVJ2MnI3ck5KVU1rTkNTZWRaOG1VMHhyVUNtQ1Nsa3NMRmw4Q2ZvVHdkbXfSAacBQVVfeXFMUHJzRzFFeUJXUTFsWU9lSTY3SDlQbXQzd0hBOVI1d1p6MDkyODEzU1FsVmR1V01IaWU0ZGtxVXczYUlaa19OcGNBMnNXaW1LNmxJcEFEaVhzbmd3NTlSeGVaQ1I3LS1XZFQ3bEZGM2o5MlB1N21ydVMydW85M25OeU5Hcm9uTUNlX2ptcjk4Szg1OW1ZQlg0S2swdUNtQVVnWEJEZTk2cTQ?oc=5",
+      "pubDate": "2026-12-29T11:42:00Z",
+      "date": "2026-12-29T11:42:00Z",
+      "summary": "Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους News 24/7 Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους News 24/7",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους - News 24/7",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTW40eVYtdzZMVUJHUUxkbGVxWEZwdVluaUJ6ZThnV1RmRDdjczRNSHJGWkdPLTBYUzI4SjlLUk1nX1JtbHhjbC1mdGJmSWNzZHltSThtX0lFZHZUWkw0bG1vVE0zdk9HWU42WXFTRVhiQ3ZQbk9UMVJ2MnI3ck5KVU1rTkNTZWRaOG1VMHhyVUNtQ1Nsa3NMRmw4Q2ZvVHdkbXfSAacBQVVfeXFMUHJzRzFFeUJXUTFsWU9lSTY3SDlQbXQzd0hBOVI1d1p6MDkyODEzU1FsVmR1V01IaWU0ZGtxVXczYUlaa19OcGNBMnNXaW1LNmxJcEFEaVhzbmd3NTlSeGVaQ1I3LS1XZFQ3bEZGM2o5MlB1N21ydVMydW85M25OeU5Hcm9uTUNlX2ptcjk4Szg1OW1ZQlg0S2swdUNtQVVnWEJEZTk2cTQ?oc=5",
-      "pubDate": "2026-12-29T11:42:00Z",
-      "date": "2026-12-29T11:42:00Z",
-      "summary": "Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους News 24/7 Παναθηναϊκός: Το πρόγραμμα – βουνό που θα κρίνει τους τρεις τίτλους News 24/7",
+      "title": "Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού - Athletiko",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VYMjFRYjN5Q29aamV0ZF9BMG80NWxpZ2Z0cFpPSnljOElHV2s4b0tVOGt2LTRyVXFndzAxN09Wc1NPNEZSNGdmQnF5aEI3QkRMTkZnb3NiN09iT0hLSVNJNDBWZzBlY1BvSmFEbEhlVUozYUo1UGgxMGVkY3ZzN2tZVl8xUVFlOVNRdzdJclUtVHdsQzFjOVFiTGtpc3N1RFdPNGYzT09YSE5WM0s0OW44ZFpCeVU?oc=5",
+      "pubDate": "2026-12-29T11:43:00Z",
+      "date": "2026-12-29T11:43:00Z",
+      "summary": "Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού Athletiko Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού Athletiko",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1160,22 +1150,22 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX25ER2FYaGlVZGRjbkl3SlFZVUl5OFZvcnB4X0U1UzJERUFvSE9KeHBTaUlySHhlTHh2Q0ZfZFRGX2dza2xmanZIbVl2elJYSjFQaGhhY2N3OHV6NGZrcENtdzFuX0RMQUFPb200UUhidHhOZEdnQ1FJTGZkM0dncjBNb3E3UlJYSXVVY0ppaEZqbl95bFkxRnpUVVdpZjBTQ3ZRcHBFMWJya3lRTFRocldySUs1QdIBuwFBVV95cUxONWpxdkp6TmZnNjVGcl9sN2FBU1BySUhERC1vR2xOUnlPRmRpWlUwMG10QTlTQ1A4eXozOVFBZ2s0SHNwZlZMZ2VyUWRvQVdWb0RTT3p6bDJKNnA5MkJYZXRHclhRRWRPS0pOSERFd3oxNnQ5YV91TURjXzlJYll1SzJ6WUlhTnhmbVVwSGg3bTllZ3FEb1hjb1RCTGJjSzRWbFcyU2pYRTdvTVBUM05UT2FmbUVLREljR1JZ?oc=5",
-      "pubDate": "2026-12-31T09:01:00Z",
-      "date": "2026-12-31T09:01:00Z",
-      "summary": "Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε Sport24 Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε Sport24",
+      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGxzU2plNDRkeWROZ2hpVFlOYzRuM2g1MkZBNkhWVGdjOU16QkJYV3M1dUM1VnIwb2o4S1BtWUx5OXoyTlhNTFZXaFBvcFJVWGJWYy1UNFQ0dmtKVTM1YndJSGJTWWRIODNfdTl3S1V1ejVXN0pLVTdiMldPU2RsMlRtRE1EZkpTWDRB?oc=5",
+      "pubDate": "2026-12-31T15:46:45Z",
+      "date": "2026-12-31T15:46:45Z",
+      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” - pao.gr",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdm5RcUFPSVhEYWR4MXh0aXRqR0I1U1dpWGZ2aGZRcUNFalRYUy1OR19UYVdBNHVGRnpwZFJoTHQyb29hTHI4N2JfdVBSVFlHRjYxUDVWSWFOYW1haG5EMGxieHB0bWpjSmhCQXExc2d3SEpQX2N2bS0zTHBwMENJLVZ0UW5jdw?oc=5",
-      "pubDate": "2026-12-31T07:55:21Z",
-      "date": "2026-12-31T07:55:21Z",
-      "summary": "Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” pao.gr Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” pao.gr",
+      "title": "«Κόπηκε» ο Τσερνίκοφ απ’ τους υποψήφιους, ο Παναθηναϊκός στρέφεται σε άλλες περιπτώσεις χαφ - Μακεδονικό Πρακτορείο Ειδήσεων",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTFnMFR1Y29Bc1VCTVVnbUY0LXRVYWg3WjBJZThPbW1vX0RxdzhiQ2pTQ2xBbDZ0VGtvS0ZIM25SamRhSVJpUGZrblVJVUpYN0hWSU9NYXgyb3puTHFOMUNrWXFhU0R1U0RPRHBOd09waU5JN1hVTmMtVHBKcm9kRG41NmhpZFJyRV9GaDVlQkxWM2tqZ3FtSDg2RzNuNTNiZVl0alEtMEM3YzRDWks1Tk5JZlloVzNUTkR6ek9UWGtWN0lXOXdDcUZXcm0wQQ?oc=5",
+      "pubDate": "2026-12-31T15:22:40Z",
+      "date": "2026-12-31T15:22:40Z",
+      "summary": "«Κόπηκε» ο Τσερνίκοφ απ’ τους υποψήφιους, ο Παναθηναϊκός στρέφεται σε άλλες περιπτώσεις χαφ Μακεδονικό Πρακτορείο Ειδήσεων «Κόπηκε» ο Τσερνίκοφ απ’ τους υποψήφιους, ο Παναθηναϊκός στρέφεται σε άλλες περιπτώσεις χαφ Μακεδονικό Πρακτορείο Ειδήσεων",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1193,22 +1183,33 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ - Η Εφημερίδα των Συντακτών",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3BwbTJiRlFVYUVxaWkxTHhtUVdIQzBSOU9QT1lmSTZTd0duVzBKck5zdFBaZXMtVWFrblhIbDBSdE9iZ2NmNEZRZ0FPSVlyWG5faDJzZEc5Y3RWalA2eEdySWhfUmtzRzRQT0dzR25PdjlVc1FQeDdlNHcyX3JQLXp5SnRwb1ZRbVJUbzU1U0k0d2x2WGl2ZVFYMnBvcm5IZEQxY0pjVks2ZmZCNmlxRDNqbXdheGs3NlFPdEhhaE9odmc?oc=5",
-      "pubDate": "2026-12-31T08:07:04Z",
-      "date": "2026-12-31T08:07:04Z",
-      "summary": "Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ Η Εφημερίδα των Συντακτών Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ Η Εφημερίδα των Συντακτών",
+      "title": "Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” - pao.gr",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdm5RcUFPSVhEYWR4MXh0aXRqR0I1U1dpWGZ2aGZRcUNFalRYUy1OR19UYVdBNHVGRnpwZFJoTHQyb29hTHI4N2JfdVBSVFlHRjYxUDVWSWFOYW1haG5EMGxieHB0bWpjSmhCQXExc2d3SEpQX2N2bS0zTHBwMENJLVZ0UW5jdw?oc=5",
+      "pubDate": "2026-12-31T07:55:21Z",
+      "date": "2026-12-31T07:55:21Z",
+      "summary": "Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” pao.gr Φινάλε στο 2026 με προπόνηση στο “Γεώργιος Καλαφάτης” pao.gr",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα - Sport24",
+      "title": "Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα - SPORT24",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2lSYnJlUVdpc3Y0a21oNUFDaEdiQWNtbWRIRDhrb3JzSlY2SGU1anZ1QVBvdXhaOUk3QlM2MnNZNWQ5LWx4d3ZlMlJQZU5udHdfc0dLc3A5eXlFR2NXZ0J3Vm1xWVNhSnpva1VKUnJVUFZUYUNDOGdQbVNsWFRweGt5Tk5MazZRMlZ2TmZYYmxVZ9IBlwFBVV95cUxNLTFEcHJFS3hKbTNvYUtLeDBJWUh5U1BvY0dSd3hoMGVjVVlQQk9hRWVUdGNNbW4tRE9TUmwxUHc5WFZvVlhUaTdTd05SX2tGcjQwSFBqdUMxQ2VGekV5WE1OVHVSdnlyS25VclpvWTh5aUY3SUctRjhwQjhtcTg1RGptc01rdDZuU2lrQUFmaUw5a1VDX2lv?oc=5",
       "pubDate": "2026-12-31T11:35:00Z",
       "date": "2026-12-31T11:35:00Z",
-      "summary": "Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα Sport24 Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα Sport24",
+      "summary": "Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα SPORT24 Παναθηναϊκός: Εκατοντάδες παιδιά στη γιορτή του Πανάθα SPORT24",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX25ER2FYaGlVZGRjbkl3SlFZVUl5OFZvcnB4X0U1UzJERUFvSE9KeHBTaUlySHhlTHh2Q0ZfZFRGX2dza2xmanZIbVl2elJYSjFQaGhhY2N3OHV6NGZrcENtdzFuX0RMQUFPb200UUhidHhOZEdnQ1FJTGZkM0dncjBNb3E3UlJYSXVVY0ppaEZqbl95bFkxRnpUVVdpZjBTQ3ZRcHBFMWJya3lRTFRocldySUs1QdIBuwFBVV95cUxONWpxdkp6TmZnNjVGcl9sN2FBU1BySUhERC1vR2xOUnlPRmRpWlUwMG10QTlTQ1A4eXozOVFBZ2s0SHNwZlZMZ2VyUWRvQVdWb0RTT3p6bDJKNnA5MkJYZXRHclhRRWRPS0pOSERFd3oxNnQ5YV91TURjXzlJYll1SzJ6WUlhTnhmbVVwSGg3bTllZ3FEb1hjb1RCTGJjSzRWbFcyU2pYRTdvTVBUM05UT2FmbUVLREljR1JZ?oc=5",
+      "pubDate": "2026-12-31T09:01:00Z",
+      "date": "2026-12-31T09:01:00Z",
+      "summary": "Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε Sport24 Παναθηναϊκός: Θέλει ποιότητα χωρίς… ταβάνι για να συνεχίσει από εκεί που σταμάτησε Sport24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1220,6 +1221,17 @@
       "pubDate": "2026-12-31T16:14:41Z",
       "date": "2026-12-31T16:14:41Z",
       "summary": "«Κοντά στον Εμπεμπά ο Παναθηναϊκός» Novasports «Κοντά στον Εμπεμπά ο Παναθηναϊκός» Novasports",
+      "source": "Google News Ποδόσφαιρο",
+      "color": "#4285f4",
+      "sport": "football",
+      "image": ""
+    },
+    {
+      "title": "Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGMzN0ZjVm4xYVFUZkhKSEVMbWo1TEJnaEUzb3h6TVh4SU5saG93bVZaUW9UbkV5OUoxZXAxOGZEY2JsZlBMZHpxeGhDZXVrcnJXcXVlTndBMEx5YU9TbnB4akZSRUxPNTRkdkhiVk4wcXIwUXZKS1NyTnBWb3NsUDRaSU56SnN3emJjVFY2VnVsSUpsb1JIeHpZNzRoY19iZW1OTERacHJnODZGVmFxMDljdzZPSW14Z3NUMUxxd29KQjJDUWR5WGJBbkFIYjd0ODJoZGltc0xhU1c3Q0HSAeMBQVVfeXFMTmdkb1ZiLXJfOExCcE9iRTdaNHVyajctS2JXLTFsNF9vZzdrTVBjR1g5dFpXX1FjM2dNTUZRTE1DQzNhN3lyZGw4X1dDdlZlQmgzZ1Uxcm1GNjBGNEtzbUtacmxuWXVxUmhiZ1hpUWpDdUtTZjJkOFF2c3VkaFUteFJRb1NyNEdZTzBWLUhoSU5tMzBYZzVaRGhGcXN1ZWJhWm4yQmJRZkZYVUFjSnlRdElNcXh6UkZKSGRMR3plSE5iM1ZDQkthcDdIZFRVakE4dTJqS3FCLVNOdDlSZjFiUHVZcWM?oc=5",
+      "pubDate": "2026-12-29T10:31:00Z",
+      "date": "2026-12-29T10:31:00Z",
+      "summary": "Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους Sport24 Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους Sport24",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1248,17 +1260,6 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGMzN0ZjVm4xYVFUZkhKSEVMbWo1TEJnaEUzb3h6TVh4SU5saG93bVZaUW9UbkV5OUoxZXAxOGZEY2JsZlBMZHpxeGhDZXVrcnJXcXVlTndBMEx5YU9TbnB4akZSRUxPNTRkdkhiVk4wcXIwUXZKS1NyTnBWb3NsUDRaSU56SnN3emJjVFY2VnVsSUpsb1JIeHpZNzRoY19iZW1OTERacHJnODZGVmFxMDljdzZPSW14Z3NUMUxxd29KQjJDUWR5WGJBbkFIYjd0ODJoZGltc0xhU1c3Q0HSAeMBQVVfeXFMTmdkb1ZiLXJfOExCcE9iRTdaNHVyajctS2JXLTFsNF9vZzdrTVBjR1g5dFpXX1FjM2dNTUZRTE1DQzNhN3lyZGw4X1dDdlZlQmgzZ1Uxcm1GNjBGNEtzbUtacmxuWXVxUmhiZ1hpUWpDdUtTZjJkOFF2c3VkaFUteFJRb1NyNEdZTzBWLUhoSU5tMzBYZzVaRGhGcXN1ZWJhWm4yQmJRZkZYVUFjSnlRdElNcXh6UkZKSGRMR3plSE5iM1ZDQkthcDdIZFRVakE4dTJqS3FCLVNOdDlSZjFiUHVZcWM?oc=5",
-      "pubDate": "2026-12-29T10:31:00Z",
-      "date": "2026-12-29T10:31:00Z",
-      "summary": "Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους Sport24 Παναθηναϊκός: Το πρόγραμμα βουνό των πράσινων το δίμηνο Ιανουαρίου-Φεβρουαρίου που θα κρίνει τους τρεις τίτλους Sport24",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
       "title": "Novasports – Ελληνικό πρωτάθλημα 16η αγωνιστική, Αστέρας AKTOR – Παναθηναϊκός! - Novasports",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNjRYLVQ2X2lUZ0dOS1VDVWp0akZJX3hQRWFFRGJqWmhGTV92X1pscWJON082RTBibnotYmlqdHVsMzNYUk1KUlNEN0lzaENnQXFPRWtHWEJ0RU9zb1NId1NjQWRoRGFUV0lvN2VoZHZYQktGUUdkVDN6clQzVkxZXzdKeTdTT3RBUnIzMGU0UFJrVm8yOV84TDNGVzBWZUxOTTN2YnBRbXRreUtvd1RaVkJ6dnA5dF8waDMtZ1RfQjhWeDNUaTkwOEZIaVd5YVQ3SkxESVV4aDBmN1pmTWF4WUpsODBJR1BSMzUtdFNpT1BFRnliQnp0aFIxV1I?oc=5",
       "pubDate": "2026-12-31T08:30:00Z",
@@ -1281,33 +1282,11 @@
       "image": ""
     },
     {
-      "title": "Παναθηναϊκός: Επιστροφή στις προπονήσεις με Παντελίδη - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1VjUjgyUXZVNXVaMk5OTU1TVnVIRV9wZjRPQ3FuaTRvZnZ4X3hselNESmdsUVlhTlNWdVctdnM5OG16bmRpcWlTRGhNU1lLUEFHMGc0a2dvRUpOaGk0blNhUnM3Wnd4YnA0cmhWZ1JrLWdsNzFCeDZ0aTdiVFV3Q1pIT1MxMHFNSjNwVXFEZHhmMUF5Sl84S3pNNmNSQVF5VE9JeHlWVjE2MXNzU21jWmJ6UnBtMEdIY2xGQm9tNW16TE5NeTM4ZlpzZXdhdDRx?oc=5",
-      "pubDate": "2026-12-30T14:34:44Z",
-      "date": "2026-12-30T14:34:44Z",
-      "summary": "Παναθηναϊκός: Επιστροφή στις προπονήσεις με Παντελίδη Novasports Παναθηναϊκός: Επιστροφή στις προπονήσεις με Παντελίδη Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1FRc2lRWkgzbHJSU3Y5WkNVZG1zaGlVdHVZUndNVW1fMlJ3WUtKQmVyRXJndXZheTZaODBUMl9LU1EzbGpnbzhDaG1UZkNRcFVNblVNT0NnUENYbXdISjVwdklybjI3LTlDWjlsXzY4OWRWV1N3aEp2dlZxOHo2N2t2cUlLaDNh?oc=5",
-      "pubDate": "2026-12-29T10:49:03Z",
-      "date": "2026-12-29T10:49:03Z",
-      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
-      "source": "Google News Ποδόσφαιρο",
-      "color": "#4285f4",
-      "sport": "football",
-      "image": ""
-    },
-    {
-      "title": "Παναθηναϊκός - Ποδόσφαιρο - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRRWlRsZnhTU09BS1VLc25nLVlQZ1I2TDVhTzg1eU5MQml0Q0VrMjZPcEV4NDlKQTZQZ2M5YzM3X1BzdUlndHMzZ0syV055aHFqMVNmQmZocFlERUZOem50QUM0WDkzMGdHNFNrcmRkNG1WLTQ4WTc1c2Nkem9HczA4Y0h2Q1E?oc=5",
-      "pubDate": "2026-12-29T19:30:47Z",
-      "date": "2026-12-29T19:30:47Z",
-      "summary": "Παναθηναϊκός - Ποδόσφαιρο Novasports Παναθηναϊκός - Ποδόσφαιρο Novasports",
+      "title": "Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ - Η Εφημερίδα των Συντακτών",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3BwbTJiRlFVYUVxaWkxTHhtUVdIQzBSOU9QT1lmSTZTd0duVzBKck5zdFBaZXMtVWFrblhIbDBSdE9iZ2NmNEZRZ0FPSVlyWG5faDJzZEc5Y3RWalA2eEdySWhfUmtzRzRQT0dzR25PdjlVc1FQeDdlNHcyX3JQLXp5SnRwb1ZRbVJUbzU1U0k0d2x2WGl2ZVFYMnBvcm5IZEQxY0pjVks2ZmZCNmlxRDNqbXdheGs3NlFPdEhhaE9odmc?oc=5",
+      "pubDate": "2026-12-31T08:07:04Z",
+      "date": "2026-12-31T08:07:04Z",
+      "summary": "Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ Η Εφημερίδα των Συντακτών Παναθηναϊκός: Στα 8 εκατ. ευρώ η υπόθεση Μπεμπά – Τι ισχύει για Κουλιεράκη και στόπερ Η Εφημερίδα των Συντακτών",
       "source": "Google News Ποδόσφαιρο",
       "color": "#4285f4",
       "sport": "football",
@@ -1512,11 +1491,11 @@
       "image": ""
     },
     {
-      "title": "Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” - Sport24",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaDNmWW5TU2x4QkNURngzWGdNTk5jeC12dXozQ1hkVUMxN3g3eW5WazM1OU13dF9pSk1ReWFfdnJMY2RPVkxoT3lfVHZwdUxra2NCMlBDd1dYamhRbzNDV1o1MjVVdGJPUVF2bFpvV3E2UjZ6WDlwM3RXMUVhTHA5b3lvWVpwT1huZW1YVVlPMTFSUjh5eThqS3U5QnBPcjNVODBZNC1WUXdYNG51empjRGdZN3d5ZlBVUmVwWGNZbmVoT0dBbUxaN1NCRHdseVV6YTNBblNsSzZueGg2TVRMa2Zn0gHnAUFVX3lxTE9aZkhRT1BnQmYyVW5xQXRIUGxkcHdhbWRHZTRmTzNTX2xyelJHS2Q3T3E3VjBPTUZPTm9oV2xETi02b09QT2RoM2lvMVc0SjVZejMtTmRidi1wbTl6RDY4ZXNDSkNMOGRnNnAya213cnFOLVAzNEdmLUtaZHo1ZDc5THRIb2t2eWtQQ2hwSDdOdVV3OG5MUmVOYlpMMUZILXFrcFYzSW15bTUxaVVrLU1sdVVkcml6dVczNGtNOElYOXBjQnhFYnQ1akkzemFueUQ5QVZCY3p6dmV6VjdPVDNROGFGVktPUQ?oc=5",
-      "pubDate": "2026-12-31T16:42:00Z",
-      "date": "2026-12-31T16:42:00Z",
-      "summary": "Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” Sport24 Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” Sport24",
+      "title": "EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού - SPORT24",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTlSX3kwd3RzRHhXQkczbkQxMEVWWm1iQnpjcU40UEZXWm02ajNDMFM1SXJnOE9CS2x6bW9ya3BMNzhsRzRTVTItdVpjUFRFVTNzMXd3RkVsendGcWUxTHJDQ2FDZWJMbl9FYV9xRUtWMzZOSmdGSmtIS0F5dzlZOXZhTWdqRmJ6N0pheFA4bTdRNktrQUEteTVkRU02SkpPWWxyaEFFSkZZU25KVVZnb3NrQ1FSQzN3NnFHZ1RBTV9aU1hxcjdVWVk2YUNxby16aDE40gHYAUFVX3lxTE1wX25OcEdOdTcycVlqblRxYkZETy1Ja2k4bDJRMkZZMFNFOFFWQkhEeS00ajFkRDhtTzFBUExLc1ZobUluSmVnd2JpSmV0bVBOclhNaG5sbGZYNm1oNXM0WVp3c0RYRDNjZjJtM0FUcUoxeDJId2FNbDZLRTNBYWRhMTFhNG5HWVZqS2ZTOS1Fam9YU3hQRDgzQ3NvX1RXdjgxcGlYVExnY0xkeXBhNWt6Z05GVGVsc1Y3M3EyZHV1cVVHZjRhTGRlZWtqOFNhSTFCT0ZGbjUxUw?oc=5",
+      "pubDate": "2026-12-29T19:57:00Z",
+      "date": "2026-12-29T19:57:00Z",
+      "summary": "EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού SPORT24 EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού SPORT24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1545,11 +1524,11 @@
       "image": ""
     },
     {
-      "title": "EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού - SPORT24",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTlSX3kwd3RzRHhXQkczbkQxMEVWWm1iQnpjcU40UEZXWm02ajNDMFM1SXJnOE9CS2x6bW9ya3BMNzhsRzRTVTItdVpjUFRFVTNzMXd3RkVsendGcWUxTHJDQ2FDZWJMbl9FYV9xRUtWMzZOSmdGSmtIS0F5dzlZOXZhTWdqRmJ6N0pheFA4bTdRNktrQUEteTVkRU02SkpPWWxyaEFFSkZZU25KVVZnb3NrQ1FSQzN3NnFHZ1RBTV9aU1hxcjdVWVk2YUNxby16aDE40gHYAUFVX3lxTE1wX25OcEdOdTcycVlqblRxYkZETy1Ja2k4bDJRMkZZMFNFOFFWQkhEeS00ajFkRDhtTzFBUExLc1ZobUluSmVnd2JpSmV0bVBOclhNaG5sbGZYNm1oNXM0WVp3c0RYRDNjZjJtM0FUcUoxeDJId2FNbDZLRTNBYWRhMTFhNG5HWVZqS2ZTOS1Fam9YU3hQRDgzQ3NvX1RXdjgxcGlYVExnY0xkeXBhNWt6Z05GVGVsc1Y3M3EyZHV1cVVHZjRhTGRlZWtqOFNhSTFCT0ZGbjUxUw?oc=5",
-      "pubDate": "2026-12-29T19:57:00Z",
-      "date": "2026-12-29T19:57:00Z",
-      "summary": "EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού SPORT24 EuroLeague: Η βαθμολογία της διοργάνωσης μετά τη δεύτερη σερί ήττα του Παναθηναϊκού SPORT24",
+      "title": "Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” - Sport24",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaDNmWW5TU2x4QkNURngzWGdNTk5jeC12dXozQ1hkVUMxN3g3eW5WazM1OU13dF9pSk1ReWFfdnJMY2RPVkxoT3lfVHZwdUxra2NCMlBDd1dYamhRbzNDV1o1MjVVdGJPUVF2bFpvV3E2UjZ6WDlwM3RXMUVhTHA5b3lvWVpwT1huZW1YVVlPMTFSUjh5eThqS3U5QnBPcjNVODBZNC1WUXdYNG51empjRGdZN3d5ZlBVUmVwWGNZbmVoT0dBbUxaN1NCRHdseVV6YTNBblNsSzZueGg2TVRMa2Zn0gHnAUFVX3lxTE9aZkhRT1BnQmYyVW5xQXRIUGxkcHdhbWRHZTRmTzNTX2xyelJHS2Q3T3E3VjBPTUZPTm9oV2xETi02b09QT2RoM2lvMVc0SjVZejMtTmRidi1wbTl6RDY4ZXNDSkNMOGRnNnAya213cnFOLVAzNEdmLUtaZHo1ZDc5THRIb2t2eWtQQ2hwSDdOdVV3OG5MUmVOYlpMMUZILXFrcFYzSW15bTUxaVVrLU1sdVVkcml6dVczNGtNOElYOXBjQnhFYnQ1akkzemFueUQ5QVZCY3p6dmV6VjdPVDNROGFGVktPUQ?oc=5",
+      "pubDate": "2026-12-31T16:42:00Z",
+      "date": "2026-12-31T16:42:00Z",
+      "summary": "Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” Sport24 Ο Παναθηναϊκός ευχαρίστησε τον κόσμο του για την παρουσία του το 2026 “Μαζί στεκόμαστε ενωμένοι” Sport24",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1561,17 +1540,6 @@
       "pubDate": "2026-12-31T16:55:35Z",
       "date": "2026-12-31T16:55:35Z",
       "summary": "Παναθηναϊκός: Το «ευχαριστώ» της ΚΑΕ στους φιλάθλους για τη στήριξη μέσα στο 2026 Novasports Παναθηναϊκός: Το «ευχαριστώ» της ΚΑΕ στους φιλάθλους για τη στήριξη μέσα στο 2026 Novasports",
-      "source": "Google News Μπάσκετ",
-      "color": "#4285f4",
-      "sport": "basket",
-      "image": ""
-    },
-    {
-      "title": "Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! - Novasports",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZXVXeXZHa3RibE5iVVU2T0pBX004Q2R0T0E2VlBIMF9IamtZNTh5OEpqOHhTbEQ1UU9wMEFsVktOQ0FmdGlfb0I2ZVJEdzQ0dFg2THZ5R09BcWVRbzhDYmx1c1NPdjZUWnVoaTVnT1d1VWJSVWZaN0Z5XzhkOUdjYmdmRGRzWU9FQ2Z1SGhZbzUyYjdpbkN6RnZZSjc3cVJkeEFmbmpnMkp5d2ZZbGt3Y2tDSlJZMGxuTlpRX0V3WGU5U0xUaENRV2JNd1hydkF5N1hJNFQ1WTlEQzVFdXVPZXZRcElxQ2cxbXBsbVB5dlBIdw?oc=5",
-      "pubDate": "2026-12-31T09:00:00Z",
-      "date": "2026-12-31T09:00:00Z",
-      "summary": "Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! Novasports Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1594,6 +1562,17 @@
       "pubDate": "2026-12-05T08:00:00Z",
       "date": "2026-12-05T08:00:00Z",
       "summary": "Παναθηναϊκός: Ο ακάματος, ο χαμαιλέοντας από το Βιετνάμ, ο do-it-all και τα ήρεμα νερά Sport24 Παναθηναϊκός: Ο ακάματος, ο χαμαιλέοντας από το Βιετνάμ, ο do-it-all και τα ήρεμα νερά Sport24",
+      "source": "Google News Μπάσκετ",
+      "color": "#4285f4",
+      "sport": "basket",
+      "image": ""
+    },
+    {
+      "title": "Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! - Novasports",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZXVXeXZHa3RibE5iVVU2T0pBX004Q2R0T0E2VlBIMF9IamtZNTh5OEpqOHhTbEQ1UU9wMEFsVktOQ0FmdGlfb0I2ZVJEdzQ0dFg2THZ5R09BcWVRbzhDYmx1c1NPdjZUWnVoaTVnT1d1VWJSVWZaN0Z5XzhkOUdjYmdmRGRzWU9FQ2Z1SGhZbzUyYjdpbkN6RnZZSjc3cVJkeEFmbmpnMkp5d2ZZbGt3Y2tDSlJZMGxuTlpRX0V3WGU5U0xUaENRV2JNd1hydkF5N1hJNFQ1WTlEQzVFdXVPZXZRcElxQ2cxbXBsbVB5dlBIdw?oc=5",
+      "pubDate": "2026-12-31T09:00:00Z",
+      "date": "2026-12-31T09:00:00Z",
+      "summary": "Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! Novasports Novasports – Euroleague 21η αγωνιστική, Μακάμπι Τελ Αβίβ – Παναθηναϊκός AKTOR! Novasports",
       "source": "Google News Μπάσκετ",
       "color": "#4285f4",
       "sport": "basket",
@@ -1697,6 +1676,28 @@
       "color": "#4285f4",
       "sport": "other",
       "image": ""
+    },
+    {
+      "title": "Ανδρέας Τεττέη: Το 2026 της απόλυτης εκτόξευσης στον Παναθηναϊκό Ανδρέας Τεττέη: Το 2026 της απόλυτης εκτόξευσης στον Παναθηναϊκό",
+      "link": "https://www.sport24.gr/football/panathinaikos-to-2026-tis-apolitis-ektoxefsis-gia-ton-andrea-tettei/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ανδρέας Τεττέη: Το 2026 της απόλυτης εκτόξευσης στον Παναθηναϊκό Ανδρέας Τεττέη: Το 2026 της απόλυτης εκτόξευσης στον Παναθηναϊκό ΠΑΝΑΘΗΝΑΪΚΟΣ Από το άλμα της Κηφισιάς και το “βάπτισμα του πυρός” σε μια μεταβατική περίοδο για τον Παναθηναϊκό, μέχρι τον πρωταγωνιστικό ρόλο στο 4-4-2 του Τζέικομπ Νίστρουπ, τα εντυπωσιακά νούμερα, την Εθνική Ελλάδας και την χρηματιστηριακή άνοδο του Ανδρέα Τεττέη. 4 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/11/tetteh-430x286.jpg"
+    },
+    {
+      "title": "Ο Παναθηναϊκός απέκτησε 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει Ο Παναθηναϊκός απέκτησε 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει",
+      "link": "https://www.sport24.gr/basket/panathinaikos-oi-prasinoi-apektisan-13xrono-talento-apo-ti-rosia-me-ipsos-pou-zalizei/",
+      "pubDate": null,
+      "date": null,
+      "summary": "Ο Παναθηναϊκός απέκτησε 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει Ο Παναθηναϊκός απέκτησε 13χρονο ταλέντο από τη Ρωσία με ύψος που ζαλίζει ΠΑΝΑΘΗΝΑΪΚΟΣ Ο Παναθηναϊκός απέκτησε τον 13χρονο Ματβέι Σελεκέτο, ένα ταλέντο με ύψος που ζαλίζει, το οποίο προορίζεται για τα αναπτυξιακά τμήματα του συλλόγου. 5 ΩΡΕΣ ΠΡΙΝ",
+      "source": "Sport24",
+      "color": "#e30613",
+      "sport": "football",
+      "image": "https://www.sport24.gr/wp-content/uploads/2026/12/panathinaikos-16-720x480.jpg"
     }
   ]
 }
