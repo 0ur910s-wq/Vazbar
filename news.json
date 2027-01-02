@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:18:45Z",
+  "updated": "2027-01-02T04:25:14Z",
   "sources": {
     "Athletiko": {
       "ok": true,
@@ -18,24 +18,28 @@
       "count": 30
     },
     "Google News PAO": {
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael: HTTP 503 from https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnNHZ0pIVWlnQVAB?hl=el&gl=GR&ceid=GR%3Ael"
     },
     "Novasports": {
       "ok": true,
       "count": 5
     },
     "Google News Ποδόσφαιρο": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CF%80%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Μπάσκετ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%BC%CF%80%CE%AC%CF%83%CE%BA%CE%B5%CF%84&hl=el&gl=GR&ceid=GR:el"
     },
     "Google News Βόλεϊ": {
-      "ok": true,
-      "count": 30
+      "ok": false,
+      "count": 0,
+      "msg": "All endpoints failed: https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el: HTTP 503 from https://news.google.com/rss/search?q=%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82+%CE%B2%CF%8C%CE%BB%CE%B5%CF%8A&hl=el&gl=GR&ceid=GR:el"
     },
     "Sport24": {
       "ok": true,
@@ -53,7 +57,7 @@
       "link": "https://www.athletiko.gr/to-savvato-stin-ellada-o-empempa-ti-apomenei-gia-ti-metagrafi-toy-ston-panathinaiko-125819",
       "pubDate": null,
       "date": null,
-      "summary": "«Το Σάββατο στην Ελλάδα ο Εμπεμπά - Τι απομένει για τη μεταγραφή του στον Παναθηναϊκό» Ο γνωστός δημοσιογράφος, Σάσα Ταβολιέρι, ανέφερε πως ο Φρέντι Εμπεμπά έρχεται στην Ελλάδα για να οριστικοποιήσει τη μεταγραφή του στον Παναθηναϊκό. πριν 3 ώρες Βασίλης Γιαννούτσος",
+      "summary": "«Το Σάββατο στην Ελλάδα ο Εμπεμπά - Τι απομένει για τη μεταγραφή του στον Παναθηναϊκό» Ο γνωστός δημοσιογράφος, Σάσα Ταβολιέρι, ανέφερε πως ο Φρέντι Εμπεμπά έρχεται στην Ελλάδα για να οριστικοποιήσει τη μεταγραφή του στον Παναθηναϊκό. πριν 6 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -64,7 +68,7 @@
       "link": "https://www.athletiko.gr/i-apokalypsi-tis-sezon-megalo-pligma-i-apochorisi-toy-ti-lene-sto-velgio-gia-empempa-kai-panathinaiko-125815",
       "pubDate": null,
       "date": null,
-      "summary": "«Η αποκάλυψη της σεζόν - Μεγάλο πλήγμα η αποχώρησή του»: Τι λένε στο Βέλγιο για Εμπεμπά και Παναθηναϊκό Ο Εμπεμπά προβάρει τα πράσινα και στο Βέλγιο έχουν ήδη αρχίσει να σκέφτονται την ζωή χωρίς τον 24χρονο εξτρέμ στην Σαρλερουά. πριν 5 ώρες Βασίλης Γιαννούτσος",
+      "summary": "«Η αποκάλυψη της σεζόν - Μεγάλο πλήγμα η αποχώρησή του»: Τι λένε στο Βέλγιο για Εμπεμπά και Παναθηναϊκό Ο Εμπεμπά προβάρει τα πράσινα και στο Βέλγιο έχουν ήδη αρχίσει να σκέφτονται την ζωή χωρίς τον 24χρονο εξτρέμ στην Σαρλερουά. πριν 7 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -75,7 +79,7 @@
       "link": "https://www.athletiko.gr/o-panathinaikos-anamesa-stis-30-omades-me-ti-kalyteri-vathmologiki-sygkomidi-stin-eyropi-mesa-sto-2026-125813",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Παναθηναϊκός ανάμεσα στις 30 ομάδες με τη καλύτερη βαθμολογική συγκομιδή στην Ευρώπη μέσα στο 2026 Με 72 βαθμούς σε 33 αγώνες πρωταθλήματος μέσα στο 2026, ο Παναθηναϊκός φιγουράρει στην πρώτη 30άδα της ευρωπαϊκής κατάταξης του Football Meets Data. πριν 6 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Ο Παναθηναϊκός ανάμεσα στις 30 ομάδες με τη καλύτερη βαθμολογική συγκομιδή στην Ευρώπη μέσα στο 2026 Με 72 βαθμούς σε 33 αγώνες πρωταθλήματος μέσα στο 2026, ο Παναθηναϊκός φιγουράρει στην πρώτη 30άδα της ευρωπαϊκής κατάταξης του Football Meets Data. πριν 8 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -86,7 +90,7 @@
       "link": "https://www.athletiko.gr/gia-oristiki-symfonia-toy-panathinaikoy-me-tin-sarleroya-gia-ton-empempa-kanoyn-logo-sto-velgio-125808",
       "pubDate": null,
       "date": null,
-      "summary": "Για οριστική συμφωνία του Παναθηναϊκού με την Σαρλερουά για τον Εμπεμπά κάνουν λόγο στο Βέλγιο Οπως αναπαράγουν στο Βέλγιο, ο Παναθηναϊκός έχει καταλήξει σε οριστική συμφωνία με την Σαρλερουά για την απόκτηση του Φρέντι Εμπεμπά. πριν 7 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Για οριστική συμφωνία του Παναθηναϊκού με την Σαρλερουά για τον Εμπεμπά κάνουν λόγο στο Βέλγιο Οπως αναπαράγουν στο Βέλγιο, ο Παναθηναϊκός έχει καταλήξει σε οριστική συμφωνία με την Σαρλερουά για την απόκτηση του Φρέντι Εμπεμπά. πριν 9 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -97,7 +101,7 @@
       "link": "https://www.athletiko.gr/posa-gkol-echei-vrei-o-panathinaikos-me-tis-paremvaseis-toy-nistroyp-apo-ton-pagko-124989",
       "pubDate": null,
       "date": null,
-      "summary": "Πόσα γκολ έχει βρει ο Παναθηναϊκός με τις παρεμβάσεις του Νίστρουπ από τον πάγκο; Η συνεισφορά των ποδοσφαιριστών που έρχονται από τον πάγκο του Παναθηναϊκού και η αναμέτρηση στην οποία οι αλλαγές του Τζέικομπ Νίστρουπ διαμόρφωσαν το αποτέλεσμα. πριν 10 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Πόσα γκολ έχει βρει ο Παναθηναϊκός με τις παρεμβάσεις του Νίστρουπ από τον πάγκο; Η συνεισφορά των ποδοσφαιριστών που έρχονται από τον πάγκο του Παναθηναϊκού και η αναμέτρηση στην οποία οι αλλαγές του Τζέικομπ Νίστρουπ διαμόρφωσαν το αποτέλεσμα. πριν 12 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -108,7 +112,7 @@
       "link": "https://www.athletiko.gr/o-tamporda-vrike-to-rolo-toy-ston-panathinaiko-toy-nistroyp-ki-eghine-to-pio-athorivo-oplo-toy-124608",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Ταμπόρδα βρήκε το ρόλο του στον Παναθηναϊκό του Νίστρουπ κι έγινε το πιο... αθόρυβο «όπλο» του Πως ο Νίστρουπ έδωσε απ’ την αρχή της σεζόν ξεκάθαρους ρόλους στον Βισέντε Ταμπόρδα, αντλώντας όλα τα ποιοτικά χαρακτηριστικά του. πριν 12 ώρες Κώστας Γουλής",
+      "summary": "Ο Ταμπόρδα βρήκε το ρόλο του στον Παναθηναϊκό του Νίστρουπ κι έγινε το πιο... αθόρυβο «όπλο» του Πως ο Νίστρουπ έδωσε απ’ την αρχή της σεζόν ξεκάθαρους ρόλους στον Βισέντε Ταμπόρδα, αντλώντας όλα τα ποιοτικά χαρακτηριστικά του. πριν 14 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -119,7 +123,7 @@
       "link": "https://www.athletiko.gr/frenti-empempa-analysis-ti-tha-ferei-ston-panathinaiko-kai-giati-ton-epelexan-kotsolis-kai-nistroyp-125673",
       "pubDate": null,
       "date": null,
-      "summary": "Φρέντι Εμπεμπά Analysis: Τι θα φέρει στον Παναθηναϊκό και γιατί τον επέλεξαν Κοτσόλης και Νίστρουπ Η πρώτη μεταγραφική κίνηση του Παναθηναϊκού είναι... προ των πυλών και το Athletiko σκιαγραφεί το προφίλ του Φρέντι Εμπεμπά και τα χαρακτηριστικά που τον έκαναν «πόλο έλξης» για ομάδες της Bundesliga. πριν 15 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Φρέντι Εμπεμπά Analysis: Τι θα φέρει στον Παναθηναϊκό και γιατί τον επέλεξαν Κοτσόλης και Νίστρουπ Η πρώτη μεταγραφική κίνηση του Παναθηναϊκού είναι... προ των πυλών και το Athletiko σκιαγραφεί το προφίλ του Φρέντι Εμπεμπά και τα χαρακτηριστικά που τον έκαναν «πόλο έλξης» για ομάδες της Bundesliga. πριν 17 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -130,7 +134,7 @@
       "link": "https://www.athletiko.gr/panathinaikos-to-mellon-poy-oneireyomastan-plisiazei-video-125748",
       "pubDate": null,
       "date": null,
-      "summary": "Παναθηναϊκός: «Το μέλλον που ονειρευόμασταν πλησιάζει!» (video) Ο Παναθηναϊκός καλωσόρισε το 2027 με εντυπωσιακά πλάνα από το νέο γήπεδο στον Βοτανικό και φόντο την Ακρόπολη και την... εορταστική Αθήνα. πριν 17 ώρες Κώστας Γουλής",
+      "summary": "Παναθηναϊκός: «Το μέλλον που ονειρευόμασταν πλησιάζει!» (video) Ο Παναθηναϊκός καλωσόρισε το 2027 με εντυπωσιακά πλάνα από το νέο γήπεδο στον Βοτανικό και φόντο την Ακρόπολη και την... εορταστική Αθήνα. πριν 19 ώρες Κώστας Γουλής",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -141,7 +145,7 @@
       "link": "https://www.athletiko.gr/nikes-kai-vathmoi-ana-agona-poy-katatassetai-o-panathinaikos-anamesa-stoys-protoporoys-tis-eyropis-124996",
       "pubDate": null,
       "date": null,
-      "summary": "Νίκες και βαθμοί ανά αγώνα: Πού κατατάσσεται ο Παναθηναϊκός ανάμεσα στους πρωτοπόρους της Ευρώπης; Η εξαιρετική πορεία του Παναθηναϊκού του Τζέικομπ Νίστρουπ και η σύγκριση με τους υπόλοιπους πρωτοπόρους, με βάση το ποσοστό νικών και τους βαθμούς ανά αγώνα. πριν 18 ώρες Βασίλης Γιαννούτσος",
+      "summary": "Νίκες και βαθμοί ανά αγώνα: Πού κατατάσσεται ο Παναθηναϊκός ανάμεσα στους πρωτοπόρους της Ευρώπης; Η εξαιρετική πορεία του Παναθηναϊκού του Τζέικομπ Νίστρουπ και η σύγκριση με τους υπόλοιπους πρωτοπόρους, με βάση το ποσοστό νικών και τους βαθμούς ανά αγώνα. πριν 20 ώρες Βασίλης Γιαννούτσος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "football",
@@ -196,7 +200,7 @@
       "link": "https://www.athletiko.gr/protochronia-sto-gipedo-gia-ton-panathinaiko-me-to-vlemma-sto-ntermpi-me-olympiako-125796",
       "pubDate": null,
       "date": null,
-      "summary": "Πρωτοχρονιά στο γήπεδο για τον Παναθηναϊκό με το βλέμμα στο ντέρμπι με Ολυμπιακό Ο Ζέλικο Ομπράντοβιτς και οι παίκτες του έκαναν πρωτοχρονιά στο Τ-Center, καθώς ο Παναθηναϊκός κινείται στους ρυθμούς του ντέρμπι απέναντι στον Ολυμπιακό. πριν 9 ώρες Χρήστος Τσάλτας",
+      "summary": "Πρωτοχρονιά στο γήπεδο για τον Παναθηναϊκό με το βλέμμα στο ντέρμπι με Ολυμπιακό Ο Ζέλικο Ομπράντοβιτς και οι παίκτες του έκαναν πρωτοχρονιά στο Τ-Center, καθώς ο Παναθηναϊκός κινείται στους ρυθμούς του ντέρμπι απέναντι στον Ολυμπιακό. πριν 12 ώρες Χρήστος Τσάλτας",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -207,7 +211,7 @@
       "link": "https://www.athletiko.gr/oi-tryferes-protochroniatikes-stigmes-toy-kosta-sloyka-me-tin-oikogeneia-toy-photo-125789",
       "pubDate": null,
       "date": null,
-      "summary": "Οι τρυφερές πρωτοχρονιάτικες στιγμές του Κώστα Σλούκα με την οικογένεια του (photo) Με τη σύζυγο του και τα δύο τους παιδιά, υποδέχθηκε το νέο έτος ο αρχηγός του Παναθηναϊκού, Κώστας Σλούκας, στέλνοντας τις δικές του ευχές. πριν 10 ώρες Tάσος Μπαλγκάς",
+      "summary": "Οι τρυφερές πρωτοχρονιάτικες στιγμές του Κώστα Σλούκα με την οικογένεια του (photo) Με τη σύζυγο του και τα δύο τους παιδιά, υποδέχθηκε το νέο έτος ο αρχηγός του Παναθηναϊκού, Κώστας Σλούκας, στέλνοντας τις δικές του ευχές. πριν 13 ώρες Tάσος Μπαλγκάς",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -218,7 +222,7 @@
       "link": "https://www.athletiko.gr/o-koytloyai-askise-varia-kritiki-ston-fransisko-itan-san-fantasma-sto-parke-fysiologiki-i-antidrasi-omprantovits-125778",
       "pubDate": null,
       "date": null,
-      "summary": "Ο Κουτλουάι άσκησε βαριά κριτική στον Φρανσίσκο: «Ηταν σαν φάντασμα στο παρκέ, φυσιολογική η αντίδραση Ομπράντοβιτς» Ο Ιμπραΐμ Κουτλουάι μίλησε με σκληρά λόγια για τον Σιλβέν Φρανσίσκο με αφορμή την εμφάνισή του στο παιχνίδι του Παναθηναϊκού κόντρα στη Φενέρμπαχτσε. πριν 12 ώρες Γιάννης Γιαννικόπουλος",
+      "summary": "Ο Κουτλουάι άσκησε βαριά κριτική στον Φρανσίσκο: «Ηταν σαν φάντασμα στο παρκέ, φυσιολογική η αντίδραση Ομπράντοβιτς» Ο Ιμπραΐμ Κουτλουάι μίλησε με σκληρά λόγια για τον Σιλβέν Φρανσίσκο με αφορμή την εμφάνισή του στο παιχνίδι του Παναθηναϊκού κόντρα στη Φενέρμπαχτσε. πριν 14 ώρες Γιάννης Γιαννικόπουλος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
@@ -229,7 +233,7 @@
       "link": "https://www.athletiko.gr/i-giortini-fotografisi-toy-panathinaikoy-i-kinisi-mat-toy-zeliko-omprantovits-125754",
       "pubDate": null,
       "date": null,
-      "summary": "Η κίνηση... ματ του Ζέλικο Ομπράντοβιτς στη γιορτινή φωτογράφιση του Παναθηναϊκού Για να βγάλει μια σωστή γιορτινή φωτογραφία ο Παναθηναϊκός, χρειάστηκε η παρέμβαση από τον Ζέλικο Ομπράντοβιτς και η... καθοδήγησή του. πριν 16 ώρες Γιάννης Γιαννικόπουλος",
+      "summary": "Η κίνηση... ματ του Ζέλικο Ομπράντοβιτς στη γιορτινή φωτογράφιση του Παναθηναϊκού Για να βγάλει μια σωστή γιορτινή φωτογραφία ο Παναθηναϊκός, χρειάστηκε η παρέμβαση από τον Ζέλικο Ομπράντοβιτς και η... καθοδήγησή του. πριν 18 ώρες Γιάννης Γιαννικόπουλος",
       "source": "Athletiko",
       "color": "#00a651",
       "sport": "basket",
